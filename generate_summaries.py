@@ -2,7 +2,8 @@
 FR-06 Daily Executive Summaries.
 
 Generates a concise zh-TW key-point summary per analysis item, drawing on
-FR-01 (topic gaps), FR-02 (rising topics/KOLs), and FR-03 (sentiment
+Hot News (hot_news.py - replaced FR-01 topic gaps on 2026-12-01), FR-02
+(rising topics/KOLs), and FR-03 (sentiment
 temperature/shifts, engagement highlights). Each summary is templated from
 the underlying numbers rather than free-form generated text, so it stays
 factual and reproducible; FR-04's manual review layer spot-checks the
@@ -18,7 +19,7 @@ clause would exceed the max, then pads with a final factual monitoring
 note if still under the minimum.
 
 Coverage (one summary per item, per SRS 4.6):
-  - topic_gap        top N FR-01 gaps by competitor engagement
+  - hot_news         top N Hot News stories of the last 24 hours
   - rising_topic     top N FR-02 rising topics across platforms
   - sentiment        one daily sentiment-temperature-and-shift summary
   - engagement       top N FR-03 highest-engagement topics
@@ -27,17 +28,18 @@ Output: analysis/daily_summaries.json
 """
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import nlp_sentiment
 
 BASE = os.path.dirname(__file__)
-TOPIC_CLUSTERS_FILE = os.path.join(BASE, 'analysis', 'topic_clusters.json')
+HOT_NEWS_FILE = os.path.join(BASE, 'analysis', 'hot_news_1d.json')
 FUZZY_TRENDS_FILE = os.path.join(BASE, 'analysis', 'fuzzy_trends.json')
 OUT_FILE = os.path.join(BASE, 'analysis', 'daily_summaries.json')
 
 MIN_LEN, MAX_LEN = 100, 170
-TOP_N_GAPS = 5
+TOP_N_HOT_NEWS = 5
+TAIWAN_TZ = timezone(timedelta(hours=8))
 TOP_N_RISING = 5
 TOP_N_ENGAGEMENT = 3
 
@@ -70,37 +72,38 @@ def fmt_int(n):
     return f"{n:,}"
 
 
-def summarize_topic_gaps():
-    if not os.path.exists(TOPIC_CLUSTERS_FILE):
+def summarize_hot_news():
+    """Top Hot News stories of the last 24 hours (hot_news.py's '1d' range,
+    already ranked by heat). Replaced the FR-01 topic-gap items on
+    2026-12-01 together with the Topic Gaps tab itself."""
+    if not os.path.exists(HOT_NEWS_FILE):
         return []
-    with open(TOPIC_CLUSTERS_FILE, encoding='utf-8') as f:
+    with open(HOT_NEWS_FILE, encoding='utf-8') as f:
         data = json.load(f)
 
     summaries = []
-    gaps = sorted(data.get('gaps', []), key=lambda g: g['competitor_engagement'], reverse=True)[:TOP_N_GAPS]
-    for i, g in enumerate(gaps):
-        competitors = '、'.join(g['competitors_covering'][:3])
-        # sample_posts is already sorted by interaction desc and filtered
-        # to competitor-authored posts (see cluster_topics.py), so [0] is
-        # literally the single highest-engagement competitor post in this
-        # gap - naming its account/engagement gives a concrete benchmark
-        # ("go look at what THIS account did") instead of a vague "建議
-        # 優先規劃選題切入".
-        leading = g['sample_posts'][0] if g.get('sample_posts') else None
-        clauses = [
-            f"「{g['label']}」議題出現內容缺口",
-            f"對手{competitors}等已發布{fmt_int(g['competitor_count'])}篇, 互動量達{fmt_int(g['competitor_engagement'])}",
-            f"我方僅{fmt_int(g['own_count'])}篇覆蓋",
-        ]
-        if leading:
-            clauses.append(f"其中{leading['handle']}單篇互動即達{fmt_int(leading['interaction'])}, 可作為切角參考")
-            clauses.append(f"建議優先參考{leading['handle']}報導方向, 規劃「{g['label']}」原創內容搶佔話題")
+    for i, ev in enumerate(data.get('events', [])[:TOP_N_HOT_NEWS]):
+        title = ev.get('title_zh') or ev['title']
+        if ev.get('n_brokers', 0) > 1:
+            coverage = f"共{ev['n_brokers']}家券商發布研報"
+        elif ev['n_outlets'] > 1:
+            coverage = f"{ev['n_outlets']}家媒體共{ev['n_articles']}篇報導（{'、'.join(ev['outlets'][:3])}）"
         else:
-            clauses.append("建議優先規劃選題切入, 縮小報導落差")
+            coverage = f"{ev['outlets'][0] if ev.get('outlets') else '單一來源'}報導"
+        latest = datetime.fromisoformat(ev['latest_utc']).astimezone(TAIWAN_TZ)
+        clauses = [
+            f"今日熱門新聞第{ev['rank']}名：「{title}」",
+            coverage,
+        ]
+        fact = (ev.get('summary_zh') or '').rstrip('。')
+        if fact:
+            clauses.append(f"重點：{fact}")
+        clauses.append(f"主題為{ev['topic']}, 屬{ev['category']}, 最新報導於{latest:%m/%d %H:%M}")
+        clauses.append(f"建議評估從{ev['topic']}角度跟進, 補上TrendForce觀點")
         text = build_summary(clauses, closing_idx=i)
         summaries.append({
-            'category': 'topic_gap',
-            'ref': {'cluster_id': g['cluster_id'], 'label': g['label']},
+            'category': 'hot_news',
+            'ref': {'event_id': ev['id'], 'title': title, 'url': ev['sources'][0]['url'] if ev.get('sources') else ''},
             'text': text,
             'char_count': len(text),
         })
@@ -232,7 +235,7 @@ def main():
         daily_dashboard = json.load(f)
 
     summaries = []
-    summaries.extend(summarize_topic_gaps())
+    summaries.extend(summarize_hot_news())
     summaries.extend(summarize_rising_topics())
     summaries.extend(summarize_sentiment(daily_dashboard))
     summaries.extend(summarize_engagement(daily_dashboard))

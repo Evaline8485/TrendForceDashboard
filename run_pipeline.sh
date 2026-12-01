@@ -23,7 +23,7 @@
 #   accounts (every 8h)  FR-05
 #            Independent of the core chain - only touches account
 #            status + own-account reply drafts.
-#   daily    (once/day)  FR-06 -> FR-04
+#   daily    (once/day)  FR-06 -> FR-04  (FR-06's first items come from Hot News)
 #            generate_summaries.py runs FR-03 itself in 'daily' mode
 #            internally, so this doesn't need to call nlp_sentiment.py
 #            separately. FR-04 refreshes again to queue the day's
@@ -122,6 +122,18 @@ if ! bash sync_data.sh; then
   FAILURES+=("sync_data")
 fi
 
+# Hot News (replaced the Topic Gaps tab 2026-12-01): fetch the 13 news /
+# research pages and re-rank, every job, so the tab is never more than one
+# job interval (<=4h) old. hot_news.py itself skips the fetch when another
+# job fetched <30 min ago. Deliberately NOT a run_step: a failure is logged
+# here and shown in the tab's 來源檢查紀錄 table, but never raises the macOS
+# alert: the 2026-12-01 request was for this to run in the background
+# without interrupting work. Runs before the job's own steps so the daily
+# job's generate_summaries.py summarizes freshly fetched news.
+if ! python3 hot_news.py; then
+  echo "[WARN] hot_news failed (not alerted - see the Hot News tab's 來源檢查紀錄)"
+fi
+
 case "$JOB" in
   scan)
     run_step "fuzzy_trend_scan" fuzzy_trend.py scan
@@ -147,17 +159,6 @@ case "$JOB" in
     exit 1
     ;;
 esac
-
-# Hot News (replaced the Topic Gaps tab 2026-12-01): fetch the 13 news /
-# research pages and re-rank, every job, so the tab is never more than one
-# job interval (<=4h) old. hot_news.py itself skips the fetch when another
-# job fetched <30 min ago. Deliberately NOT a run_step: a failure is logged
-# here and shown in the tab's 來源檢查紀錄 table, but never raises the macOS
-# alert: the 2026-12-01 request was for this to run in the background
-# without interrupting work.
-if ! python3 hot_news.py; then
-  echo "[WARN] hot_news failed (not alerted - see the Hot News tab's 來源檢查紀錄)"
-fi
 
 # Regenerate the dashboard (docs/index.html) after every job so it always
 # reflects whichever analysis files that job just refreshed.
