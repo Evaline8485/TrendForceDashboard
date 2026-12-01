@@ -5,7 +5,9 @@ pipeline produces into something a person can actually look at.
 
 Reads whichever of these are present (skips sections gracefully if a file
 is missing, e.g. before the first pipeline run):
-  analysis/topic_clusters_<range>.json     FR-01 gaps, one per time range
+  analysis/hot_news_<range>.json           Hot News (replaced the FR-01 Topic Gaps
+                                            tab 2026-12-01), see hot_news.py
+  analysis/topic_clusters_<range>.json     only read for the window caption now
   analysis/fuzzy_trends_<range>.json       FR-02 rising topics/KOLs, one per range
   analysis/sentiment_dashboard_<range>.json FR-03 widgets, one per range
   analysis/daily_summaries.json            FR-06 executive summaries
@@ -13,7 +15,7 @@ is missing, e.g. before the first pipeline run):
   analysis/video_ranking.json              X Video Ranking (replaces the old FR-04
                                             Manual Review Queue section)
 
-Topic Gaps, Rising Trends, and Sentiment all support a client-side time-range
+Hot News, Rising Trends, and Sentiment all support a client-side time-range
 switch (4h/8h/1d/1w/1q, see time_ranges.py): every range's HTML is
 pre-rendered at build time and embedded in the page, and a dropdown just
 swaps which pre-rendered block is shown - no server or re-fetch needed.
@@ -38,6 +40,11 @@ from time_ranges import RANGE_ORDER, RANGE_LABELS, RANGE_HOURS, MIN_WINDOW_POSTS
 from cluster_topics import load_posts
 from video_ranking import RANGES as VIDEO_RANKING_RANGES
 from video_ranking import REGION_KEYWORDS as _VIDEO_REGION_KEYWORDS
+# hot_news_render is stdlib-only - the fetcher (hot_news.py and its
+# requests/opencc/bs4 imports) is deliberately not imported here, so a
+# broken fetcher can never stop the dashboard from building.
+from hot_news_render import (HOT_NEWS_RANGES, HOT_NEWS_CSS, HOT_NEWS_JS, render_hot_news,
+                             window_caption as hot_news_window_caption)
 
 # Same 6 region labels video_ranking.py's classify_region() can produce -
 # order here is just display order in the filter row, unrelated to
@@ -48,7 +55,7 @@ assert set(VIDEO_REGIONS) == {r for r, _ in _VIDEO_REGION_KEYWORDS}, \
 
 # FR-03 (Sentiment/Competitor Watch) explicitly spec's "hourly / every 4
 # hours / daily / monthly / quarterly" - no 8h, no 1w. FR-01/02 (Topic
-# Gaps/Rising Trends) only need 4h/8h/1d/1w/1q per those FRs' own
+# Gaps - now Hot News - /Rising Trends) only need 4h/8h/1d/1w/1q per those FRs' own
 # scheduling section - no 1h, no 1mo. Derived by filtering RANGE_ORDER
 # rather than hardcoding the order, so these stay consistent if
 # RANGE_ORDER's own ordering ever changes.
@@ -77,65 +84,6 @@ def load(name):
         return None
     with open(path, encoding='utf-8') as f:
         return json.load(f)
-
-
-def load_topic_name_en():
-    """code -> English topic name (topic_taxonomy.json's own 'name' field
-    is Chinese-only - the source spreadsheet never had an English topic-
-    name column, just per-keyword zh/en pairs - so name_en is a hand-
-    written translation added alongside it, not derived from the sheet."""
-    path = os.path.join(BASE, 'topic_taxonomy.json')
-    if not os.path.exists(path):
-        return {}
-    with open(path, encoding='utf-8') as f:
-        taxonomy = json.load(f)
-    return {t['code']: t.get('name_en', '') for t in taxonomy}
-
-
-def load_topic_keyword_pairs():
-    """code -> list of {zh, en} keyword pairs, straight from the
-    關鍵字(中文)/關鍵字(英文/別名) columns of the source spreadsheet
-    (topic_taxonomy.json's keyword_pairs, one dict per original row -
-    unlike its flat 'keywords' list used for matching, this keeps each
-    row's zh/en pairing intact for display)."""
-    path = os.path.join(BASE, 'topic_taxonomy.json')
-    if not os.path.exists(path):
-        return {}
-    with open(path, encoding='utf-8') as f:
-        taxonomy = json.load(f)
-    return {t['code']: t.get('keyword_pairs', []) for t in taxonomy}
-
-
-def matched_keyword_pairs(pairs, texts, max_pairs=4):
-    """Which of this topic's zh/en keyword pairs actually appear in the
-    given post texts (case-insensitive on the English side, plain
-    substring on the Chinese side) - a Topic Digest card's tags should be
-    the real matched evidence for why these posts landed in this topic,
-    not a guess split from the topic's own name."""
-    joined = ' '.join(texts)
-    joined_lower = joined.lower()
-    matched = []
-    for pair in pairs:
-        zh, en = pair.get('zh'), pair.get('en')
-        hit = (zh and zh in joined) or (en and en.lower() in joined_lower)
-        if hit:
-            matched.append(pair)
-        if len(matched) >= max_pairs:
-            break
-    return matched
-
-
-def pair_label(pair):
-    zh, en = pair.get('zh'), pair.get('en')
-    if zh and en and zh != en:
-        return f"{zh} ({en})"
-    return zh or en or ''
-
-
-def post_matches_pair(text, pair):
-    zh, en = pair.get('zh'), pair.get('en')
-    return bool((zh and zh in text) or (en and en.lower() in text.lower()))
-
 
 
 def esc(s):
@@ -222,104 +170,6 @@ def table(headers, rows_html, empty_message=None):
 
 
 # --- Section builders --------------------------------------------------
-def render_topic_gaps(data):
-    if not data:
-        return '<p class="empty">No FR-01 data yet — run cluster_topics.py.</p>'
-    gaps = sorted(data.get('gaps', []), key=lambda g: g['competitor_engagement'], reverse=True)[:10]
-    rows = ''.join(f"""
-      <tr>
-        <td class="cell-primary">{esc(g['label'])}</td>
-        <td class="num">{fmt_int(g['own_count'])}</td>
-        <td class="num">{fmt_int(g['competitor_count'])}</td>
-        <td class="num">{fmt_int(g['competitor_engagement'])}</td>
-        <td>{esc(', '.join(g['competitors_covering'][:4]))}</td>
-      </tr>""" for g in gaps)
-    body = table(['Topic', '#Our posts', '#Competitor posts', '#Competitor engagement', 'Covered by'],
-                 rows, 'No topic gaps detected — our coverage is keeping pace with competitors.')
-    return panel(body, 'Where competitors are outpacing us', 'Top 10 by competitor engagement') \
-        + render_topic_gap_digest(gaps)
-
-
-def render_topic_gap_digest(gaps):
-    """A second, card-style view of the same FR-01 gaps table above (not a
-    replacement - explicitly requested alongside it), styled after an
-    external reference: title / time / keyword tags / bullet-point
-    summary / an expand-for-full-text control / every source article
-    listed underneath. Unlike the reference's "AI 彙整" (AI-compiled)
-    bullets, there's no LLM summarization wired into this codebase (FR-06's
-    own summaries are template-assembled from numbers, see
-    generate_summaries.py) - each bullet is a real member post's own
-    original text (cluster_topics.py's raw_text, uncleaned unlike the
-    TF-IDF 'text' field), not a distilled rewrite. Labeled accordingly so
-    this doesn't silently overclaim a summarization capability that isn't
-    there."""
-    topic_name_en = load_topic_name_en()
-    topic_keyword_pairs = load_topic_keyword_pairs()
-    cards = []
-    for g in gaps:
-        samples = g.get('sample_posts') or []
-        if not samples:
-            continue
-        top = samples[0]
-        name_en = topic_name_en.get(g['cluster_id'])
-        pairs = topic_keyword_pairs.get(g['cluster_id'], [])
-        matched = matched_keyword_pairs(pairs, [p.get('text', '') for p in samples])
-        if not matched:
-            matched = pairs[:4]  # no textual hit in the (truncated) sample text - fall back to the topic's own defined keywords
-
-        # Title is the single most SPECIFIC matched keyword, not the broad
-        # topic name - "台股市場" covers everything from TAIEX futures to
-        # margin-trading ranking, not a useful card identity on its own.
-        # Prefer whichever keyword matched the single highest-engagement
-        # post (top), since the card is effectively built around that post.
-        primary = next((p for p in matched if post_matches_pair(top.get('text', ''), p)), None) or (matched[0] if matched else None)
-        title = pair_label(primary) if primary else (f"{g['label']} / {name_en}" if name_en else g['label'])
-
-        # Filter the posts this card actually shows down to only those
-        # containing that specific keyword - previously every post that
-        # matched the whole (broad) topic showed up regardless of which
-        # specific keyword it hit, so a "TAIEX futures" card could show a
-        # margin-trading post with nothing to do with futures.
-        filtered_samples = [p for p in samples if post_matches_pair(p.get('text', ''), primary)] if primary else samples
-        if not filtered_samples:
-            filtered_samples = samples
-
-        keywords = [pair_label(p) for p in matched if p is not primary][:4]
-        timestamps = [parse_ts(p['timestamp']) for p in filtered_samples if p.get('timestamp')]
-        timestamps = [t for t in timestamps if t]
-        latest = max(timestamps) if timestamps else None
-        bullets = ''.join(
-            f'<li>{esc(p["text"][:120])}{"…" if len(p["text"]) > 120 else ""}</li>'
-            for p in filtered_samples[:5]
-        )
-        sources = ''.join(f"""
-          <div class="gap-source-row">
-            <a href="{esc(p['url'])}" target="_blank" rel="noopener noreferrer">{esc(p['text'][:70])}{'…' if len(p['text']) > 70 else ''}</a>
-            <span class="muted">— {esc(p['handle'])} ({esc(p['platform'])}){f", {esc(taiwan_str(parse_ts(p['timestamp'])))}" if p.get('timestamp') and parse_ts(p['timestamp']) else ''}</span>
-          </div>""" for p in filtered_samples)
-        cards.append(f"""
-        <div class="gap-card">
-          <div class="gap-card-title">{esc(title)}</div>
-          <div class="gap-card-meta">
-            <span class="muted">{len(filtered_samples)} 篇來源</span>
-            {f'<span class="muted">{esc(taiwan_str(latest))}</span>' if latest else ''}
-            {''.join(f'<span class="badge cat">{esc(k)}</span>' for k in keywords)}
-            <span class="badge score">{fmt_int(g["competitor_engagement"])}</span>
-          </div>
-          <ul class="gap-card-bullets">{bullets}</ul>
-          <details class="gap-card-expand">
-            <summary>展開全文（{len(filtered_samples)} 篇）</summary>
-            <div class="gap-card-sources">
-              <div class="muted" style="margin-top:10px;margin-bottom:4px;">來源文章</div>
-              {sources}
-            </div>
-          </details>
-        </div>""")
-    if not cards:
-        return ''
-    return panel(f'<div class="gap-card-grid">{"".join(cards)}</div>', '話題摘要卡', 'Topic Gaps 細分 - 同一份資料的卡片檢視')
-
-
 def render_rising_topics(data):
     if not data:
         return '<p class="empty">No FR-02 data yet — run fuzzy_trend.py.</p>'
@@ -735,7 +585,8 @@ def render_accounts(data):
 def main():
     os.makedirs(DOCS_DIR, exist_ok=True)
 
-    gaps_html_by_range = {}
+    hot_html_by_range = {}
+    hot_caption_by_range = {}
     rising_html_by_range = {}
     sentiment_html_by_range = {}
     window_caption_by_range = {}
@@ -746,9 +597,11 @@ def main():
         topic_clusters = load(f'topic_clusters_{range_key}.json')
         fuzzy_trends = load(f'fuzzy_trends_{range_key}.json')
         sentiment_dashboard = load(f'sentiment_dashboard_{range_key}.json')
-        if topic_clusters or fuzzy_trends or sentiment_dashboard:
+        hot_news = load(f'hot_news_{range_key}.json') if range_key in HOT_NEWS_RANGES else None
+        if topic_clusters or fuzzy_trends or sentiment_dashboard or hot_news:
             available_ranges.append(range_key)
-        gaps_html_by_range[range_key] = render_topic_gaps(topic_clusters)
+        hot_html_by_range[range_key] = render_hot_news(hot_news)
+        hot_caption_by_range[range_key] = hot_news_window_caption(hot_news)
         rising_html_by_range[range_key] = render_rising_topics(fuzzy_trends)
         sentiment_html_by_range[range_key] = render_sentiment(sentiment_dashboard)
 
@@ -812,11 +665,12 @@ def main():
         f'<option value="{r}"{" selected" if r == default_range else ""}>{esc(RANGE_LABELS[r])}</option>'
         for r in RANGE_ORDER)
     range_data_json = json.dumps({
-        'gaps': gaps_html_by_range,
+        'hot': hot_html_by_range,
         'rising': rising_html_by_range,
         'sentiment': sentiment_html_by_range,
     }, ensure_ascii=False)
     window_caption_json = json.dumps(window_caption_by_range, ensure_ascii=False)
+    hot_caption_json = json.dumps(hot_caption_by_range, ensure_ascii=False)
     window_bounds_json = json.dumps(window_bounds_by_range, ensure_ascii=False)
     keyword_index_json = json.dumps(keyword_index, ensure_ascii=False)
     video_ranking_json = json.dumps(
@@ -1027,23 +881,7 @@ def main():
   .badge.status-active, .badge.status-sent, .badge.status-approved {{ background: rgba(63,185,104,0.16); color: var(--green); }}
   .badge.status-stale, .badge.status-drafted, .badge.status-pending {{ background: rgba(210,153,34,0.18); color: var(--yellow); }}
   .badge.status-inactive, .badge.status-dismissed {{ background: rgba(248,81,73,0.16); color: var(--red); }}
-  .gap-card-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }}
-  .gap-card {{
-    background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 0;
-    padding: 14px 16px;
-  }}
-  .gap-card:hover {{ border-color: var(--border); }}
-  .gap-card-title {{ font-size: 18px; font-weight: 600; line-height: 1.4; margin-bottom: 8px; }}
-  .gap-card-meta {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; margin-bottom: 10px; }}
-  .gap-card-bullets {{ margin: 0 0 8px; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }}
-  .gap-card-bullets li {{ font-size: 14px; line-height: 1.5; color: var(--text); }}
-  .gap-card-expand {{ font-size: 14px; }}
-  .gap-card-expand summary {{ cursor: pointer; color: var(--blue); font-weight: 600; user-select: none; }}
-  .gap-card-expand summary::-webkit-details-marker {{ color: var(--blue); }}
-  .gap-source-row {{ display: flex; flex-direction: column; gap: 1px; padding: 6px 0; border-bottom: 1px solid var(--border-soft); }}
-  .gap-source-row:last-child {{ border-bottom: none; }}
-  .gap-source-row a {{ font-size: 14px; }}
-  .gap-source-row .muted {{ font-size: 14px; }}
+{HOT_NEWS_CSS}
   .heat-hot {{ color: var(--red); font-weight: 700; }}
   .heat-warm {{ color: var(--yellow); font-weight: 600; }}
   .heat-cold {{ color: var(--muted); }}
@@ -1116,7 +954,7 @@ def main():
   <div class="muted">Last updated {esc(now_tw)}</div>
 </header>
 <nav>
-  <button class="tab-btn active" data-tab="gaps">Topic Gaps</button>
+  <button class="tab-btn active" data-tab="hot">Hot News</button>
   <button class="tab-btn" data-tab="rising">Rising Trends</button>
   <button class="tab-btn" data-tab="sentiment">Sentiment</button>
   <button class="tab-btn" data-tab="competitor">Competitor Watch</button>
@@ -1130,7 +968,7 @@ def main():
     <select id="range-select">{range_options}</select>
     <span id="range-window" class="muted"></span>
   </div>
-  <section id="gaps" class="active" data-ranged="true" data-ranges="{','.join(FR0102_RANGES)}"><h2>FR-01 &middot; Topic Gaps</h2><div id="gaps-content"></div></section>
+  <section id="hot" class="active" data-ranged="true" data-ranges="{','.join(HOT_NEWS_RANGES)}"><h2>Hot News &middot; 熱門新聞</h2><div id="hot-content"></div></section>
   <section id="rising" data-ranged="true" data-ranges="{','.join(FR0102_RANGES)}"><h2>FR-02 &middot; Rising Topics &amp; KOLs</h2><div id="rising-content"></div></section>
   <section id="sentiment" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>FR-03 &middot; Sentiment Dashboard</h2><div id="sentiment-content"></div></section>
   <section id="competitor" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>Competitor Watch</h2>{panel(f'''
@@ -1162,6 +1000,16 @@ def main():
 <script>
   const RANGE_HTML = {range_data_json};
   const RANGE_WINDOW = {window_caption_json};
+  // Hot News has its own window (anchored to its last fetch of the news
+  // sources, not to the latest scraped social post) - shown instead of
+  // RANGE_WINDOW while that tab is open.
+  const RANGE_WINDOW_HOT = {hot_caption_json};
+  function currentWindowCaption(range) {{
+    const active = document.querySelector('main section.active');
+    const captions = active && active.id === 'hot' ? RANGE_WINDOW_HOT : RANGE_WINDOW;
+    return captions[range] || '';
+  }}
+{HOT_NEWS_JS}
   const RANGE_BOUNDS = {window_bounds_json};
   const KEYWORD_POSTS = {keyword_index_json};
   const VIDEO_RANKING = {video_ranking_json};
@@ -1204,6 +1052,7 @@ def main():
           applyRange(select.value);
         }}
       }}
+      document.getElementById('range-window').textContent = currentWindowCaption(select.value);
     }});
   }});
 
@@ -1696,10 +1545,10 @@ def main():
 
   function applyRange(range) {{
     hideTrendPointPopover(); // sentiment-content is about to be replaced - don't leave a stale tooltip floating
-    document.getElementById('gaps-content').innerHTML = RANGE_HTML.gaps[range] || '';
+    document.getElementById('hot-content').innerHTML = RANGE_HTML.hot[range] || '';
     document.getElementById('rising-content').innerHTML = RANGE_HTML.rising[range] || '';
     document.getElementById('sentiment-content').innerHTML = RANGE_HTML.sentiment[range] || '';
-    document.getElementById('range-window').textContent = RANGE_WINDOW[range] || '';
+    document.getElementById('range-window').textContent = currentWindowCaption(range);
     const input = document.getElementById('keyword-input');
     if (input) input.value = currentKeyword;
     renderKeywordResults(range);

@@ -31,7 +31,8 @@
 #
 # Every job starts with sync_data.sh (pulls fresh CSVs from the sibling
 # scraper repos - see that script's header for why this is needed at all),
-# regenerates docs/index.html (generate_dashboard.py), then publishes it
+# refreshes Hot News (hot_news.py), regenerates docs/index.html
+# (generate_dashboard.py), then publishes it
 # (publish.sh: commit, push, confirm the GitHub Pages deploy) so the live
 # site reflects whatever that job just produced - previously this only
 # updated the local file, so scheduled runs left the public URL stale
@@ -146,6 +147,17 @@ case "$JOB" in
     exit 1
     ;;
 esac
+
+# Hot News (replaced the Topic Gaps tab 2026-12-01): fetch the 13 news /
+# research pages and re-rank, every job, so the tab is never more than one
+# job interval (<=4h) old. hot_news.py itself skips the fetch when another
+# job fetched <30 min ago. Deliberately NOT a run_step: a failure is logged
+# here and shown in the tab's 來源檢查紀錄 table, but never raises the macOS
+# alert: the 2026-12-01 request was for this to run in the background
+# without interrupting work.
+if ! python3 hot_news.py; then
+  echo "[WARN] hot_news failed (not alerted - see the Hot News tab's 來源檢查紀錄)"
+fi
 
 # Regenerate the dashboard (docs/index.html) after every job so it always
 # reflects whichever analysis files that job just refreshed.
