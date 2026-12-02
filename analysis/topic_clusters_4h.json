@@ -1,46 +1,67 @@
 {
   "clusters": [
     {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 16,
+      "accounts": {
+        "FT": 2,
+        "dnystedt": 2,
+        "technewsinside": 7,
+        "ctee.fans": 5
+      },
+      "engagement_by_account": {
+        "FT": 469,
+        "dnystedt": 55,
+        "technewsinside": 200,
+        "ctee.fans": 171
+      }
+    },
+    {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 5,
+      "size": 9,
       "accounts": {
         "TrendForce": 2,
         "jukan05": 1,
         "QQ_Timmy": 1,
-        "statementdog": 1
+        "statementdog": 1,
+        "TrendForce.tw": 2,
+        "technewsinside": 2
       },
       "engagement_by_account": {
         "TrendForce": 85,
         "jukan05": 129,
         "QQ_Timmy": 6,
-        "statementdog": 3
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
-      "size": 4,
-      "accounts": {
-        "FT": 2,
-        "dnystedt": 2
-      },
-      "engagement_by_account": {
-        "FT": 469,
-        "dnystedt": 55
+        "statementdog": 3,
+        "TrendForce.tw": 20,
+        "technewsinside": 24
       }
     },
     {
       "id": "D",
       "label": "CSP / 資料中心",
-      "size": 2,
+      "size": 5,
       "accounts": {
         "jukan05": 1,
-        "QQ_Timmy": 1
+        "QQ_Timmy": 1,
+        "technewsinside": 3
       },
       "engagement_by_account": {
         "jukan05": 183,
-        "QQ_Timmy": 7
+        "QQ_Timmy": 7,
+        "technewsinside": 50
+      }
+    },
+    {
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
+      "size": 3,
+      "accounts": {
+        "technewsinside": 3
+      },
+      "engagement_by_account": {
+        "technewsinside": 49
       }
     },
     {
@@ -57,6 +78,56 @@
       }
     },
     {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 22,
+        "ctee.fans": 30
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 16,
+        "ctee.fans": 30
+      }
+    },
+    {
+      "id": "L",
+      "label": "總經 / Fed",
+      "size": 2,
+      "accounts": {
+        "QQ_Timmy": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "QQ_Timmy": 19,
+        "ctee.fans": 23
+      }
+    },
+    {
+      "id": "M",
+      "label": "台股市場",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "ctee.fans": 27
+      }
+    },
+    {
       "id": "G",
       "label": "IC 設計",
       "size": 1,
@@ -68,115 +139,45 @@
       }
     },
     {
-      "id": "L",
-      "label": "總經 / Fed",
+      "id": "H",
+      "label": "網通 / 光通訊",
       "size": 1,
       "accounts": {
-        "QQ_Timmy": 1
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "QQ_Timmy": 19
+        "ctee.fans": 26
+      }
+    },
+    {
+      "id": "N",
+      "label": "地緣政治 / 政策",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 30
+      }
+    },
+    {
+      "id": "S",
+      "label": "電網 / 能源基礎設施",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 25
       }
     }
   ],
-  "gaps": [
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 524,
-      "competitors_covering": [
-        "FT",
-        "dnystedt"
-      ],
-      "sample_posts": [
-        {
-          "handle": "FT",
-          "platform": "X",
-          "text": "Jensen Huang admits Nvidia chips were smuggled into China",
-          "url": "https://x.com/FT/status/2127999707586650574",
-          "timestamp": "2026-12-02T13:34:01.000+08:00",
-          "interaction": 358
-        },
-        {
-          "handle": "FT",
-          "platform": "X",
-          "text": "The Nvidia chief executive, whose spectacular removal was reversed following an intervention by Donald Trump, faced lawmakers in a high-stakes hearing where he was accused of being naive about US national security concerns and vague in his answers ft.trib.al/lLWVF39",
-          "url": "https://x.com/FT/status/2128009109605593569",
-          "timestamp": "2026-12-02T14:11:22.000+08:00",
-          "interaction": 111
-        },
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "China cloud giants Tencent, Alibaba and ByteDance are moving part of their 2027 budgets for Nvidia chips and computing services to Chinese alternatives after the US curbs on remote access, Reuters reports, citing 4 unnamed sources. Tencent is weighing a shift of up to half of a Show more",
-          "url": "https://x.com/dnystedt/status/2128020418170913140",
-          "timestamp": "2026-12-02T14:56:19.000+08:00",
-          "interaction": 39
-        },
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "The US Dept. of Justice has sent Nvidia subpoenas in recent weeks for criminal chip-smuggling probes into Megaspeed and alleged diversion of Super Micro products, media report, citing unnamed sources. Nvidia is treated as a witness to help investigators, not a target. $NVDA $SMCI #Semiconductors",
-          "url": "https://x.com/dnystedt/status/2128020505252987321",
-          "timestamp": "2026-12-02T14:56:39.000+08:00",
-          "interaction": 16
-        }
-      ]
-    }
-  ],
-  "suggested_entry_points": [
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 524,
-      "competitors_covering": [
-        "FT",
-        "dnystedt"
-      ],
-      "sample_posts": [
-        {
-          "handle": "FT",
-          "platform": "X",
-          "text": "Jensen Huang admits Nvidia chips were smuggled into China",
-          "url": "https://x.com/FT/status/2127999707586650574",
-          "timestamp": "2026-12-02T13:34:01.000+08:00",
-          "interaction": 358
-        },
-        {
-          "handle": "FT",
-          "platform": "X",
-          "text": "The Nvidia chief executive, whose spectacular removal was reversed following an intervention by Donald Trump, faced lawmakers in a high-stakes hearing where he was accused of being naive about US national security concerns and vague in his answers ft.trib.al/lLWVF39",
-          "url": "https://x.com/FT/status/2128009109605593569",
-          "timestamp": "2026-12-02T14:11:22.000+08:00",
-          "interaction": 111
-        },
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "China cloud giants Tencent, Alibaba and ByteDance are moving part of their 2027 budgets for Nvidia chips and computing services to Chinese alternatives after the US curbs on remote access, Reuters reports, citing 4 unnamed sources. Tencent is weighing a shift of up to half of a Show more",
-          "url": "https://x.com/dnystedt/status/2128020418170913140",
-          "timestamp": "2026-12-02T14:56:19.000+08:00",
-          "interaction": 39
-        },
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "The US Dept. of Justice has sent Nvidia subpoenas in recent weeks for criminal chip-smuggling probes into Megaspeed and alleged diversion of Super Micro products, media report, citing unnamed sources. Nvidia is treated as a witness to help investigators, not a target. $NVDA $SMCI #Semiconductors",
-          "url": "https://x.com/dnystedt/status/2128020505252987321",
-          "timestamp": "2026-12-02T14:56:39.000+08:00",
-          "interaction": 16
-        }
-      ]
-    }
-  ],
+  "gaps": [],
+  "suggested_entry_points": [],
   "window": {
-    "start_utc": "2026-12-02T12:27:03+08:00",
-    "end_utc": "2026-12-02T16:27:03+08:00",
-    "start_tw": "Dec 02, 12:27",
-    "end_tw": "Dec 02, 16:27"
+    "start_utc": "2026-12-02T04:58:40.586984+00:00",
+    "end_utc": "2026-12-02T08:58:40.586984+00:00",
+    "start_tw": "Dec 02, 12:58",
+    "end_tw": "Dec 02, 16:58"
   }
 }
