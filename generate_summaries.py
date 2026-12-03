@@ -103,7 +103,11 @@ def summarize_hot_news():
         text = build_summary(clauses, closing_idx=i)
         summaries.append({
             'category': 'hot_news',
-            'ref': {'event_id': ev['id'], 'title': title, 'url': ev['sources'][0]['url'] if ev.get('sources') else ''},
+            # Source counts are shown on the Daily Summaries card (replacing
+            # the old "N chars" label, 2026-12-03).
+            'ref': {'event_id': ev['id'], 'title': title, 'url': ev['sources'][0]['url'] if ev.get('sources') else '',
+                    'n_articles': ev.get('n_articles', 0), 'n_outlets': ev.get('n_outlets', 0),
+                    'n_brokers': ev.get('n_brokers', 0)},
             'text': text,
             'char_count': len(text),
         })

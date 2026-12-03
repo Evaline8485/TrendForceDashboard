@@ -527,12 +527,29 @@ def render_topic_heatmap(rows, curve):
     <div class="trend-chart-wrap"><div class="trend-chart">{svg}</div></div>"""
 
 
+def summary_source_count(s):
+    """Top-right label of a Daily Summaries card. Hot News items show how
+    many articles (and outlets / Naver brokers) carried the same story, in
+    the same wording as the Hot News tab's badge. It replaced an "N chars"
+    length counter (2026-12-03); other summary kinds have no sources to
+    count, so their corner stays empty."""
+    ref = s.get('ref') or {}
+    if s.get('category') != 'hot_news' or not ref.get('n_articles'):
+        return ''
+    label = f"{ref['n_articles']} 篇來源"
+    if ref.get('n_outlets', 0) > 1:
+        label += f" · {ref['n_outlets']} 家媒體"
+    if ref.get('n_brokers', 0) > 1:
+        label += f" · {ref['n_brokers']} 家券商"
+    return f'<span class="summary-sources">{esc(label)}</span>'
+
+
 def render_summaries(data):
     if not data:
         return '<p class="empty">No FR-06 data yet — run generate_summaries.py.</p>'
     cards = ''.join(f"""
       <div class="summary-card">
-        <div class="summary-card-head"><span class="badge cat">{esc(s['category'].replace('_', ' '))}</span><span class="char-count">{s['char_count']} chars</span></div>
+        <div class="summary-card-head"><span class="badge cat">{esc(s['category'].replace('_', ' '))}</span>{summary_source_count(s)}</div>
         <p>{esc(s['text'])}</p>
       </div>""" for s in data.get('summaries', []))
     generated_tw = datetime.fromisoformat(data['generated_at']).astimezone(TAIWAN_TZ)
@@ -899,7 +916,7 @@ def main():
   }}
   .summary-card-head {{ display: flex; align-items: center; justify-content: space-between; }}
   .summary-card p {{ margin: 10px 0 0; font-size: 14px; line-height: 1.55; }}
-  .char-count {{ color: var(--muted-dim); font-size: 14px; }}
+  .summary-sources {{ color: var(--muted); font-size: 14px; }}
   .trend-legend {{ display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; color: var(--muted); margin-bottom: 14px; align-items: center; }}
   .legend-dot {{ display: inline-block; width: 8px; height: 8px; border-radius: 0; margin-right: 5px; vertical-align: middle; }}
   .legend-line {{ display: inline-block; width: 14px; height: 2px; margin-right: 5px; vertical-align: middle; }}
