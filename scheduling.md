@@ -1,15 +1,47 @@
 # TrendForceDash's pipeline is scheduled via launchd, not cron - see the
-# four com.elainekao.trendforcedash-*.plist files in
-# ~/Library/LaunchAgents/. Migrated from cron because launchd catches up
-# a missed StartCalendarInterval run shortly after the Mac wakes from
-# sleep (e.g. lid closed through a scheduled time); cron just silently
-# skips it until the next scheduled slot.
+# com.elainekao.trendforcedash-*.plist files in ~/Library/LaunchAgents/.
+# Migrated from cron because launchd catches up a missed
+# StartCalendarInterval run shortly after the Mac wakes from sleep (e.g.
+# lid closed through a scheduled time); cron just silently skips it until
+# the next scheduled slot.
 #
-# Jobs (all run run_pipeline.sh, output appended to pipeline.log):
-#   com.elainekao.trendforcedash-scan      scan every 4h  (0/4/8/12/16/20h)
-#   com.elainekao.trendforcedash-core      core every 6h  (0/6/12/18h)
-#   com.elainekao.trendforcedash-accounts  accounts every 8h (0/8/16h)
-#   com.elainekao.trendforcedash-daily     daily once/day (07:00)
+# Jobs (all run run_pipeline.sh, output appended to pipeline.log). Times
+# as the plists hold them on 2026-12-03 (earlier notes said scan every 4h
+# and core every 6h; the plists have since been set to these):
+#   com.elainekao.trendforcedash-scan      scan     00:00 / 08:00 / 16:00
+#   com.elainekao.trendforcedash-core      core     00:00 / 12:00
+#   com.elainekao.trendforcedash-accounts  accounts 00:00 / 08:00 / 16:00
+#   com.elainekao.trendforcedash-daily     daily    07:00
+#
+# Catch-up after a shutdown - com.elainekao.trendforcedash-catchup:
+#   launchd's catch-up only covers SLEEP. A slot that passes while the Mac
+#   is SHUT DOWN is dropped. Since 2026-11 the Mac is usually shut down
+#   ~23:00 and switched on ~08:00-10:00, so 'daily' (07:00) and the
+#   00:00/08:00 runs kept being skipped - on 2026-12-03 launchd showed
+#   runs = 0 for 'daily' (Daily Summaries only refreshed on days the Mac
+#   had merely slept through 07:00).
+#   catchup_missed_runs.py runs at login (after the Mac has been up 5 min)
+#   and then hourly. For each job above it compares the job's latest slot
+#   (read from that job's plist) with the job's last "Starting '<job>'
+#   pipeline run" line in pipeline.log, and starts any job that hasn't run
+#   since with `launchctl kickstart` - one run per job however many slots
+#   were missed, under the job's own label, so the pipeline lock/queue
+#   applies as usual. Each slot is kicked at most once (remembered in
+#   .catchup_kicked.json, git-ignored), so a kick that bows out because a
+#   scraper-started run already holds the queue is not repeated hourly. If
+#   pipeline.log has no "Starting" line at all it starts nothing and warns.
+#   It only writes to pipeline.log ("[catchup]" lines) when it starts
+#   something or hits a problem.
+#   Check what it would do:  python3 catchup_missed_runs.py --dry-run
+#   Tests:                   python3 -m unittest tests.test_catchup_missed_runs
+#   Plist (recreate if lost):
+#     Label             com.elainekao.trendforcedash-catchup
+#     ProgramArguments  /opt/homebrew/bin/python3
+#                       /Users/evaline/TrendForceDash/catchup_missed_runs.py
+#     RunAtLoad true, StartInterval 3600, ProcessType Background,
+#     StandardOutPath/StandardErrorPath /Users/evaline/TrendForceDash/pipeline.log
+#   (/opt/homebrew/bin/python3, not /usr/bin/python3: Apple's stub can pop
+#   up the Command Line Tools installer.)
 #
 # To (re)install after editing a plist:
 #   plutil -lint ~/Library/LaunchAgents/com.elainekao.trendforcedash-<job>.plist
@@ -18,3 +50,5 @@
 #
 # To check status: launchctl list | grep trendforcedash
 # (first column is PID if currently running, second is last exit code)
+# `launchctl print gui/$(id -u)/com.elainekao.trendforcedash-<job>` shows
+# "runs = N" - counted since the job was loaded, i.e. since the last login.
