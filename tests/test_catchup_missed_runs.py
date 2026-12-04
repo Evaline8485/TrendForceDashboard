@@ -248,6 +248,39 @@ class RunTests(unittest.TestCase):
             self.assertEqual(cm.run(T(2026, 12, 3, 12, 30), agents, log, kickstart=kick, **quiet), 1)
             self.assertEqual(calls[-1], 'com.elainekao.trendforcedash-core')
 
+    def test_kick_from_before_a_restart_is_redone(self):
+        # 2026-12-04: the 00:00 'core' kick bowed out to a queued run, then a
+        # 09:24 restart killed that run - core must be kicked again after boot.
+        with tempfile.TemporaryDirectory() as d:
+            agents, log = self._setup(d, "[2026-11-01 00:00:00] Starting 'scan' pipeline run...\n")
+            state = Path(d) / 'kicked.json'
+            calls = []
+            kick = lambda label: calls.append(label) or (0, '')
+            quiet = dict(out=lambda l: None, pause=lambda s: None, state_path=state)
+            cm.run(T(2026, 12, 4, 3, 55), agents, log, kickstart=kick, boot=T(2026, 12, 3, 9, 3), **quiet)
+            self.assertIn('com.elainekao.trendforcedash-core', calls)
+            calls.clear()
+            # same boot, later check: nothing again
+            self.assertEqual(cm.run(T(2026, 12, 4, 4, 55), agents, log, kickstart=kick,
+                                    boot=T(2026, 12, 3, 9, 3), **quiet), 0)
+            # after the restart: core (00:00) and scan/accounts (still the 00:00 slot
+            # before 08:00) are redone
+            n = cm.run(T(2026, 12, 4, 7, 30), agents, log, kickstart=kick, boot=T(2026, 12, 4, 7, 20), **quiet)
+            self.assertEqual(n, 4)
+            self.assertIn('com.elainekao.trendforcedash-core', calls)
+
+    def test_first_format_state_is_not_trusted(self):
+        # 12/03 files held only the slot, no kick time: redo the kick once.
+        with tempfile.TemporaryDirectory() as d:
+            agents, log = self._setup(d, "[2026-11-01 00:00:00] Starting 'scan' pipeline run...\n")
+            state = Path(d) / 'kicked.json'
+            state.write_text('{"core": "2026-12-04 00:00", "daily": "2026-12-03 07:00"}')
+            calls = []
+            cm.run(T(2026, 12, 4, 9, 29), agents, log, kickstart=lambda label: calls.append(label) or (0, ''),
+                   out=lambda l: None, pause=lambda s: None, state_path=state, boot=T(2026, 12, 4, 9, 24))
+            self.assertEqual(len(calls), 4)
+            self.assertEqual(cm.load_kicked(state)['core'], ('2026-12-04 00:00', T(2026, 12, 4, 9, 29)))
+
     def test_failed_kick_is_retried_next_time(self):
         with tempfile.TemporaryDirectory() as d:
             agents, log = self._setup(d, "[2026-11-01 00:00:00] Starting 'scan' pipeline run...\n")

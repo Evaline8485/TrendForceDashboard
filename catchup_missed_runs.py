@@ -20,7 +20,7 @@ last start is older than its latest slot gets one run, via
 `launchctl kickstart`, so it runs under its own label exactly as if launchd
 had fired it - same pipeline lock and queue, same log. Several missed
 slots of one job collapse into one run, as launchd does after sleep, and
-each slot is kicked at most once (STATE_FILE).
+each slot is kicked at most once per boot (STATE_FILE).
 
 Quiet unless it starts something or hits a problem. Usage:
     python3 catchup_missed_runs.py              # what launchd runs
@@ -41,11 +41,16 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LAUNCH_AGENTS = Path.home() / 'Library' / 'LaunchAgents'
 PIPELINE_LOG = HERE / 'pipeline.log'
-# {job: "YYYY-MM-DD HH:MM" of the slot it was last kicked for}. Each missed
+# {job: {"slot": "YYYY-MM-DD HH:MM", "at": "YYYY-MM-DD HH:MM:SS"}} - the slot
+# each job was last kicked for, and when. Each missed
 # slot gets ONE kick: if that run never logs "Starting" (a detached run held
 # the job's queue slot and the kick bowed out, or the lock errored and
 # alert.sh fired), re-kicking every hour would only repeat misleading log
 # lines - or the macOS alert. Git-ignored.
+# A kick made before the Mac's last boot no longer counts: whatever it
+# started (or the run it bowed out to) died with the restart - seen
+# 2026-12-04, when the 00:00 'core' kick bowed out to a queued run that a
+# 09:24 restart then killed, so 'core' was never run for that slot.
 STATE_FILE = HERE / '.catchup_kicked.json'
 LABEL_PREFIX = 'com.elainekao.trendforcedash-'
 
@@ -172,17 +177,40 @@ def launchctl_is_running(label):
 
 
 def load_kicked(path):
+    """{job: (slot key, kicked-at datetime or None)}; anything unreadable is dropped."""
     try:
         data = json.loads(Path(path).read_text())
     except (OSError, ValueError):
         return {}
-    return {k: v for k, v in data.items() if isinstance(k, str) and isinstance(v, str)} if isinstance(data, dict) else {}
+    if not isinstance(data, dict):
+        return {}
+    kicked = {}
+    for job, rec in data.items():
+        if isinstance(rec, str):  # first format (2026-12-03): slot only, time unknown
+            kicked[job] = (rec, None)
+        elif isinstance(rec, dict) and isinstance(rec.get('slot'), str):
+            try:
+                at = dt.datetime.strptime(rec.get('at') or '', '%Y-%m-%d %H:%M:%S')
+            except ValueError:
+                at = None
+            kicked[job] = (rec['slot'], at)
+    return kicked
+
+
+def already_kicked(kicked, job, slot, boot):
+    """True if `job` was kicked for `slot` since the last boot (or boot is unknown)."""
+    rec = kicked.get(job)
+    if not rec or rec[0] != _slot_key(slot) or rec[1] is None:
+        return False
+    return boot is None or rec[1] >= boot
 
 
 def save_kicked(path, kicked):
     path = Path(path)
+    data = {job: {'slot': slot, 'at': f'{at:%Y-%m-%d %H:%M:%S}' if at else None}
+            for job, (slot, at) in kicked.items()}
     tmp = path.with_name(f'{path.name}.{os.getpid()}.tmp')
-    tmp.write_text(json.dumps(kicked, indent=1, sort_keys=True) + '\n')
+    tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + '\n')
     os.replace(tmp, path)
 
 
@@ -195,7 +223,7 @@ def _stamp(now):
 
 
 def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running=lambda label: False,
-        state_path=None):
+        state_path=None, boot=None):
     """Kick off every missed job; returns how many were (or, dry run, would be) started."""
     schedules = {}
     for job in JOBS:
@@ -224,8 +252,8 @@ def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running
         label = f'{LABEL_PREFIX}{job}'
         if running(label):
             continue  # already started (likely queued for the lock) - nothing was missed
-        if kicked.get(job) == _slot_key(slot):
-            continue  # already kicked once for this slot - see STATE_FILE
+        if already_kicked(kicked, job, slot, boot):
+            continue  # already kicked once for this slot since boot - see STATE_FILE
         what = f"'{job}' has not run since its {slot:%m-%d %H:%M} slot"
         if dry_run:
             out(f"{_stamp(now)} dry run: {what} - would start it now.")
@@ -238,7 +266,7 @@ def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running
             out(f"{_stamp(now)} {what} - starting it now.")
             started += 1
             if state_path:
-                kicked[job] = _slot_key(slot)
+                kicked[job] = (_slot_key(slot), now)
                 save_kicked(state_path, kicked)
         else:
             out(f"{_stamp(now)} [ERROR] could not start '{job}' (launchctl kickstart exit {code}): {detail}")
@@ -251,6 +279,7 @@ def main(argv=None):
     ap.add_argument('--now', help='pretend it is this time ("YYYY-MM-DD HH:MM"); implies no boot wait')
     args = ap.parse_args(argv)
 
+    boot = None
     if args.now:
         now = dt.datetime.strptime(args.now, '%Y-%m-%d %H:%M')
     else:
@@ -259,7 +288,8 @@ def main(argv=None):
                                       capture_output=True, text=True, timeout=10).stdout
         except (OSError, subprocess.TimeoutExpired):
             boot_out = ''
-        wait = settle_seconds(parse_boottime(boot_out), dt.datetime.now())
+        boot = parse_boottime(boot_out)
+        wait = settle_seconds(boot, dt.datetime.now())
         if wait and not args.dry_run:
             time.sleep(wait)
         now = dt.datetime.now()
@@ -268,7 +298,7 @@ def main(argv=None):
         print(line, flush=True)
 
     run(now, LAUNCH_AGENTS, PIPELINE_LOG, launchctl_kickstart, out, time.sleep,
-        dry_run=args.dry_run, running=launchctl_is_running, state_path=STATE_FILE)
+        dry_run=args.dry_run, running=launchctl_is_running, state_path=STATE_FILE, boot=boot)
     return 0
 
 
