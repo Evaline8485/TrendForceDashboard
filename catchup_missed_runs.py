@@ -22,6 +22,9 @@ had fired it - same pipeline lock and queue, same log. Several missed
 slots of one job collapse into one run, as launchd does after sleep, and
 each slot is kicked at most once per boot (STATE_FILE).
 
+The Facebook deep scrape (04:45, LOG_JOBS) is checked the same way, from the
+"Starting Facebook scrape run (full)" lines in its own cron.log.
+
 Quiet unless it starts something or hits a problem. Usage:
     python3 catchup_missed_runs.py              # what launchd runs
     python3 catchup_missed_runs.py --dry-run    # only say what it would start
@@ -36,6 +39,7 @@ import re
 import subprocess
 import sys
 import time
+from dataclasses import dataclass
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -67,6 +71,33 @@ SETTLE_AFTER_BOOT_S = 300
 PAUSE_BETWEEN_KICKS_S = 10
 
 START_RE = re.compile(r"^\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] Starting '(\w+)' pipeline run")
+
+
+@dataclass(frozen=True)
+class LogJob:
+    """A scheduled job outside the pipeline, judged by its own start lines.
+
+    `logs` are read oldest first; `start_re` matches the line the job writes
+    when a run starts, with the "YYYY-mm-dd HH:MM:SS" time as group 1.
+    """
+    name: str
+    label: str
+    logs: tuple
+    start_re: re.Pattern
+
+
+FACEBOOK_DIR = HERE.parent / 'TrendforceFacebookScraper'
+# The Facebook deep scrape is the only scraper job here: it runs once a day,
+# at 04:45, so a night with the Mac shut down loses that day's backfill. The
+# other scrapers (X, LinkedIn, Facebook light) run several times a day and
+# their daytime slots fire normally. It opens a Chrome window and runs for
+# hours; the user agreed to that on 2026-12-04. run_all.sh rotates cron.log
+# to cron.log.old at 5MB, so both are read.
+LOG_JOBS = (
+    LogJob('facebook-full', 'com.elainekao.trendforce-facebook-full',
+           (FACEBOOK_DIR / 'cron.log.old', FACEBOOK_DIR / 'cron.log'),
+           re.compile(r'^\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] Starting Facebook scrape run \(full\)')),
+)
 BOOTTIME_RE = re.compile(r'\bsec = (\d+)')
 
 
@@ -93,14 +124,22 @@ def last_slot(entries, now):
     return max(candidates) if candidates else None
 
 
+def _parse_stamp(text):
+    """A log line's "YYYY-mm-dd HH:MM:SS" time, or None if it is not a real time."""
+    try:
+        return dt.datetime.strptime(text, '%Y-%m-%d %H:%M:%S')
+    except ValueError:
+        return None
+
+
 def last_starts(lines):
     """{job: datetime of its latest "Starting '<job>' pipeline run" line}."""
     starts = {}
     for line in lines:
         m = START_RE.match(line)
-        if not m:
+        when = _parse_stamp(m.group(1)) if m else None
+        if when is None:
             continue
-        when = dt.datetime.strptime(m.group(1), '%Y-%m-%d %H:%M:%S')
         job = m.group(2)
         if job not in starts or when > starts[job]:
             starts[job] = when
@@ -115,6 +154,22 @@ def read_last_starts(log_path):
     return last_starts(text.splitlines())
 
 
+def latest_start(paths, start_re):
+    """Time of the newest line matching `start_re` in any of `paths`, or None."""
+    latest = None
+    for path in paths:
+        try:
+            text = Path(path).read_bytes().decode('utf-8', 'replace')
+        except OSError:
+            continue
+        for line in text.splitlines():
+            m = start_re.match(line)
+            when = _parse_stamp(m.group(1)) if m else None
+            if when is not None and (latest is None or when > latest):
+                latest = when
+    return latest
+
+
 def read_schedule(plist_path):
     """The plist's StartCalendarInterval as a list of dicts, or None."""
     try:
@@ -127,10 +182,10 @@ def read_schedule(plist_path):
     return [cal] if isinstance(cal, dict) else list(cal)
 
 
-def due_jobs(schedules, starts, now, grace=GRACE):
-    """[(job, missed slot)] for jobs that haven't started since their latest slot, in JOBS order."""
+def due_jobs(schedules, starts, now, grace=GRACE, order=JOBS):
+    """[(job, missed slot)] for jobs that haven't started since their latest slot, in `order`."""
     due = []
-    for job in JOBS:
+    for job in order:
         if not schedules.get(job):
             continue
         slot = last_slot(schedules[job], now)
@@ -222,34 +277,62 @@ def _stamp(now):
     return f"[{now:%Y-%m-%d %H:%M:%S}] [catchup]"
 
 
-def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running=lambda label: False,
-        state_path=None, boot=None):
-    """Kick off every missed job; returns how many were (or, dry run, would be) started."""
+def _checked_schedule(plist, job, now, out):
+    """The plist's slots if catchup can read them; otherwise warns and returns None."""
+    cal = read_schedule(plist)
+    if cal is None:
+        out(f"{_stamp(now)} [WARN] no StartCalendarInterval in {plist} - '{job}' not checked.")
+        return None
+    try:
+        last_slot(cal, now)
+    except ValueError as exc:
+        out(f"{_stamp(now)} [WARN] '{job}': {exc} - not checked (catchup_missed_runs.py only reads Hour/Minute slots).")
+        return None
+    return cal
+
+
+def _due_pipeline_jobs(now, agents_dir, log_path, out):
+    """[(job, label, missed slot)] for the pipeline jobs."""
     schedules = {}
     for job in JOBS:
-        plist = Path(agents_dir) / f'{LABEL_PREFIX}{job}.plist'
-        cal = read_schedule(plist)
-        if cal is None:
-            out(f"{_stamp(now)} [WARN] no StartCalendarInterval in {plist} - '{job}' not checked.")
-            continue
-        try:
-            last_slot(cal, now)
-        except ValueError as exc:
-            out(f"{_stamp(now)} [WARN] '{job}': {exc} - not checked (catchup_missed_runs.py only reads Hour/Minute slots).")
-            continue
-        schedules[job] = cal
-
+        cal = _checked_schedule(Path(agents_dir) / f'{LABEL_PREFIX}{job}.plist', job, now, out)
+        if cal is not None:
+            schedules[job] = cal
     starts = read_last_starts(log_path)
     if not starts:
         # Missing, unreadable, truncated or rotated log: every job would look
         # missed and all four (core and daily are heavy) would be started.
-        out(f"{_stamp(now)} [WARN] no \"Starting '<job>' pipeline run\" line in {log_path} - not starting anything.")
-        return 0
+        out(f"{_stamp(now)} [WARN] no \"Starting '<job>' pipeline run\" line in {log_path} - not starting any pipeline job.")
+        return []
+    return [(job, f'{LABEL_PREFIX}{job}', slot) for job, slot in due_jobs(schedules, starts, now)]
+
+
+def _due_log_jobs(now, agents_dir, log_jobs, out):
+    """[(job, label, missed slot)] for the LOG_JOBS entries."""
+    due = []
+    for job in log_jobs:
+        cal = _checked_schedule(Path(agents_dir) / f'{job.label}.plist', job.name, now, out)
+        if cal is None:
+            continue
+        started = latest_start(job.logs, job.start_re)
+        if started is None:
+            # Same reasoning as an empty pipeline.log: lost logs are not "never ran".
+            out(f"{_stamp(now)} [WARN] no start line for '{job.name}' in {', '.join(map(str, job.logs))}"
+                f" - not starting it.")
+            continue
+        due += [(name, job.label, slot)
+                for name, slot in due_jobs({job.name: cal}, {job.name: started}, now, order=(job.name,))]
+    return due
+
+
+def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running=lambda label: False,
+        state_path=None, boot=None, log_jobs=()):
+    """Kick off every missed job; returns how many were (or, dry run, would be) started."""
+    due = _due_pipeline_jobs(now, agents_dir, log_path, out) + _due_log_jobs(now, agents_dir, log_jobs, out)
 
     kicked = load_kicked(state_path) if state_path else {}
     started = 0
-    for job, slot in due_jobs(schedules, starts, now):
-        label = f'{LABEL_PREFIX}{job}'
+    for job, label, slot in due:
         if running(label):
             continue  # already started (likely queued for the lock) - nothing was missed
         if already_kicked(kicked, job, slot, boot):
@@ -298,7 +381,8 @@ def main(argv=None):
         print(line, flush=True)
 
     run(now, LAUNCH_AGENTS, PIPELINE_LOG, launchctl_kickstart, out, time.sleep,
-        dry_run=args.dry_run, running=launchctl_is_running, state_path=STATE_FILE, boot=boot)
+        dry_run=args.dry_run, running=launchctl_is_running, state_path=STATE_FILE, boot=boot,
+        log_jobs=LOG_JOBS)
     return 0
 
 

@@ -26,10 +26,21 @@
 #   pipeline run" line in pipeline.log, and starts any job that hasn't run
 #   since with `launchctl kickstart` - one run per job however many slots
 #   were missed, under the job's own label, so the pipeline lock/queue
-#   applies as usual. Each slot is kicked at most once (remembered in
-#   .catchup_kicked.json, git-ignored), so a kick that bows out because a
+#   applies as usual. Each slot is kicked at most once per boot (remembered
+#   in .catchup_kicked.json, git-ignored), so a kick that bows out because a
 #   scraper-started run already holds the queue is not repeated hourly. If
-#   pipeline.log has no "Starting" line at all it starts nothing and warns.
+#   pipeline.log has no "Starting" line at all it starts no pipeline job
+#   and warns.
+#   It also catches up the Facebook deep scrape (since 2026-12-04, at the
+#   user's request): com.elainekao.trendforce-facebook-full, 04:45 daily,
+#   judged by the "Starting Facebook scrape run (full)" lines in
+#   ~/TrendforceFacebookScraper/cron.log and cron.log.old. Same rules; it is
+#   started 10 s after the pipeline jobs, opens a Chrome window and runs for
+#   hours. The other scrapers run several times a day, so they are left out
+#   (see LOG_JOBS in catchup_missed_runs.py to add one).
+#   Limit (both kinds): a run that logged "Starting" and was then cut off
+#   by a shutdown or restart counts as done - re-running a multi-hour
+#   Chrome scrape after every crash would be worse. The next slot redoes it.
 #   It only writes to pipeline.log ("[catchup]" lines) when it starts
 #   something or hits a problem.
 #   Check what it would do:  python3 catchup_missed_runs.py --dry-run
