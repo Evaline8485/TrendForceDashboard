@@ -1,60 +1,223 @@
 {
   "clusters": [
     {
-      "id": "A",
-      "label": "記憶體 / HBM",
-      "size": 2,
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
+      "size": 6,
       "accounts": {
-        "clubhousetechjob": 2
+        "technewsinside": 5,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "clubhousetechjob": 948
+        "technewsinside": 384,
+        "ctee.fans": 13
       }
     },
     {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 2,
+      "size": 5,
       "accounts": {
-        "yutinghaosfinance": 1,
-        "clubhousetechjob": 1
+        "technews_tw": 1,
+        "technewsinside": 2,
+        "ctee.fans": 1,
+        "yutinghaosfinance": 1
       },
       "engagement_by_account": {
-        "yutinghaosfinance": 3051,
-        "clubhousetechjob": 0
+        "technews_tw": 1,
+        "technewsinside": 30,
+        "ctee.fans": 17,
+        "yutinghaosfinance": 3533
       }
     },
     {
-      "id": "D",
-      "label": "CSP / 資料中心",
-      "size": 2,
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 4,
       "accounts": {
+        "technewsinside": 3,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 345,
+        "ctee.fans": 13
+      }
+    },
+    {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 4,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1,
         "clubhousetechjob": 2
       },
       "engagement_by_account": {
-        "clubhousetechjob": 0
+        "technewsinside": 42,
+        "ctee.fans": 5,
+        "clubhousetechjob": 268
       }
     },
     {
-      "id": "K",
-      "label": "AI 模型 / 應用",
-      "size": 2,
+      "id": "A",
+      "label": "記憶體 / HBM",
+      "size": 1,
       "accounts": {
-        "yutinghaosfinance": 1,
-        "clubhousetechjob": 1
+        "technewsinside": 1
       },
       "engagement_by_account": {
-        "yutinghaosfinance": 493,
-        "clubhousetechjob": 128
+        "technewsinside": 18
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 16
+      }
+    },
+    {
+      "id": "M",
+      "label": "台股市場",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 25
+      }
+    },
+    {
+      "id": "N",
+      "label": "地緣政治 / 政策",
+      "size": 1,
+      "accounts": {
+        "yutinghaosfinance": 1
+      },
+      "engagement_by_account": {
+        "yutinghaosfinance": 3533
+      }
+    },
+    {
+      "id": "Q",
+      "label": "機器人 / Robotics",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 25
+      }
+    },
+    {
+      "id": "R",
+      "label": "散熱 / HVAC",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 43
+      }
+    },
+    {
+      "id": "S",
+      "label": "電網 / 能源基礎設施",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 4
       }
     }
   ],
-  "gaps": [],
-  "suggested_entry_points": [],
+  "gaps": [
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 273,
+      "competitors_covering": [
+        "ctee.fans",
+        "clubhousetechjob"
+      ],
+      "sample_posts": [
+        {
+          "handle": "clubhousetechjob",
+          "platform": "Facebook",
+          "text": "魏哲家在亞利桑那州第五座晶圓廠動土儀式\n上面說沒有更多晶圓都是因為設備的限制…… \n查看更多",
+          "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid0yn8ZPjwxUbRBBjCKKyHS2xMAbEscDmSsxHCtzjusWkHwiTHFjpKiqQUtWbjJ8K5gl?comment_id=3465152576997531",
+          "timestamp": "2026-12-06T08:57:19.460527+00:00",
+          "interaction": 151
+        },
+        {
+          "handle": "clubhousetechjob",
+          "platform": "Facebook",
+          "text": "#台積電動土\n…… \n查看更多",
+          "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid0QZ7qofefPxFzMzQHWcJ5ncHBR1tLvA37tLQME2aYed9BAfJeA2g6ChH2DLXUyco4l?__cft__[0]=AZjPiWpe9rjvosMzJrU1ZCV5H33xXA4DjbTIboB2y04rBSOAmG758M9Gj-Kq8KQqLq-62OZ0tMIecprJbo8Dzuaf5oh8XAD59is20cMMcvyNN77y9PYEmz1vduFwfajmdKCVzTK8cSsljhgnAgk20-Lx43zqNo14HIlfgn8CGCHK93tNQGXwS37z0ng",
+          "timestamp": "2026-12-06T08:57:19.460527+00:00",
+          "interaction": 117
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "半導體股該看誰？台積電一定有份…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid05581vfQbZDXfK6eEM7aXW18XW4Tk8amamBR7fgD15A66bUbm2tZsY3YbZDKE4PuCl?__cft__[0]=AZh6z589Xcg8XU-RPvaiN_Ei_imXh0umoAcu3bjsnmWx5HKgFYVOe5PwToHWHmK1ZVgJYTTLdNPxzX0uNG1Wcs66yoFfG6fHTHpsBa1wO2C67IlTEJetYJwg1JWkq_nPa3qVYkg1dMNloSli7iJLYh7sYmxShXhZKHRKlmoCgcwGK8sySa5-I5xd4D4",
+          "timestamp": "2026-12-06T08:53:36.169721+00:00",
+          "interaction": 5
+        }
+      ]
+    }
+  ],
+  "suggested_entry_points": [
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 273,
+      "competitors_covering": [
+        "ctee.fans",
+        "clubhousetechjob"
+      ],
+      "sample_posts": [
+        {
+          "handle": "clubhousetechjob",
+          "platform": "Facebook",
+          "text": "魏哲家在亞利桑那州第五座晶圓廠動土儀式\n上面說沒有更多晶圓都是因為設備的限制…… \n查看更多",
+          "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid0yn8ZPjwxUbRBBjCKKyHS2xMAbEscDmSsxHCtzjusWkHwiTHFjpKiqQUtWbjJ8K5gl?comment_id=3465152576997531",
+          "timestamp": "2026-12-06T08:57:19.460527+00:00",
+          "interaction": 151
+        },
+        {
+          "handle": "clubhousetechjob",
+          "platform": "Facebook",
+          "text": "#台積電動土\n…… \n查看更多",
+          "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid0QZ7qofefPxFzMzQHWcJ5ncHBR1tLvA37tLQME2aYed9BAfJeA2g6ChH2DLXUyco4l?__cft__[0]=AZjPiWpe9rjvosMzJrU1ZCV5H33xXA4DjbTIboB2y04rBSOAmG758M9Gj-Kq8KQqLq-62OZ0tMIecprJbo8Dzuaf5oh8XAD59is20cMMcvyNN77y9PYEmz1vduFwfajmdKCVzTK8cSsljhgnAgk20-Lx43zqNo14HIlfgn8CGCHK93tNQGXwS37z0ng",
+          "timestamp": "2026-12-06T08:57:19.460527+00:00",
+          "interaction": 117
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "半導體股該看誰？台積電一定有份…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid05581vfQbZDXfK6eEM7aXW18XW4Tk8amamBR7fgD15A66bUbm2tZsY3YbZDKE4PuCl?__cft__[0]=AZh6z589Xcg8XU-RPvaiN_Ei_imXh0umoAcu3bjsnmWx5HKgFYVOe5PwToHWHmK1ZVgJYTTLdNPxzX0uNG1Wcs66yoFfG6fHTHpsBa1wO2C67IlTEJetYJwg1JWkq_nPa3qVYkg1dMNloSli7iJLYh7sYmxShXhZKHRKlmoCgcwGK8sySa5-I5xd4D4",
+          "timestamp": "2026-12-06T08:53:36.169721+00:00",
+          "interaction": 5
+        }
+      ]
+    }
+  ],
   "window": {
-    "start_utc": "2026-12-06T04:23:31.864240+00:00",
-    "end_utc": "2026-12-06T05:23:31.864240+00:00",
-    "start_tw": "Dec 06, 12:23",
-    "end_tw": "Dec 06, 13:23"
+    "start_utc": "2026-12-06T07:57:19.460527+00:00",
+    "end_utc": "2026-12-06T08:57:19.460527+00:00",
+    "start_tw": "Dec 06, 15:57",
+    "end_tw": "Dec 06, 16:57"
   }
 }
