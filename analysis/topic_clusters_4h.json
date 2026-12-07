@@ -1,16 +1,109 @@
 {
   "clusters": [
     {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 7,
+      "accounts": {
+        "technewsinside": 3,
+        "ctee.fans": 3,
+        "yutinghaosfinance": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 418,
+        "ctee.fans": 49,
+        "yutinghaosfinance": 1008
+      }
+    },
+    {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 2,
+      "size": 4,
       "accounts": {
+        "technewsinside": 2,
         "ctee.fans": 1,
         "TrendForce": 1
       },
       "engagement_by_account": {
+        "technewsinside": 103,
         "ctee.fans": 9,
         "TrendForce": 2
+      }
+    },
+    {
+      "id": "M",
+      "label": "台股市場",
+      "size": 4,
+      "accounts": {
+        "ctee.fans": 3,
+        "yutinghaosfinance": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 37,
+        "yutinghaosfinance": 729
+      }
+    },
+    {
+      "id": "N",
+      "label": "地緣政治 / 政策",
+      "size": 4,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 3
+      },
+      "engagement_by_account": {
+        "technewsinside": 4,
+        "ctee.fans": 26
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 3,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "technewsinside": 11,
+        "ctee.fans": 7
+      }
+    },
+    {
+      "id": "D",
+      "label": "CSP / 資料中心",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 15,
+        "ctee.fans": 4
+      }
+    },
+    {
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 60,
+        "ctee.fans": 10
+      }
+    },
+    {
+      "id": "G",
+      "label": "IC 設計",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "ctee.fans": 17
       }
     },
     {
@@ -27,16 +120,16 @@
       }
     },
     {
-      "id": "M",
-      "label": "台股市場",
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
       "size": 2,
       "accounts": {
-        "ctee.fans": 1,
-        "yutinghaosfinance": 1
+        "technewsinside": 1,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 21,
-        "yutinghaosfinance": 729
+        "technewsinside": 60,
+        "ctee.fans": 10
       }
     },
     {
@@ -51,30 +144,19 @@
       }
     },
     {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 1,
-      "accounts": {
-        "yutinghaosfinance": 1
-      },
-      "engagement_by_account": {
-        "yutinghaosfinance": 1008
-      }
-    },
-    {
-      "id": "I",
-      "label": "電源 / 電力設備",
+      "id": "C",
+      "label": "ASIC / 自研晶片",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 0
+        "ctee.fans": 21
       }
     },
     {
-      "id": "J",
-      "label": "PCB / 載板 / 被動元件",
+      "id": "I",
+      "label": "電源 / 電力設備",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
@@ -93,25 +175,178 @@
       "engagement_by_account": {
         "yutinghaosfinance": 490
       }
-    },
-    {
-      "id": "N",
-      "label": "地緣政治 / 政策",
-      "size": 1,
-      "accounts": {
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "ctee.fans": 9
-      }
     }
   ],
-  "gaps": [],
-  "suggested_entry_points": [],
+  "gaps": [
+    {
+      "cluster_id": "M",
+      "label": "台股市場",
+      "own_count": 0,
+      "competitor_count": 4,
+      "competitor_engagement": 766,
+      "competitors_covering": [
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "八大投顧齊聚光明頂，陸續公布2027年台股展望，普遍預估加權指數高點落在50,000至57,000點，低點則介於33,000至37,500點。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02fcFdJ1Vk7gxnaYmKVhwwhtUMiQFfEqdMdbLiNWcH4yjrNgvkrUicDoUUX2eBe59Cl?__cft__[0]=AZj8IonwzN8-qfbhlHBPp0heRJOKhfVM5-EXDWl_-OcVomINgXDFxH7Uo9Zswx-uV0Rp46b8zBYFtKhIyfHTpnM-K_SkcfG5Nou4q3nXOIXXslOeozHSDRIoP4PgpuTalZoomevaioOPpPKuy2--uErexMTb-b4pub0N6WT_aNrCfotfqhg5uRTrD1E",
+          "timestamp": "2026-12-07T01:06:37.241194+00:00",
+          "interaction": 729
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台股近期劇烈震盪，外資大舉賣超，為擴充護盤銀彈，立法院財政委員會明天（7日）將審查朝野立委所提「國安基金設置條例」，綠委版本主張總規模提高至1兆元；藍委版本則主張提高至2兆元。黨政人士表示...",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0juFdZKC4EMrrY1NBgRGxLi5ATMuVVBqXAV3gFYDndkQWcG93SddFfnuAsg6kgdmfl?__cft__[0]=AZh_nwMzPnqjJNwbI29KFTh0i-NhpjF_xkuWzBERkg-26AVyAyANYy_77JZoD5jDCu3iFjFvN4Pp1ZNNsnpS9SV2srv_KjLSGqKIaukGo37IEtpeIdy7yeWiBKEr5IK_rAh9ivzectYE3AdWK68tpVPqeGvCWqvHHWKfLcvPHtkeQ1d-ePTrC_VM9ik",
+          "timestamp": "2026-12-07T01:03:52.841575+00:00",
+          "interaction": 21
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達牽動台股一波未平、一波又起。外電報導，輝達為配合美國最新出口管制措施，已要求台灣伺服器組裝合作夥伴暫停出貨，儘管有供應鏈出面否認傳聞，但消息恐仍干擾台股氣氛。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02rty5D18dhFo2WsFnrQ8DyZcubfBqidiX8uYTbcVaDZXYXvjaMquuvhFA6wjkHsETl?__cft__[0]=AZjCISdkBhTktq0cHDIa8ql70g0t_YcJ3_3OUbqPwjPsHYjalXg8lNyCgfcxvM2fjvOM-3JEqXHEFzR2BvL75uwYxqahp20ZRYxM9lwprqHZoD88fMUSenKk32C3XyunjkHuxwsNRaJC9aOYNQX2GUX-Tm-IItcxszpbOEvxoR_-RZTdWNJjuP7labI",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 13
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台灣投資人7日上午10時起，首度能在白天透過交易所夜盤買賣美股。綜合金融圈看法，這項變革對國內投資人的影響可歸納為三點：可交易時間拉長、台股與美股的連動性升高，以及夜盤時段買賣價差擴大；其中價差風險尤須留意，下單時應以即時的最佳買賣報價為準，而非參考上一筆成交價格，以免實際成交價與預期落差過大。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0aTEgeKvyg4u71nyzdjw7jZvbjWdpYpq9dq4J5BHvX3joHHec5YSmrYFhArJDkeVxl?__cft__[0]=AZhEMfTtRfFpkafsN9eCU69PjaaDBl-JgIjzEC393Ij50c3EMmvXdZEgFGmIzCcKZw0fbvecjptWZ4BmMK_38N0yS2H4_Xi22RYps45eqN2Ge6LhL-hfhM4OzC0J9gTdr5PoByuORkXMQkZoMGRJ49cn_-91tYWc-25y_Ym_9nDXS8SdN7efDZNtAAc",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 3
+        }
+      ]
+    },
+    {
+      "cluster_id": "N",
+      "label": "地緣政治 / 政策",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 26,
+      "competitors_covering": [
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達牽動台股一波未平、一波又起。外電報導，輝達為配合美國最新出口管制措施，已要求台灣伺服器組裝合作夥伴暫停出貨，儘管有供應鏈出面否認傳聞，但消息恐仍干擾台股氣氛。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02rty5D18dhFo2WsFnrQ8DyZcubfBqidiX8uYTbcVaDZXYXvjaMquuvhFA6wjkHsETl?__cft__[0]=AZjCISdkBhTktq0cHDIa8ql70g0t_YcJ3_3OUbqPwjPsHYjalXg8lNyCgfcxvM2fjvOM-3JEqXHEFzR2BvL75uwYxqahp20ZRYxM9lwprqHZoD88fMUSenKk32C3XyunjkHuxwsNRaJC9aOYNQX2GUX-Tm-IItcxszpbOEvxoR_-RZTdWNJjuP7labI",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 13
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達（NVIDIA）執行長黃仁勳近期赴美國國會接受閉門約談及出席公開聽證會，美議員要求加強晶片管控。至於台灣是否加嚴管制，經濟部今天表示，正依據台美對等貿易協定的承諾以及貿易法的授權，研議擴大高階晶片等高科技貨品的出口管制配套作法...",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0kn32ZZ9FvSKWjCu4sw2DgkvBshLoDf2wJqKfAgAcDnTybZQNd81JBhQaS9mevzi2l?__cft__[0]=AZjTdSSYwnzGClCfbfmqsAnh9NJF796pPtiFw9AzTwYlk1C6vCIVQ62Xt6g26doBqWN2NdxcHUdMA16LpSgbcerNARHMrfJJJUWfEnuS_2xuApxqnlxMWdEaQ2CKmEYF0692V_-CeTmwA6j6o_XIQ_PlUDVvr-5b9xs9nl-ca-uVOW-yqNRJLYnfW0g",
+          "timestamp": "2026-12-07T01:03:52.841575+00:00",
+          "interaction": 9
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "#名家評論\n 2026年台灣經濟成長亮眼，但數字背後卻潛藏嚴重的產業失衡，呈現明顯「K型化」：前三季電子資通產品出口年增高達59.47％，非AI產業卻相當疲弱，甚至呈現衰退。隨著美國期中選舉落幕、民主黨重掌參眾兩院，不僅為AI監管、晶片出口管制與財政政策增添變數，全球主要雲端服務業者（CSP）也正面臨資本支出與自由現金流縮減的市場檢驗。…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid05NbWcKodw2EWRmFWNbskAuDXYF559DvFvD5KMYJ8Q5HHB6rPrcf6euMCVoEBs3zcl?__cft__[0]=AZim2e1-q37OFk9VAT4CPDMuO5Bs2sMPOJ4rMWYQ46Dj3khVsXWCtJe2TJ9KMmRkIvz0vyLeEnHXADfSU5OXo30sp-978CtmCTlfGwV2IKy18lChEmeb0IwBmsdHjXQ6dngCkq6nHHwOi5okONvWIeGVGaBL3u8UU9hEp3lfXPRKb5mbNNOboX0DTkA",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 4
+        }
+      ]
+    }
+  ],
+  "suggested_entry_points": [
+    {
+      "cluster_id": "M",
+      "label": "台股市場",
+      "own_count": 0,
+      "competitor_count": 4,
+      "competitor_engagement": 766,
+      "competitors_covering": [
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "八大投顧齊聚光明頂，陸續公布2027年台股展望，普遍預估加權指數高點落在50,000至57,000點，低點則介於33,000至37,500點。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02fcFdJ1Vk7gxnaYmKVhwwhtUMiQFfEqdMdbLiNWcH4yjrNgvkrUicDoUUX2eBe59Cl?__cft__[0]=AZj8IonwzN8-qfbhlHBPp0heRJOKhfVM5-EXDWl_-OcVomINgXDFxH7Uo9Zswx-uV0Rp46b8zBYFtKhIyfHTpnM-K_SkcfG5Nou4q3nXOIXXslOeozHSDRIoP4PgpuTalZoomevaioOPpPKuy2--uErexMTb-b4pub0N6WT_aNrCfotfqhg5uRTrD1E",
+          "timestamp": "2026-12-07T01:06:37.241194+00:00",
+          "interaction": 729
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台股近期劇烈震盪，外資大舉賣超，為擴充護盤銀彈，立法院財政委員會明天（7日）將審查朝野立委所提「國安基金設置條例」，綠委版本主張總規模提高至1兆元；藍委版本則主張提高至2兆元。黨政人士表示...",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0juFdZKC4EMrrY1NBgRGxLi5ATMuVVBqXAV3gFYDndkQWcG93SddFfnuAsg6kgdmfl?__cft__[0]=AZh_nwMzPnqjJNwbI29KFTh0i-NhpjF_xkuWzBERkg-26AVyAyANYy_77JZoD5jDCu3iFjFvN4Pp1ZNNsnpS9SV2srv_KjLSGqKIaukGo37IEtpeIdy7yeWiBKEr5IK_rAh9ivzectYE3AdWK68tpVPqeGvCWqvHHWKfLcvPHtkeQ1d-ePTrC_VM9ik",
+          "timestamp": "2026-12-07T01:03:52.841575+00:00",
+          "interaction": 21
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達牽動台股一波未平、一波又起。外電報導，輝達為配合美國最新出口管制措施，已要求台灣伺服器組裝合作夥伴暫停出貨，儘管有供應鏈出面否認傳聞，但消息恐仍干擾台股氣氛。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02rty5D18dhFo2WsFnrQ8DyZcubfBqidiX8uYTbcVaDZXYXvjaMquuvhFA6wjkHsETl?__cft__[0]=AZjCISdkBhTktq0cHDIa8ql70g0t_YcJ3_3OUbqPwjPsHYjalXg8lNyCgfcxvM2fjvOM-3JEqXHEFzR2BvL75uwYxqahp20ZRYxM9lwprqHZoD88fMUSenKk32C3XyunjkHuxwsNRaJC9aOYNQX2GUX-Tm-IItcxszpbOEvxoR_-RZTdWNJjuP7labI",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 13
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台灣投資人7日上午10時起，首度能在白天透過交易所夜盤買賣美股。綜合金融圈看法，這項變革對國內投資人的影響可歸納為三點：可交易時間拉長、台股與美股的連動性升高，以及夜盤時段買賣價差擴大；其中價差風險尤須留意，下單時應以即時的最佳買賣報價為準，而非參考上一筆成交價格，以免實際成交價與預期落差過大。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0aTEgeKvyg4u71nyzdjw7jZvbjWdpYpq9dq4J5BHvX3joHHec5YSmrYFhArJDkeVxl?__cft__[0]=AZhEMfTtRfFpkafsN9eCU69PjaaDBl-JgIjzEC393Ij50c3EMmvXdZEgFGmIzCcKZw0fbvecjptWZ4BmMK_38N0yS2H4_Xi22RYps45eqN2Ge6LhL-hfhM4OzC0J9gTdr5PoByuORkXMQkZoMGRJ49cn_-91tYWc-25y_Ym_9nDXS8SdN7efDZNtAAc",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 3
+        }
+      ]
+    },
+    {
+      "cluster_id": "N",
+      "label": "地緣政治 / 政策",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 26,
+      "competitors_covering": [
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達牽動台股一波未平、一波又起。外電報導，輝達為配合美國最新出口管制措施，已要求台灣伺服器組裝合作夥伴暫停出貨，儘管有供應鏈出面否認傳聞，但消息恐仍干擾台股氣氛。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02rty5D18dhFo2WsFnrQ8DyZcubfBqidiX8uYTbcVaDZXYXvjaMquuvhFA6wjkHsETl?__cft__[0]=AZjCISdkBhTktq0cHDIa8ql70g0t_YcJ3_3OUbqPwjPsHYjalXg8lNyCgfcxvM2fjvOM-3JEqXHEFzR2BvL75uwYxqahp20ZRYxM9lwprqHZoD88fMUSenKk32C3XyunjkHuxwsNRaJC9aOYNQX2GUX-Tm-IItcxszpbOEvxoR_-RZTdWNJjuP7labI",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 13
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "輝達（NVIDIA）執行長黃仁勳近期赴美國國會接受閉門約談及出席公開聽證會，美議員要求加強晶片管控。至於台灣是否加嚴管制，經濟部今天表示，正依據台美對等貿易協定的承諾以及貿易法的授權，研議擴大高階晶片等高科技貨品的出口管制配套作法...",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0kn32ZZ9FvSKWjCu4sw2DgkvBshLoDf2wJqKfAgAcDnTybZQNd81JBhQaS9mevzi2l?__cft__[0]=AZjTdSSYwnzGClCfbfmqsAnh9NJF796pPtiFw9AzTwYlk1C6vCIVQ62Xt6g26doBqWN2NdxcHUdMA16LpSgbcerNARHMrfJJJUWfEnuS_2xuApxqnlxMWdEaQ2CKmEYF0692V_-CeTmwA6j6o_XIQ_PlUDVvr-5b9xs9nl-ca-uVOW-yqNRJLYnfW0g",
+          "timestamp": "2026-12-07T01:03:52.841575+00:00",
+          "interaction": 9
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "#名家評論\n 2026年台灣經濟成長亮眼，但數字背後卻潛藏嚴重的產業失衡，呈現明顯「K型化」：前三季電子資通產品出口年增高達59.47％，非AI產業卻相當疲弱，甚至呈現衰退。隨著美國期中選舉落幕、民主黨重掌參眾兩院，不僅為AI監管、晶片出口管制與財政政策增添變數，全球主要雲端服務業者（CSP）也正面臨資本支出與自由現金流縮減的市場檢驗。…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid05NbWcKodw2EWRmFWNbskAuDXYF559DvFvD5KMYJ8Q5HHB6rPrcf6euMCVoEBs3zcl?__cft__[0]=AZim2e1-q37OFk9VAT4CPDMuO5Bs2sMPOJ4rMWYQ46Dj3khVsXWCtJe2TJ9KMmRkIvz0vyLeEnHXADfSU5OXo30sp-978CtmCTlfGwV2IKy18lChEmeb0IwBmsdHjXQ6dngCkq6nHHwOi5okONvWIeGVGaBL3u8UU9hEp3lfXPRKb5mbNNOboX0DTkA",
+          "timestamp": "2026-12-07T02:50:38.955234+00:00",
+          "interaction": 4
+        }
+      ]
+    }
+  ],
   "window": {
-    "start_utc": "2026-12-06T21:06:37.241194+00:00",
-    "end_utc": "2026-12-07T01:06:37.241194+00:00",
-    "start_tw": "Dec 07, 05:06",
-    "end_tw": "Dec 07, 09:06"
+    "start_utc": "2026-12-06T22:50:38.955234+00:00",
+    "end_utc": "2026-12-07T02:50:38.955234+00:00",
+    "start_tw": "Dec 07, 06:50",
+    "end_tw": "Dec 07, 10:50"
   }
 }
