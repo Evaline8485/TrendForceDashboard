@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-07T02:50:38.955234+00:00",
+  "generated_at": "2026-12-07T04:10:59.080338+00:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-06T22:50:38.955234+00:00",
-    "end_utc": "2026-12-07T02:50:38.955234+00:00",
-    "start_tw": "Dec 07, 06:50",
-    "end_tw": "Dec 07, 10:50"
+    "start_utc": "2026-12-07T00:10:59.080338+00:00",
+    "end_utc": "2026-12-07T04:10:59.080338+00:00",
+    "start_tw": "Dec 07, 08:10",
+    "end_tw": "Dec 07, 12:10"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 54,
+      "total_posts": 104,
       "sentiment_counts": {
-        "negative": 21,
-        "neutral": 13,
-        "positive": 20
+        "neutral": 35,
+        "positive": 39,
+        "negative": 30
       },
       "sentiment_share": {
-        "negative": 0.389,
-        "neutral": 0.241,
-        "positive": 0.37
+        "neutral": 0.337,
+        "positive": 0.375,
+        "negative": 0.288
       },
       "top_terms": [
         "查看",
@@ -27,8 +27,8 @@
         "更多",
         "查看更",
         "看更多",
-        "出口",
         "輝達",
+        "出口",
         "台積",
         "積電",
         "台積電"
@@ -36,21 +36,86 @@
     },
     "temperature_bar": [
       {
-        "topic_id": 4,
-        "label": "輝達",
-        "heat": 90.0,
-        "volume": 2,
-        "engagement": 66,
+        "topic_id": 3,
+        "label": "nvidia / huang / jensen / interview",
+        "heat": 72.9,
+        "volume": 3,
+        "engagement": 110,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "輝達 / nvidia",
+        "heat": 64.3,
+        "volume": 3,
+        "engagement": 70,
         "entities": [
           "輝達",
-          "解套"
+          "伺服器",
+          "西亞",
+          "上海",
+          "美國"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 2,
+        "topic_id": 16,
+        "label": "driven",
+        "heat": 50.0,
+        "volume": 1,
+        "engagement": 377,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 15,
+        "label": "ssd / mflashkv / kv / minimax",
+        "heat": 45.7,
+        "volume": 2,
+        "engagement": 170,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 18,
+        "label": "lu / mrf / boost / markets",
+        "heat": 32.5,
+        "volume": 2,
+        "engagement": 108,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "司法部長稱查無黃仁勳犯罪證據 / 馬斯克力挺",
+        "heat": 30.5,
+        "volume": 2,
+        "engagement": 99,
+        "entities": [
+          "黃仁勳",
+          "司法部",
+          "馬斯克",
+          "美國",
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "hbm / micron / pricing / mizuho",
+        "heat": 29.9,
+        "volume": 2,
+        "engagement": 96,
+        "entities": [
+          "瑞穗"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
         "label": "華碩",
-        "heat": 90.0,
+        "heat": 24.3,
         "volume": 2,
         "engagement": 70,
         "entities": [
@@ -63,11 +128,48 @@
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "台積電",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 15,
+        "topic_id": 11,
+        "label": "emib / tsmc / intel / google",
+        "heat": 19.8,
+        "volume": 2,
+        "engagement": 49,
+        "entities": [
+          "台積電",
+          "聯發科",
+          "美國",
+          "英特爾",
+          "谷歌"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 14,
+        "label": "samsung / sk / ddr / trump",
+        "heat": 19.2,
+        "volume": 2,
+        "engagement": 46,
+        "entities": [
+          "三星",
+          "韓國",
+          "伺服器"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "amzn / nvda / googl / nvidia",
+        "heat": 18.8,
+        "volume": 2,
+        "engagement": 44,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "asml / 台積電 / 先進微影拚微縮 / 日本光罩材料鏈正迎來升級",
+        "heat": 13.0,
+        "volume": 2,
+        "engagement": 17,
         "entities": [
           "台積電",
           "三星",
@@ -77,26 +179,11 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "台積電 / 輝達",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 4,
-        "entities": [
-          "司法部",
-          "輝達",
-          "台積電",
-          "國安",
-          "亞洲"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 9,
-        "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 0,
+        "topic_id": 17,
+        "label": "年論壇 / 金融前瞻 / 即將登場 / live直播",
+        "heat": 11.5,
+        "volume": 2,
+        "engagement": 10,
         "entities": [
           "高峰",
           "亞洲"
@@ -104,22 +191,67 @@
         "is_catchall": false
       },
       {
-        "topic_id": 5,
-        "label": "nvidia / 輝達",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 9,
+        "topic_id": 9,
+        "label": "台商投資 / 中國進出口銀行 / 市場風險才是影響 / 祭出銀彈能解開哪種僵局",
+        "heat": 10.6,
+        "volume": 2,
+        "engagement": 6,
+        "entities": [
+          "中國"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 19,
+        "label": "neocloud / 輝達 / 全球逾一成需求面臨轉移 / 首當其衝",
+        "heat": 10.6,
+        "volume": 2,
+        "engagement": 6,
+        "entities": [
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "megaspeed / 台積電 / 輝達 / 美司法部稱查無犯罪證據",
+        "heat": 10.4,
+        "volume": 2,
+        "engagement": 5,
         "entities": [
           "輝達",
-          "黃仁勳",
-          "國國會",
-          "美議員",
-          "台灣"
+          "台積電",
+          "司法部",
+          "國安",
+          "亞洲"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "那斯達克 / nysearca / 美股 / 華爾街造市商得先扛住流動性考驗",
+        "heat": 10.2,
+        "volume": 2,
+        "engagement": 4,
+        "entities": [
+          "那斯",
+          "加密",
+          "拉長",
+          "華爾街"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 6,
+        "label": "美股交易時間將迎來近百年最大變革",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 3,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
         "label": "trainium / aws",
         "heat": 10.0,
         "volume": 1,
@@ -134,35 +266,17 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
+        "topic_id": 0,
+        "label": "其他（未分群，66 篇）",
         "heat": 10.0,
-        "volume": 1,
-        "engagement": 10,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 7,
-        "label": "nvidia / trainium / aws",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 2,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "其他（未分群，43 篇）",
-        "heat": 10.0,
-        "volume": 43,
-        "engagement": 9722,
+        "volume": 66,
+        "engagement": 13418,
         "entities": [
           "美國",
-          "台積電",
           "台灣",
+          "台積電",
           "輝達",
-          "普及"
+          "上路"
         ],
         "is_catchall": true
       }
@@ -170,202 +284,203 @@
     "named_entities": [
       {
         "entity": "台積電",
-        "count": 12
-      },
-      {
-        "entity": "美國",
-        "count": 12
-      },
-      {
-        "entity": "台灣",
-        "count": 12
+        "count": 18
       },
       {
         "entity": "輝達",
-        "count": 9
+        "count": 16
+      },
+      {
+        "entity": "美國",
+        "count": 14
+      },
+      {
+        "entity": "台灣",
+        "count": 13
       },
       {
         "entity": "司法部",
-        "count": 2
+        "count": 6
       },
       {
         "entity": "黃仁勳",
-        "count": 2
-      },
-      {
-        "entity": "英特爾",
-        "count": 2
-      },
-      {
-        "entity": "日本",
-        "count": 2
-      },
-      {
-        "entity": "華碩",
-        "count": 2
-      },
-      {
-        "entity": "國安",
-        "count": 2
-      },
-      {
-        "entity": "亞洲",
-        "count": 2
+        "count": 6
       },
       {
         "entity": "伺服器",
-        "count": 2
+        "count": 5
       },
       {
-        "entity": "普及",
-        "count": 2
-      },
-      {
-        "entity": "加密",
-        "count": 1
+        "entity": "三星",
+        "count": 5
       },
       {
         "entity": "那斯",
-        "count": 1
+        "count": 4
+      },
+      {
+        "entity": "上路",
+        "count": 3
+      },
+      {
+        "entity": "國安",
+        "count": 3
+      },
+      {
+        "entity": "亞洲",
+        "count": 3
+      },
+      {
+        "entity": "中國",
+        "count": 3
+      },
+      {
+        "entity": "英特爾",
+        "count": 3
+      },
+      {
+        "entity": "日本",
+        "count": 3
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-06T22:50:38.955228+00:00",
-        "bucket_end": "2026-12-06T23:07:47.526657+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-06T23:07:47.526657+00:00",
-        "bucket_end": "2026-12-06T23:24:56.098086+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-06T23:24:56.098086+00:00",
-        "bucket_end": "2026-12-06T23:42:04.669515+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-06T23:42:04.669515+00:00",
-        "bucket_end": "2026-12-06T23:59:13.240944+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-06T23:59:13.240944+00:00",
-        "bucket_end": "2026-12-07T00:16:21.812373+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-07T00:16:21.812373+00:00",
-        "bucket_end": "2026-12-07T00:33:30.383802+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 16.8,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-07T00:33:30.383802+00:00",
-        "bucket_end": "2026-12-07T00:50:38.955231+00:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 2,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 2,
+        "bucket_start": "2026-12-07T00:10:59.080332+00:00",
+        "bucket_end": "2026-12-07T00:28:07.651761+00:00",
+        "positive": 5,
+        "neutral": 4,
+        "negative": 1,
+        "positive_engagement": 233,
+        "neutral_engagement": 449,
+        "negative_engagement": 28,
+        "net_sentiment": 40.0,
+        "post_count": 10,
+        "engagement": 710,
         "top_topics": [
           {
-            "topic_id": 7,
-            "label": "nvidia / trainium / aws",
+            "topic_id": 3,
+            "label": "nvidia / huang / jensen / interview",
+            "count": 3
+          },
+          {
+            "topic_id": 16,
+            "label": "driven",
+            "count": 1
+          },
+          {
+            "topic_id": 4,
+            "label": "hbm / micron / pricing / mizuho",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "👀 Amazon’s Trainium3SR and NVIDIA’s Cerebras partnership put SRAM in the spotlight! With Samsung reportedly producing NVIDIA’s Groq 3 LPU on 4nm, could rising SRAM demand give its foundry business a b",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7535504712448573440/",
-            "interaction": 2
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "This wave of AI-driven cyberattacks will trigger a new hardware refresh cycle.  It’s Y2K all over again.  Analysis from Citrini Research.",
+            "url": "https://x.com/jukan05/status/2129733965498167425",
+            "interaction": 377
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "CIA Director John Ratcliffe said Alice Huang, the businesswoman at the center of the Nvidia scandal, had contact with Chinese intelligence, in an interview with Fox News. He added that Jensen Huang, w",
+            "url": "https://x.com/dnystedt/status/2129732396971110881",
+            "interaction": 70
           }
         ],
-        "net_sentiment_smoothed": 16.8,
+        "net_sentiment_smoothed": 43.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-07T00:50:38.955231+00:00",
-        "bucket_end": "2026-12-07T01:07:47.526660+00:00",
+        "bucket_start": "2026-12-07T00:28:07.651761+00:00",
+        "bucket_end": "2026-12-07T00:45:16.223190+00:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 76,
+        "neutral_engagement": 1,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 77,
+        "top_topics": [
+          {
+            "topic_id": 19,
+            "label": "neocloud / 輝達 / 全球逾一成需求面臨轉移 / 首當其衝",
+            "count": 1
+          },
+          {
+            "topic_id": 4,
+            "label": "hbm / micron / pricing / mizuho",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Mizuho on Micron's HBM revenue:  \"Despite pricing concerns for the majority of the memory space heading into 2027E, we believe HBM pricing will be strong, driven mostly by HBM4, which we see up >100% ",
+            "url": "https://x.com/pequityresearch/status/2129736579425947911",
+            "interaction": 76
+          },
+          {
+            "handle": "technews_tw",
+            "platform": "X",
+            "text": "合法出口的 GPU 仍遭遠端算力封鎖，讓 #輝達 與 #NeoCloud 首當其衝，全球逾一成需求面臨轉移。 dlvr.​it/TWcdcF",
+            "url": "https://x.com/technews_tw/status/2129736313800917434",
+            "interaction": 1
+          }
+        ],
+        "net_sentiment_smoothed": 28.6,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T00:45:16.223190+00:00",
+        "bucket_end": "2026-12-07T01:02:24.794619+00:00",
+        "positive": 2,
+        "neutral": 3,
+        "negative": 0,
+        "positive_engagement": 45,
+        "neutral_engagement": 104,
+        "negative_engagement": 0,
+        "net_sentiment": 40.0,
+        "post_count": 5,
+        "engagement": 149,
+        "top_topics": [
+          {
+            "topic_id": 1,
+            "label": "asml / 台積電 / 先進微影拚微縮 / 日本光罩材料鏈正迎來升級",
+            "count": 1
+          },
+          {
+            "topic_id": 12,
+            "label": "amzn / nvda / googl / nvidia",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Apple pushing CPO now?🤔  $AAPL",
+            "url": "https://x.com/pequityresearch/status/2129742068238930275",
+            "interaction": 90
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Good morning, Asia. While you were sleeping, our most-read article was about a damning ruling that lays bare the role of the football club’s most senior executives in its efforts to circumvent Premier",
+            "url": "https://x.com/FT/status/2129739721852989902",
+            "interaction": 43
+          }
+        ],
+        "net_sentiment_smoothed": 12.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T01:02:24.794619+00:00",
+        "bucket_end": "2026-12-07T01:19:33.366048+00:00",
         "positive": 6,
         "neutral": 4,
         "negative": 9,
@@ -377,13 +492,13 @@
         "engagement": 8764,
         "top_topics": [
           {
-            "topic_id": 9,
-            "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
+            "topic_id": 17,
+            "label": "年論壇 / 金融前瞻 / 即將登場 / live直播",
             "count": 1
           },
           {
             "topic_id": 5,
-            "label": "nvidia / 輝達",
+            "label": "輝達 / nvidia",
             "count": 1
           }
         ],
@@ -403,86 +518,131 @@
             "interaction": 1271
           }
         ],
-        "net_sentiment_smoothed": 16.8,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-07T01:07:47.526660+00:00",
-        "bucket_end": "2026-12-07T01:24:56.098089+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 16.8,
+        "net_sentiment_smoothed": 4.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-07T01:24:56.098089+00:00",
-        "bucket_end": "2026-12-07T01:42:04.669518+00:00",
+        "bucket_start": "2026-12-07T01:19:33.366048+00:00",
+        "bucket_end": "2026-12-07T01:36:41.937477+00:00",
         "positive": 0,
-        "neutral": 0,
-        "negative": 0,
+        "neutral": 2,
+        "negative": 2,
         "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": -3.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-07T01:42:04.669518+00:00",
-        "bucket_end": "2026-12-07T01:59:13.240947+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-07T01:59:13.240947+00:00",
-        "bucket_end": "2026-12-07T02:16:21.812376+00:00",
-        "positive": 7,
-        "neutral": 7,
-        "negative": 7,
-        "positive_engagement": 189,
-        "neutral_engagement": 471,
-        "negative_engagement": 302,
-        "net_sentiment": 0.0,
-        "post_count": 21,
-        "engagement": 962,
+        "neutral_engagement": 2,
+        "negative_engagement": 33,
+        "net_sentiment": -50.0,
+        "post_count": 4,
+        "engagement": 35,
         "top_topics": [
           {
-            "topic_id": 4,
-            "label": "輝達",
+            "topic_id": 2,
+            "label": "那斯達克 / nysearca / 美股 / 華爾街造市商得先扛住流動性考驗",
+            "count": 1
+          },
+          {
+            "topic_id": 7,
+            "label": "司法部長稱查無黃仁勳犯罪證據 / 馬斯克力挺",
+            "count": 1
+          },
+          {
+            "topic_id": 9,
+            "label": "台商投資 / 中國進出口銀行 / 市場風險才是影響 / 祭出銀彈能解開哪種僵局",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Every technological revolution in history has led to big gains and big losses in the market  $GOOGL $MSFT $META $NVDA $ANT $AMZN",
+            "url": "https://x.com/pequityresearch/status/2129750976470904967",
+            "interaction": 32
+          },
+          {
+            "handle": "technews_tw",
+            "platform": "X",
+            "text": "對決加密貨幣全天候交易，#那斯達克 與 #NYSEArca 啟動 #美股 23/5 新制，夜盤占比卻不到 1%，拉長交易真能換來定價效率？華爾街造市商得先扛住流動性考驗。 dlvr.​it/TWcfKG",
+            "url": "https://x.com/technews_tw/status/2129751017374048477",
+            "interaction": 1
+          }
+        ],
+        "net_sentiment_smoothed": -4.4,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T01:36:41.937477+00:00",
+        "bucket_end": "2026-12-07T01:53:50.508906+00:00",
+        "positive": 2,
+        "neutral": 0,
+        "negative": 2,
+        "positive_engagement": 180,
+        "neutral_engagement": 0,
+        "negative_engagement": 39,
+        "net_sentiment": 0.0,
+        "post_count": 4,
+        "engagement": 219,
+        "top_topics": [
+          {
+            "topic_id": 6,
+            "label": "美股交易時間將迎來近百年最大變革",
+            "count": 1
+          },
+          {
+            "topic_id": 15,
+            "label": "ssd / mflashkv / kv / minimax",
+            "count": 1
+          },
+          {
+            "topic_id": 14,
+            "label": "samsung / sk / ddr / trump",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "Great write-up, @RyanLeeMiniMax. Glad to see the @MiniMax_AI team open-source MFlashKV.  M4 selects the KV blocks each attention layer needs two layers in advance. That gives the GPU time to fetch the",
+            "url": "https://x.com/SemiAnalysis_/status/2129754315351052398",
+            "interaction": 164
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "President Trump on Friday threatened up to 200% tariffs in one speech, and 300% in another on companies that fail to build factories in the US, which South Korea media said puts pressure on Samsung an",
+            "url": "https://x.com/dnystedt/status/2129753815842951355",
+            "interaction": 37
+          }
+        ],
+        "net_sentiment_smoothed": -5.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T01:53:50.508906+00:00",
+        "bucket_end": "2026-12-07T02:10:59.080335+00:00",
+        "positive": 9,
+        "neutral": 8,
+        "negative": 8,
+        "positive_engagement": 213,
+        "neutral_engagement": 479,
+        "negative_engagement": 396,
+        "net_sentiment": 4.0,
+        "post_count": 25,
+        "engagement": 1088,
+        "top_topics": [
+          {
+            "topic_id": 8,
+            "label": "megaspeed / 台積電 / 輝達 / 美司法部稱查無犯罪證據",
             "count": 2
           },
           {
-            "topic_id": 8,
-            "label": "台積電",
+            "topic_id": 6,
+            "label": "美股交易時間將迎來近百年最大變革",
             "count": 1
           },
           {
             "topic_id": 2,
-            "label": "華碩",
+            "label": "那斯達克 / nysearca / 美股 / 華爾街造市商得先扛住流動性考驗",
             "count": 1
           }
         ],
@@ -502,29 +662,205 @@
             "interaction": 98
           }
         ],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": -2.5,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-07T02:16:21.812376+00:00",
-        "bucket_end": "2026-12-07T02:33:30.383805+00:00",
-        "positive": 0,
+        "bucket_start": "2026-12-07T02:10:59.080335+00:00",
+        "bucket_end": "2026-12-07T02:28:07.651764+00:00",
+        "positive": 2,
         "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
+        "negative": 1,
+        "positive_engagement": 77,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "negative_engagement": 3,
+        "net_sentiment": 33.3,
+        "post_count": 3,
+        "engagement": 80,
+        "top_topics": [
+          {
+            "topic_id": 18,
+            "label": "lu / mrf / boost / markets",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "The French presidential hopeful said if she won power next year she wanted France, Italy and Spain ‘to work in concert’ towards a Europe of nations with less power for Brussels mrf.lu/2nzYt",
+            "url": "https://x.com/FT/status/2129762194082402394",
+            "interaction": 75
+          },
+          {
+            "handle": "technews_tw",
+            "platform": "X",
+            "text": "單一客戶貢獻近兩成營收，#輝達 治理風波讓 #SK海力士 與 #台積電 集中風險浮現，面對買方自研 #HBM，大單優勢能維持多久？供應鏈的議價主導權正悄悄易主。 dlvr.​it/TWcfmK",
+            "url": "https://x.com/technews_tw/status/2129761433634361473",
+            "interaction": 3
+          }
+        ],
+        "net_sentiment_smoothed": 10.1,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-07T02:33:30.383805+00:00",
-        "bucket_end": "2026-12-07T02:50:38.955234+00:00",
+        "bucket_start": "2026-12-07T02:28:07.651764+00:00",
+        "bucket_end": "2026-12-07T02:45:16.223193+00:00",
+        "positive": 0,
+        "neutral": 3,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 10,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 3,
+        "engagement": 10,
+        "top_topics": [
+          {
+            "topic_id": 5,
+            "label": "輝達 / nvidia",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "statementdog",
+            "platform": "X",
+            "text": "DRAM pricing may be leveling off at Nanya (2408 TT).   Management expects its DRAM selling prices to stay roughly flat from here, according to a Dec. 7 Goldman Sachs report. It also said DDR4 spot pri",
+            "url": "https://x.com/statementdog/status/2129766154898137107",
+            "interaction": 9
+          },
+          {
+            "handle": "technews_tw",
+            "platform": "X",
+            "text": "#SK海力士 旗下 #Solidigm 放棄 450 億美元紐約廠，美方卡關大連設備反阻本土投資，莫非剛好順應 #NANDFlash 降溫？記憶體擴產已被迫踩煞車。 dlvr.​it/TWcfwS",
+            "url": "https://x.com/technews_tw/status/2129766044021768599",
+            "interaction": 1
+          }
+        ],
+        "net_sentiment_smoothed": 30.1,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T02:45:16.223193+00:00",
+        "bucket_end": "2026-12-07T03:02:24.794622+00:00",
+        "positive": 7,
+        "neutral": 3,
+        "negative": 5,
+        "positive_engagement": 122,
+        "neutral_engagement": 26,
+        "negative_engagement": 58,
+        "net_sentiment": 13.3,
+        "post_count": 15,
+        "engagement": 206,
+        "top_topics": [
+          {
+            "topic_id": 15,
+            "label": "ssd / mflashkv / kv / minimax",
+            "count": 1
+          },
+          {
+            "topic_id": 11,
+            "label": "emib / tsmc / intel / google",
+            "count": 1
+          },
+          {
+            "topic_id": 10,
+            "label": "華碩",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "ctee.fans",
+            "platform": "Facebook",
+            "text": "點餐喊加蛋的人注意了！…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid05VuuFuNY8kNRfKuhGxGtFXJSkxVm7T5vsBAR8vDfr3i6wYh9yx5zEgSj9suoSpNZl?__cft__[0]=AZgAm5Q1nhoSLSnHDvVte6ILn-_VA1jDoN-EEqPHp0iVwNwLWEelIy-pCOl-9Lyqu7TOTGjW-PvKTllnj-DJPmMOW5_nRZqNlSB1r-fWraakKVar036Wf_wFFNeCbLnw52llWc_bJvXZjFtl9mtu4R0fgF9joeMNTfR8MUCwbhQHv29aONqJnL0ykYc",
+            "interaction": 41
+          },
+          {
+            "handle": "ctee.fans",
+            "platform": "Facebook",
+            "text": "各位大股東們請注意！…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid02CqiqLtBeR7G1RZ2LMJV1DMGUfCVrmX2cTPvSnqZP9gi2jq3YvXVvXFPznwkwc9z1l?__cft__[0]=AZj46V0pMRZDWkVsUf9DsB28J39nkTwosabQHHmq3-pFd1ajXk7NdE48U2FPbtNdsmyuFOgAGhWM8rs2btdidbCWMIcklXmPSIuBlDGa4lsvjBmQycI6IEqiMhRv8eNWIVu3iYI3f2dn5-kRtgTMkgQl0Z2T4DYunEMcNoSJdlYJZwQ72WrxihwgQyA",
+            "interaction": 30
+          }
+        ],
+        "net_sentiment_smoothed": 39.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T03:02:24.794622+00:00",
+        "bucket_end": "2026-12-07T03:19:33.366051+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 9,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 9,
+        "top_topics": [
+          {
+            "topic_id": 14,
+            "label": "samsung / sk / ddr / trump",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "Android Headlines〈三星、SK 海力士一年內兩度吞下記憶體載板漲價，下一支手機可能感受得到〉  1、這次漲了多少 1）根據韓國電子新聞（ET News），三星電子（Samsung Electronics, 005930.KS）最近同意，PC 和伺服器用的 DDR5 記憶體封裝載板，付給供應商的價格調漲約 15%。 2）今年上半年，三星和 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2129776471619322227",
+            "interaction": 9
+          }
+        ],
+        "net_sentiment_smoothed": 32.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T03:19:33.366051+00:00",
+        "bucket_end": "2026-12-07T03:36:41.937480+00:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 33,
+        "neutral_engagement": 34,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 67,
+        "top_topics": [
+          {
+            "topic_id": 18,
+            "label": "lu / mrf / boost / markets",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Wall Street begins 23-hour trading",
+            "url": "https://x.com/FT/status/2129779762511946112",
+            "interaction": 34
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "A massive shift in global markets has begun as US stock exchanges start round-the-clock trading, in a move that is expected to boost liquidity during Asian hours and challenge local bourses mrf.lu/2nh",
+            "url": "https://x.com/FT/status/2129781250277744747",
+            "interaction": 33
+          }
+        ],
+        "net_sentiment_smoothed": 52.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T03:36:41.937480+00:00",
+        "bucket_end": "2026-12-07T03:53:50.508909+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -536,109 +872,40 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": 62.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-07T03:53:50.508909+00:00",
+        "bucket_end": "2026-12-07T04:10:59.080338+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 18,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 18,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "How do you drill billions of holes through 300+ layers of NAND? Freeze the wafer.",
+            "url": "https://x.com/SemiAnalysis_/status/2129788205088080171",
+            "interaction": 18
+          }
+        ],
+        "net_sentiment_smoothed": 50.0,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 4,
-        "label": "輝達",
+        "topic_id": 5,
+        "label": "輝達 / nvidia",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -50.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 2,
-        "label": "華碩",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -654,6 +921,100 @@
           {
             "net_sentiment": 100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 3,
+        "label": "nvidia / huang / jensen / interview",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -667,90 +1028,8 @@
       },
       {
         "topic_id": 8,
-        "label": "台積電",
+        "label": "megaspeed / 台積電 / 輝達 / 美司法部稱查無犯罪證據",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 0,
-        "label": "台積電 / 輝達",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -777,53 +1056,11 @@
           },
           {
             "net_sentiment": 100.0,
-            "volume": 1
+            "volume": 2
           },
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 9,
-        "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -852,8 +1089,8 @@
         ]
       },
       {
-        "topic_id": 5,
-        "label": "nvidia / 輝達",
+        "topic_id": 6,
+        "label": "美股交易時間將迎來近百年最大變革",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -876,16 +1113,140 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
+            "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "那斯達克 / nysearca / 美股 / 華爾街造市商得先扛住流動性考驗",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 7,
+        "label": "司法部長稱查無黃仁勳犯罪證據 / 馬斯克力挺",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -916,10 +1277,46 @@
     ],
     "coverage_focus_ranking": [
       {
+        "handle": "SemiAnalysis_",
+        "platform": "X",
+        "top_topic_id": 15,
+        "top_topic_label": "ssd / mflashkv / kv / minimax",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "tphuang",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，66 篇）",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": 18,
+        "top_topic_label": "lu / mrf / boost / markets",
+        "focus_share": 1.0,
+        "post_count": 6,
+        "unclustered_posts": 4
+      },
+      {
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
-        "top_topic_id": 1,
-        "top_topic_label": "其他（未分群，43 篇）",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，66 篇）",
+        "focus_share": 1.0,
+        "post_count": 10,
+        "unclustered_posts": 10
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，66 篇）",
         "focus_share": 1.0,
         "post_count": 10,
         "unclustered_posts": 10
@@ -927,34 +1324,158 @@
       {
         "handle": "TrendForce",
         "platform": "LinkedIn",
-        "top_topic_id": 7,
-        "top_topic_label": "nvidia / trainium / aws",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，66 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "jukan05",
+        "platform": "X",
+        "top_topic_id": 16,
+        "top_topic_label": "driven",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
       },
       {
-        "handle": "technewsinside",
-        "platform": "Facebook",
+        "handle": "statementdog",
+        "platform": "X",
+        "top_topic_id": 12,
+        "top_topic_label": "amzn / nvda / googl / nvidia",
+        "focus_share": 0.5,
+        "post_count": 3,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "dnystedt",
+        "platform": "X",
+        "top_topic_id": 3,
+        "top_topic_label": "nvidia / huang / jensen / interview",
+        "focus_share": 0.5,
+        "post_count": 6,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
         "top_topic_id": 4,
-        "top_topic_label": "輝達",
-        "focus_share": 0.4,
-        "post_count": 21,
-        "unclustered_posts": 16
+        "top_topic_label": "hbm / micron / pricing / mizuho",
+        "focus_share": 0.5,
+        "post_count": 4,
+        "unclustered_posts": 2
       },
       {
         "handle": "ctee.fans",
         "platform": "Facebook",
-        "top_topic_id": 2,
-        "top_topic_label": "華碩",
-        "focus_share": 0.2,
+        "top_topic_id": 17,
+        "top_topic_label": "年論壇 / 金融前瞻 / 即將登場 / live直播",
+        "focus_share": 0.333,
         "post_count": 22,
-        "unclustered_posts": 17
+        "unclustered_posts": 16
+      },
+      {
+        "handle": "QQ_Timmy",
+        "platform": "X",
+        "top_topic_id": 15,
+        "top_topic_label": "ssd / mflashkv / kv / minimax",
+        "focus_share": 0.333,
+        "post_count": 5,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "technews_tw",
+        "platform": "X",
+        "top_topic_id": 5,
+        "top_topic_label": "輝達 / nvidia",
+        "focus_share": 0.125,
+        "post_count": 11,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 5,
+        "top_topic_label": "輝達 / nvidia",
+        "focus_share": 0.111,
+        "post_count": 21,
+        "unclustered_posts": 12
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 2,
+        "topic_id": 16,
+        "label": "driven",
+        "total_engagement": 377,
+        "post_count": 1,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 377,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 15,
+        "label": "ssd / mflashkv / kv / minimax",
+        "total_engagement": 170,
+        "post_count": 2,
+        "top_account": "SemiAnalysis_",
+        "top_account_platform": "X",
+        "top_account_engagement": 164,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "nvidia / huang / jensen / interview",
+        "total_engagement": 110,
+        "post_count": 3,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 98,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 18,
+        "label": "lu / mrf / boost / markets",
+        "total_engagement": 108,
+        "post_count": 2,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 108,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "司法部長稱查無黃仁勳犯罪證據 / 馬斯克力挺",
+        "total_engagement": 99,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 98,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "hbm / micron / pricing / mizuho",
+        "total_engagement": 96,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 76,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "輝達 / nvidia",
+        "total_engagement": 70,
+        "post_count": 3,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 61,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
         "label": "華碩",
         "total_engagement": 70,
         "post_count": 2,
@@ -964,17 +1485,37 @@
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "輝達",
-        "total_engagement": 66,
+        "topic_id": 11,
+        "label": "emib / tsmc / intel / google",
+        "total_engagement": 49,
         "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 66,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 42,
         "is_catchall": false
       },
       {
-        "topic_id": 6,
+        "topic_id": 14,
+        "label": "samsung / sk / ddr / trump",
+        "total_engagement": 46,
+        "post_count": 2,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 37,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "amzn / nvda / googl / nvidia",
+        "total_engagement": 44,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 32,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
         "label": "trainium / aws",
         "total_engagement": 21,
         "post_count": 1,
@@ -984,70 +1525,80 @@
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "台積電",
-        "total_engagement": 15,
-        "post_count": 1,
+        "topic_id": 1,
+        "label": "asml / 台積電 / 先進微影拚微縮 / 日本光罩材料鏈正迎來升級",
+        "total_engagement": 17,
+        "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 15,
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
+        "topic_id": 17,
+        "label": "年論壇 / 金融前瞻 / 即將登場 / live直播",
         "total_engagement": 10,
-        "post_count": 1,
+        "post_count": 2,
         "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
         "top_account_engagement": 10,
         "is_catchall": false
       },
       {
-        "topic_id": 5,
-        "label": "nvidia / 輝達",
-        "total_engagement": 9,
-        "post_count": 1,
-        "top_account": "ctee.fans",
+        "topic_id": 9,
+        "label": "台商投資 / 中國進出口銀行 / 市場風險才是影響 / 祭出銀彈能解開哪種僵局",
+        "total_engagement": 6,
+        "post_count": 2,
+        "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 9,
+        "top_account_engagement": 5,
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "台積電 / 輝達",
-        "total_engagement": 4,
-        "post_count": 1,
+        "topic_id": 19,
+        "label": "neocloud / 輝達 / 全球逾一成需求面臨轉移 / 首當其衝",
+        "total_engagement": 6,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 5,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "megaspeed / 台積電 / 輝達 / 美司法部稱查無犯罪證據",
+        "total_engagement": 5,
+        "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 4,
         "is_catchall": false
       },
       {
-        "topic_id": 7,
-        "label": "nvidia / trainium / aws",
-        "total_engagement": 2,
-        "post_count": 1,
-        "top_account": "TrendForce",
-        "top_account_platform": "LinkedIn",
+        "topic_id": 2,
+        "label": "那斯達克 / nysearca / 美股 / 華爾街造市商得先扛住流動性考驗",
+        "total_engagement": 4,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 3,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "美股交易時間將迎來近百年最大變革",
+        "total_engagement": 3,
+        "post_count": 2,
+        "top_account": "technews_tw",
+        "top_account_platform": "X",
         "top_account_engagement": 2,
         "is_catchall": false
       },
       {
-        "topic_id": 9,
-        "label": "金融前瞻 / 年論壇 / 即將登場 / live直播",
-        "total_engagement": 0,
-        "post_count": 1,
-        "top_account": "ctee.fans",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "其他（未分群，43 篇）",
-        "total_engagement": 9722,
-        "post_count": 43,
+        "topic_id": 0,
+        "label": "其他（未分群，66 篇）",
+        "total_engagement": 13418,
+        "post_count": 66,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
         "top_account_engagement": 8664,
@@ -1057,16 +1608,16 @@
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 54,
-          "likes": 9919,
-          "engagement": 9919,
-          "avg_engagement": 183.7
+          "post_count": 93,
+          "likes": 11099,
+          "engagement": 11414,
+          "avg_engagement": 122.7
         },
         "afternoon": {
-          "post_count": 0,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 11,
+          "likes": 3313,
+          "engagement": 3315,
+          "avg_engagement": 301.4
         },
         "evening": {
           "post_count": 0,
