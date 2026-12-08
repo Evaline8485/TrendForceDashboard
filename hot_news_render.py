@@ -8,6 +8,11 @@ count, latest time, topic, category), every source article as
 "中文標題（原文標題）— 媒體 · 時間" (earlier coverage greyed as 較早), summary
 last. Styling only uses the dashboard's own colour variables, panel and
 badge classes - the page background is untouched.
+
+render_topic_ranking() is the Hot News sources' Topic ranking shown as the
+first panel of the Rising Trends tab (2026-12-08). It reuses that tab's own
+card classes (rising-card / badge score / chip); its only CSS is one spacing
+rule (.hn-foot).
 """
 import html
 from datetime import datetime, timedelta, timezone
@@ -20,9 +25,12 @@ TAIWAN_TZ = timezone(timedelta(hours=8))
 HOT_NEWS_RANGES = ['1h', '4h', '8h', '1d', '1w', '1mo', '1q']
 CATEGORY_ORDER = ['政策/監管', '人事', '財報/營運', '投資/合作', '市場/股價', '供應鏈',
                   '產品發表', '技術/研發', '產業趨勢']
+TOPIC_RANKING_SHOWN = 10  # like FR-02's top-10 rising topics per platform
+TOPIC_OUTLET_CHIPS = 4    # like the KOL chips on the FR-02 cards
 
 HOT_NEWS_CSS = """
   .hn-note { margin: 0 0 14px; }
+  .hn-note.hn-foot { margin: 12px 0 0; }
   .hn-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
   .hn-chip {
     font: inherit; font-size: 14px; padding: 4px 10px; cursor: pointer; border-radius: 0;
@@ -164,3 +172,50 @@ def render_hot_news(data):
     else:
         body = _chips(events) + ''.join(_card(ev) for ev in events)
     return f'<div class="hn-root">{intro}{notes}{body}{_source_check(data.get("source_check") or [])}</div>'
+
+
+# --- Topic ranking (first panel of the Rising Trends tab) ----------------
+def _topic_card(row):
+    chips = ''.join(f'<span class="chip">{esc(o["outlet"])} <b>{o["n_articles"]}</b></span>'
+                    for o in row['outlets'][:TOPIC_OUTLET_CHIPS])
+    return f"""
+        <div class="rising-card">
+          <div class="rising-card-head">
+            <span class="badge score">#{row['rank']}</span>
+            <strong>{esc(row['topic'])}</strong>
+          </div>
+          <div class="muted">熱度 {round(row['heat'])} · {row['n_events']} 則新聞 · {row['n_articles']} 篇來源 · {row['n_outlets']} 家媒體</div>
+          <div class="kols">{chips}</div>
+        </div>"""
+
+
+def render_topic_ranking(data):
+    """The Hot News sources' Topic ranking for one range. '' when the range
+    has no Hot News file (or one written before the ranking existed), so the
+    tab then shows its FR-02 panels exactly as before."""
+    ranking = (data or {}).get('topic_ranking')
+    if not ranking:
+        return ''
+    topics = ranking.get('topics') or []
+    shown = topics[:TOPIC_RANKING_SHOWN]
+    eyebrow = (f'Topic 排名 · 前 {len(shown)} 名／共 {len(topics)} 個 Topic' if len(topics) > len(shown)
+               else f'Topic 排名 · 共 {len(topics)} 個 Topic')
+    n_pages = len(data.get('source_check') or [])
+    window = data.get('window') or {}
+    span = (f"統計區間 {esc(window['start_tw'])} – {esc(window['end_tw'])}（台灣時間）。"
+            if window.get('start_tw') and window.get('end_tw') else '')
+    intro = (f'<p class="muted hn-note">Hot News 的{f" {n_pages} 個" if n_pages else ""}來源頁在這個區間內報導了哪些 Topic，'
+             '依熱度排名：把同一個 Topic 的新聞熱度加總（同一則新聞越多媒體報導、與半導體／AI 硬體越相關、越新，熱度越高）。'
+             f'Topic 與 Hot News 卡片上的標籤相同，媒體後面的數字是篇數。{span}</p>')
+    notes = ''.join(f'<p class="muted hn-note">{esc(n)}</p>' for n in data.get('coverage_notes') or [])
+    if shown:
+        body = f'<div class="card-grid">{"".join(_topic_card(row) for row in shown)}</div>'
+    elif ranking.get('n_events'):
+        body = '<p class="empty">這個區間內沒有歸入特定 Topic 的新聞。</p>'
+    else:
+        body = '<p class="empty">這個區間內沒有符合的科技／半導體新聞。</p>'
+    other = ranking.get('other')
+    other_html = (f'<p class="muted hn-note hn-foot">另有 {other["n_events"]} 則新聞未歸入特定 Topic（{esc(other["topic"])}），不列入排名。</p>'
+                  if other else '')
+    return (f'<div class="panel"><div class="panel-head"><h3>Hot News 來源</h3>'
+            f'<span class="panel-eyebrow">{esc(eyebrow)}</span></div>{intro}{notes}{body}{other_html}</div>')

@@ -20,6 +20,7 @@ import hot_news_classify as classify  # noqa: E402
 import hot_news_rank as rank  # noqa: E402
 import hot_news_render as render  # noqa: E402
 import hot_news_sources as sources  # noqa: E402
+import hot_news_topics as topics  # noqa: E402
 import hot_news_translate as translate  # noqa: E402
 
 UTC = timezone.utc
@@ -424,6 +425,21 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual((cnbc['in_window'], cnbc['used']), (1, 1))
         self.assertEqual(outputs['1h']['events'], [])
 
+    def test_build_outputs_topic_ranking_counts_events_beyond_the_card_limit(self):
+        store = self._store()
+        store['articles']['d1'] = article('d1', 'DRAM prices jump on HBM demand', T0 - timedelta(hours=3),
+                                          "Tom's Hardware", 'toms_news')
+        with mock.patch.object(translate, 'translate_many', return_value={}), \
+                mock.patch.dict(hot_news.EVENT_LIMIT, {'1d': 1}):
+            outputs = hot_news.build_outputs(store, T0)
+        day = outputs['1d']
+        self.assertEqual(len(day['events']), 1)
+        self.assertEqual(day['topic_ranking']['n_events'], 2)
+        self.assertEqual({t['topic'] for t in day['topic_ranking']['topics']}, {'機器人', '記憶體'})
+        self.assertEqual(outputs['1h']['topic_ranking'], {'n_events': 0, 'topics': [], 'other': None})
+        for data in outputs.values():
+            self.assertIn('topic_ranking', data)
+
     def test_main_no_fetch_writes_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             store_path = os.path.join(tmp, 'store.json')
@@ -531,6 +547,141 @@ class RenderTests(unittest.TestCase):
         self.assertIn('Dec 01, 10:00 – Dec 01, 14:00', render.window_caption(data))
         self.assertIn('12/01 14:00', render.window_caption(data))
         self.assertEqual(render.window_caption(None), 'No Hot News data yet.')
+
+
+# --- topic ranking (top of the Rising Trends tab) -------------------------
+def scored_event(heat, outlets, text='Nvidia GPU'):
+    """A minimal rank.score_event result: one in-window article per outlet listed."""
+    arts = [article(f'{text}-{i}', text, T0, outlet) for i, outlet in enumerate(outlets)]
+    return ([arts[0]['url']], {'heat': heat, 'in_window': arts, 'context': arts})
+
+
+class TopicRankingTests(unittest.TestCase):
+    def _ranked(self):
+        arts = {a['url']: a for a in [
+            article('g1', 'Nvidia GPU export rules tighten', T0 + timedelta(hours=1), 'CNBC'),
+            article('g2', 'Nvidia GPU export rules tighten', T0 + timedelta(hours=2), 'Financial Times',
+                    'ft_technology'),
+            article('g0', 'Nvidia GPU export rules tighten', T0 - timedelta(hours=20), 'Nikkei Asia', 'nikkei_tech'),
+            article('g3', 'AMD unveils new AI accelerators', T0 + timedelta(hours=3), 'CNBC'),
+            article('d1', 'DRAM prices jump on HBM demand', T0 + timedelta(hours=1), "Tom's Hardware", 'toms_news'),
+            article('x1', 'Foxconn and Quanta expand in Mexico', T0 + timedelta(hours=1), 'Nikkei Asia', 'nikkei_tech'),
+        ]}
+        events = [['g0', 'g1', 'g2'], ['g3'], ['d1'], ['x1']]
+        return rank.rank_window(events, arts, T0, T0 + timedelta(hours=4), None)
+
+    def test_groups_events_by_topic_and_sums_heat(self):
+        ranked = self._ranked()
+        result = topics.rank_topics(ranked)
+        self.assertEqual(result['n_events'], 4)
+        self.assertEqual([t['topic'] for t in result['topics']], ['AI 晶片', '記憶體'])
+        chips, memory = result['topics']
+        self.assertEqual((chips['rank'], memory['rank']), (1, 2))
+        self.assertEqual(chips['n_events'], 2)
+        self.assertEqual(chips['n_articles'], 3)  # g0 is earlier coverage, outside the window
+        self.assertEqual(chips['n_outlets'], 2)
+        self.assertEqual(chips['outlets'], [{'outlet': 'CNBC', 'n_articles': 2},
+                                            {'outlet': 'Financial Times', 'n_articles': 1}])
+        heat = {urls[0]: scored['heat'] for urls, scored in ranked}
+        self.assertAlmostEqual(chips['heat'], round(heat['g0'] + heat['g3'], 1))
+        self.assertEqual((memory['n_events'], memory['n_articles'], memory['n_outlets']), (1, 1, 1))
+
+    def test_catch_all_topic_is_listed_apart_not_ranked(self):
+        result = topics.rank_topics(self._ranked())
+        self.assertNotIn(classify.DEFAULT_TOPIC, [t['topic'] for t in result['topics']])
+        other = result['other']
+        self.assertEqual((other['topic'], other['n_events'], other['n_articles']), (classify.DEFAULT_TOPIC, 1, 1))
+        self.assertNotIn('rank', other)
+
+    def test_no_catch_all_events_means_no_other_row(self):
+        result = topics.rank_topics([scored_event(20, ['CNBC'])])
+        self.assertIsNone(result['other'])
+
+    def test_empty_window(self):
+        self.assertEqual(topics.rank_topics([]), {'n_events': 0, 'topics': [], 'other': None})
+
+    def test_order_is_heat_then_articles_then_rule_order(self):
+        result = topics.rank_topics([
+            scored_event(30, ['CNBC'], 'Intel CPU roadmap'),
+            scored_event(30, ['CNBC', 'Nikkei Asia'], 'TSMC raises 2nm wafer prices'),
+            scored_event(30, ['CNBC'], 'DRAM prices jump'),
+            scored_event(45, ['CNBC'], 'Humanoid robots ship'),
+        ])
+        # 機器人 hottest; 晶圓代工 has more articles; 記憶體 precedes CPU in TOPIC_RULES
+        self.assertEqual([t['topic'] for t in result['topics']], ['機器人', '晶圓代工', '記憶體', 'CPU'])
+        self.assertEqual([t['rank'] for t in result['topics']], [1, 2, 3, 4])
+
+    def test_naver_brokers_are_one_outlet(self):
+        n = lambda url, broker: article(url, '[SK하이닉스] HBM', T0, 'Naver 研報', 'naver_company', lang='ko',
+                                       item='SK하이닉스', write_date='2026-12-01', broker=broker)
+        arts = [n('k1', 'A증권'), n('k2', 'B증권')]
+        [row] = topics.rank_topics([(['k1', 'k2'], {'heat': 25.0, 'in_window': arts, 'context': arts})])['topics']
+        self.assertEqual((row['topic'], row['n_articles'], row['n_outlets']), ('記憶體', 2, 1))
+
+    def test_card_topic_and_ranking_topic_agree(self):
+        ranked = self._ranked()
+        store = {'articles': {}, 'sources': {}}
+        for i, (urls, scored) in enumerate(ranked):
+            card = hot_news.serialize_event(i + 1, urls, scored, store, T0)
+            self.assertEqual(card['topic'], topics.event_topic(scored))
+
+
+class TopicRankingRenderTests(unittest.TestCase):
+    def row(self, rank_no, topic='AI 晶片', **kw):
+        row = {'rank': rank_no, 'topic': topic, 'heat': 225.04, 'n_events': 11, 'n_articles': 12, 'n_outlets': 4,
+               'outlets': [{'outlet': 'CNBC', 'n_articles': 4}, {'outlet': 'Financial Times', 'n_articles': 4},
+                           {'outlet': "Tom's Hardware", 'n_articles': 2}, {'outlet': 'Nikkei Asia', 'n_articles': 1},
+                           {'outlet': 'KED Global', 'n_articles': 1}]}
+        row.update(kw)
+        return row
+
+    def data(self, n_topics=1, **kw):
+        d = {'coverage_notes': [], 'topic_ranking': {
+            'n_events': 34, 'topics': [self.row(i + 1, topic=f'Topic <{i + 1}>') for i in range(n_topics)],
+            'other': None}}
+        d.update(kw)
+        return d
+
+    def test_nothing_without_hot_news_data(self):
+        self.assertEqual(render.render_topic_ranking(None), '')
+        self.assertEqual(render.render_topic_ranking({'events': []}), '')  # file written before this feature
+
+    def test_card_shows_rank_counts_and_outlets(self):
+        html = render.render_topic_ranking(self.data())
+        self.assertIn('Hot News 來源', html)
+        self.assertIn('<span class="badge score">#1</span>', html)
+        self.assertIn('Topic &lt;1&gt;', html)  # escaped
+        self.assertIn('熱度 225 · 11 則新聞 · 12 篇來源 · 4 家媒體', html)
+        self.assertIn('<span class="chip">CNBC <b>4</b></span>', html)
+        self.assertIn('Tom&#x27;s Hardware', html)
+        self.assertNotIn('KED Global', html)  # only the top 4 outlets, like the KOL chips
+
+    def test_only_top_ten_are_shown(self):
+        html = render.render_topic_ranking(self.data(n_topics=13))
+        self.assertIn('#10</span>', html)
+        self.assertNotIn('#11</span>', html)
+        self.assertIn('前 10 名／共 13 個 Topic', html)
+        self.assertIn('共 3 個 Topic', render.render_topic_ranking(self.data(n_topics=3)))
+
+    def test_other_row_and_coverage_notes(self):
+        d = self.data(coverage_notes=['回溯不到'])
+        d['topic_ranking']['other'] = {'topic': '科技產業', 'n_events': 5, 'n_articles': 6}
+        html = render.render_topic_ranking(d)
+        self.assertIn('另有 5 則新聞未歸入特定 Topic（科技產業）', html)
+        self.assertIn('回溯不到', html)
+
+    def test_empty_window_says_so(self):
+        d = self.data(n_topics=0)
+        d['topic_ranking']['n_events'] = 0
+        html = render.render_topic_ranking(d)
+        self.assertIn('Hot News 來源', html)
+        self.assertIn('這個區間內沒有', html)
+
+    def test_uses_no_colours_of_its_own(self):
+        # "不要改動 Dashboard 原本的底色": existing classes only, no inline styles
+        html = render.render_topic_ranking(self.data(n_topics=2))
+        self.assertNotIn('style=', html)
+        self.assertNotIn('#', html.replace('#1</span>', '').replace('#2</span>', '').replace('&#x27;', ''))
 
 
 if __name__ == '__main__':

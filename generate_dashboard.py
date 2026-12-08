@@ -9,6 +9,9 @@ is missing, e.g. before the first pipeline run):
                                             tab 2026-12-01), see hot_news.py
   analysis/topic_clusters_<range>.json     only read for the window caption now
   analysis/fuzzy_trends_<range>.json       FR-02 rising topics/KOLs, one per range
+                                            (the Rising Trends tab also shows the
+                                            Hot News sources' Topic ranking above
+                                            them, from hot_news_<range>.json)
   analysis/sentiment_dashboard_<range>.json FR-03 widgets, one per range
   analysis/daily_summaries.json            FR-06 executive summaries
   analysis/account_status.json             FR-05 account status
@@ -44,6 +47,7 @@ from video_ranking import REGION_KEYWORDS as _VIDEO_REGION_KEYWORDS
 # requests/opencc/bs4 imports) is deliberately not imported here, so a
 # broken fetcher can never stop the dashboard from building.
 from hot_news_render import (HOT_NEWS_RANGES, HOT_NEWS_CSS, HOT_NEWS_JS, render_hot_news,
+                             render_topic_ranking as render_hot_news_topic_ranking,
                              window_caption as hot_news_window_caption)
 
 # Same 6 region labels video_ranking.py's classify_region() can produce -
@@ -619,7 +623,10 @@ def main():
             available_ranges.append(range_key)
         hot_html_by_range[range_key] = render_hot_news(hot_news)
         hot_caption_by_range[range_key] = hot_news_window_caption(hot_news)
-        rising_html_by_range[range_key] = render_rising_topics(fuzzy_trends)
+        # Hot News sources' Topic ranking first, then the FR-02 platform panels
+        # (2026-12-08). '' when the range has no Hot News file.
+        rising_html_by_range[range_key] = (render_hot_news_topic_ranking(hot_news)
+                                           + render_rising_topics(fuzzy_trends))
         sentiment_html_by_range[range_key] = render_sentiment(sentiment_dashboard)
 
         # All three scripts anchor "now" to the latest *scraped post*, not

@@ -18,7 +18,9 @@ Files:
                                    fetch status) - the accumulating history
                                    that lets Last week / Last quarter fill up
   analysis/hot_news_<range>.json   ranked events per range, read by
-                                   generate_dashboard.py
+                                   generate_dashboard.py; 'topic_ranking' in
+                                   it (hot_news_topics.py) is the Topic
+                                   ranking at the top of the Rising Trends tab
 
 Usage:
   python3 hot_news.py                  fetch (unless fetched <30 min ago) + rebuild
@@ -37,6 +39,7 @@ from datetime import datetime, timedelta, timezone
 import hot_news_classify as classify
 import hot_news_rank as rank
 import hot_news_sources as sources
+import hot_news_topics as topics
 import hot_news_translate as translate
 from hot_news_render import HOT_NEWS_RANGES
 from time_ranges import RANGE_HOURS, RANGE_LABELS, window_dict, taiwan_str
@@ -265,9 +268,7 @@ def coverage_notes(store, window_start):
 
 def serialize_event(rank_no, urls, scored, store, window_start):
     rep = rank.representative(scored)
-    texts = []
-    for a in scored['context']:
-        texts += [a['title'], a.get('summary', '')]
+    texts = topics.event_texts(scored)
     summary_src = next((a for a in [rep] + scored['context'] if a.get('summary')), None)
     broker_zh = store.get('broker_zh', {})
     return {
@@ -276,7 +277,7 @@ def serialize_event(rank_no, urls, scored, store, window_start):
         'title': rep['title'],
         'title_zh': rep.get('title_zh') or '',
         'category': classify.category(texts),
-        'topic': classify.topic(' '.join(texts)),
+        'topic': topics.event_topic(scored),
         'heat': scored['heat'],
         'n_articles': len(scored['context']),
         'n_outlets': scored['n_outlets'],
@@ -326,11 +327,15 @@ def build_outputs(store, now):
     by_url = {a['url']: a for a in articles}
     events = rank.build_events(articles)
     anchor = datetime.fromisoformat(store['last_fetch_utc']) if store.get('last_fetch_utc') else now
-    ranked_by_range, windows = {}, {}
+    ranked_by_range, topic_ranking_by_range, windows = {}, {}, {}
     for key in HOT_NEWS_RANGES:
         start = anchor - timedelta(hours=RANGE_HOURS[key])
         windows[key] = (start, anchor)
-        ranked_by_range[key] = rank.rank_window(events, by_url, start, anchor, EVENT_LIMIT[key])
+        # Every event in the window (limit None): the Topic ranking counts all
+        # of them, the tab's cards are the hottest EVENT_LIMIT of the same list.
+        in_window = rank.rank_window(events, by_url, start, anchor, None)
+        topic_ranking_by_range[key] = topics.rank_topics(in_window)
+        ranked_by_range[key] = in_window[:EVENT_LIMIT[key]]
     translate_missing(store, ranked_by_range)
     outputs = {}
     for key, ranked in ranked_by_range.items():
@@ -343,6 +348,7 @@ def build_outputs(store, now):
             'generated_utc': iso(now),
             'coverage_notes': coverage_notes(store, start),
             'events': [serialize_event(i + 1, urls, scored, store, start) for i, (urls, scored) in enumerate(ranked)],
+            'topic_ranking': topic_ranking_by_range[key],
             'source_check': source_check(store, ranked, start, end),
         }
     return outputs
