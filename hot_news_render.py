@@ -202,7 +202,7 @@ def render_rising_by_source(data):
     computed = tw_time(table.get('rising_generated_at'))
     borrowed = ''
     if data.get('range') and table.get('rising_range') != data['range']:
-        borrowed = f"Rising Trends 沒有「{esc(data.get('label') or data['range'])}」這個區間，這裡用「{used}」的 Rising Topics。"
+        borrowed = f"Rising Trends 的「{esc(data.get('label') or data['range'])}」沒有最新資料，這裡用「{used}」的 Rising Topics。"
     intro = (f'<p class="muted hn-note">{borrowed}下面的 Rising Topics 取自 Rising Trends 分頁（{used}'
              f'{f"，{esc(computed)} 計算" if computed else ""}）各平台上升中的主題，數字是 Rising 分數。'
              '新聞的標題或摘要出現該主題的關鍵字就算相關；每個來源頁最多列 5 則，先比 Rising 分數、再比新舊。'

@@ -27,14 +27,20 @@ which range and computation time it used.
 import json
 import os
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 
-from time_ranges import RANGE_LABELS
+from time_ranges import RANGE_HOURS, RANGE_LABELS
 
 PER_SOURCE = 5
 MAX_TOPIC_TAGS = 2
-# Hot News offers 1h and 1mo, FR-02 does not: those borrow the next longer range.
-RISING_RANGE_FOR = {'1h': '4h', '1mo': '1q'}
+# A range uses its own FR-02 file, the one the Rising Trends tab shows for it
+# (that tab offers Last hour and Last month too since 2026-12-09). But FR-02
+# skips a range with too few posts and leaves its previous file in place -
+# Last hour most runs - and 'scan' jobs refresh only 4h. So these two ranges
+# borrow the next longer one when their own file is missing or was computed
+# more than their own length before it (a "last hour" from this morning says
+# nothing about this hour's news); the table says which range it used.
+BORROW_FROM = {'1h': '4h', '1mo': '1q'}
 
 _CJK = '一-鿿'
 # The translator writes "SK 海力士" / "AI 伺服器"; the taxonomy keywords are
@@ -45,8 +51,27 @@ _GLUE = re.compile(rf'(?<=[A-Za-z0-9%])\s+(?=[{_CJK}])|(?<=[{_CJK}])\s+(?=[A-Za-
 def load_rising_topics(range_key, analysis_dir):
     """FR-02's rising topics for a Hot News range, best score first:
     {'range': the FR-02 range used, 'generated_at', 'topics': [{'code', 'label', 'score'}]}
-    or None when that file is missing, unreadable or empty."""
-    rising_range = RISING_RANGE_FOR.get(range_key, range_key)
+    The range's own file, unless it is missing or left behind and the
+    range may borrow (BORROW_FROM); None when nothing usable can be read."""
+    own = _read_rising_topics(range_key, analysis_dir)
+    lender = BORROW_FROM.get(range_key)
+    borrowed = _read_rising_topics(lender, analysis_dir) if lender else None
+    if own and not (borrowed and _left_behind(own, borrowed, RANGE_HOURS[range_key])):
+        return own
+    return borrowed or own
+
+
+def _left_behind(own, other, range_hours):
+    """True when `own` was computed more than its own window length before
+    `other`. Unknown or incomparable times count as not left behind."""
+    try:
+        gap = datetime.fromisoformat(other['generated_at']) - datetime.fromisoformat(own['generated_at'])
+    except (TypeError, ValueError):
+        return False
+    return gap > timedelta(hours=range_hours)
+
+
+def _read_rising_topics(rising_range, analysis_dir):
     path = os.path.join(analysis_dir, f'fuzzy_trends_{rising_range}.json')
     best = {}
     try:

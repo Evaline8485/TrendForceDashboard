@@ -44,9 +44,9 @@ def article(url, title, hours_ago, pages=('cnbc_tech',), outlet='CNBC', lang='en
     return a
 
 
-def fuzzy_file(folder, range_key, platforms):
+def fuzzy_file(folder, range_key, platforms, generated_at='2026-12-01T08:00:00+08:00'):
     """platforms: {'X': [('A', '記憶體 / HBM', 90.0), ...]}"""
-    data = {'generated_at': '2026-12-01T08:00:00+08:00', 'range': range_key, 'platforms': {
+    data = {'generated_at': generated_at, 'range': range_key, 'platforms': {
         p: {'top_rising_topics': [{'topic_id': c, 'label': l, 'rising_score': s} for c, l, s in rows]}
         for p, rows in platforms.items()}}
     with open(os.path.join(folder, f'fuzzy_trends_{range_key}.json'), 'w', encoding='utf-8') as f:
@@ -69,6 +69,39 @@ class LoadRisingTopicsTests(unittest.TestCase):
         self.assertEqual(got['topics'], [{'code': 'A', 'label': '記憶體 / HBM', 'score': 90.0},
                                          {'code': 'B', 'label': 'GPU / AI 加速器', 'score': 50.0},
                                          {'code': 'C', 'label': 'ASIC / 自研晶片', 'score': 50.0}])
+
+    def test_a_range_uses_its_own_fr02_file_when_there_is_one(self):
+        # Rising Trends shows Last hour and Last month since 2026-12-09: same topics in both tabs
+        with tempfile.TemporaryDirectory() as tmp:
+            for key, code in (('1h', 'A'), ('4h', 'B'), ('1mo', 'C'), ('1q', 'D')):
+                fuzzy_file(tmp, key, {'X': [(code, f'topic {code}', 90.0)]})
+            hour, month = rising.load_rising_topics('1h', tmp), rising.load_rising_topics('1mo', tmp)
+        self.assertEqual((hour['range'], hour['topics'][0]['code']), ('1h', 'A'))
+        self.assertEqual((month['range'], month['topics'][0]['code']), ('1mo', 'C'))
+
+    def test_own_file_left_behind_by_fr02_gives_way_to_the_fresh_longer_range(self):
+        # 2026-12-09: Last hour had too few posts, so its file still said 12:28 while 4h said 21:01
+        one = {'X': [('A', 'topic A', 90.0)]}
+        with tempfile.TemporaryDirectory() as tmp:
+            fuzzy_file(tmp, '1h', one, generated_at='2026-12-08T12:28:11+08:00')
+            fuzzy_file(tmp, '4h', one, generated_at='2026-12-08T21:01:01.947000+08:00')
+            self.assertEqual(rising.load_rising_topics('1h', tmp)['range'], '4h')
+            # less than the range's own length behind is still current enough
+            fuzzy_file(tmp, '4h', one, generated_at='2026-12-08T13:10:00+08:00')
+            self.assertEqual(rising.load_rising_topics('1h', tmp)['range'], '1h')
+            # a month needs to be more than a month behind
+            fuzzy_file(tmp, '1mo', one, generated_at='2026-12-01T12:00:00+08:00')
+            fuzzy_file(tmp, '1q', one, generated_at='2026-12-08T21:01:01+08:00')
+            self.assertEqual(rising.load_rising_topics('1mo', tmp)['range'], '1mo')
+
+    def test_own_file_is_kept_when_its_age_cannot_be_judged(self):
+        one = {'X': [('A', 'topic A', 90.0)]}
+        with tempfile.TemporaryDirectory() as tmp:
+            fuzzy_file(tmp, '1h', one, generated_at=None)
+            fuzzy_file(tmp, '4h', one, generated_at='2026-12-08T21:01:01+08:00')
+            self.assertEqual(rising.load_rising_topics('1h', tmp)['range'], '1h')
+            fuzzy_file(tmp, '1h', one, generated_at='2026-12-08T12:28:11')  # no UTC offset
+            self.assertEqual(rising.load_rising_topics('1h', tmp)['range'], '1h')
 
     def test_ranges_without_fr02_data_borrow_the_next_longer_one(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -306,6 +339,16 @@ class FailureTests(unittest.TestCase):
         self.assertEqual(many.call_args.args[1], ['하 최신 리포트', '나 중간 리포트', '가 오래된 리포트'])
 
 
+class RisingTabRangesTests(unittest.TestCase):
+    def test_rising_trends_offers_every_range(self):
+        # 2026-12-09: they asked for Last hour and Last month on Rising Trends too
+        import generate_dashboard
+        from time_ranges import RANGE_ORDER
+        self.assertEqual(generate_dashboard.RISING_RANGES, RANGE_ORDER)
+        self.assertIn('1h', generate_dashboard.RISING_RANGES)
+        self.assertIn('1mo', generate_dashboard.RISING_RANGES)
+
+
 class RenderTests(unittest.TestCase):
     def table(self, **kw):
         t = {'rising_range': '1d', 'rising_label': 'Last day', 'rising_generated_at': '2026-12-01T08:00:00+08:00',
@@ -360,13 +403,12 @@ class RenderTests(unittest.TestCase):
         self.assertIn('<span class="chip">記憶體 / HBM <b>90</b></span>', html)
         self.assertIn('<b>53.9</b>', html)
         self.assertIn('12/01 08:00', html)  # when FR-02 computed them
-        self.assertNotIn('沒有「', html)
+        self.assertNotIn('沒有最新資料，這裡用', html)
 
     def test_borrowed_range_is_said_out_loud(self):
         html = self.page(range='1h', label='Last hour',
                          rising_by_source=self.table(rising_range='4h', rising_label='Last 4 hours'))
-        self.assertIn('沒有「Last hour」', html)
-        self.assertIn('「Last 4 hours」', html)
+        self.assertIn('「Last hour」沒有最新資料，這裡用「Last 4 hours」', html)
 
     def test_no_table_without_data(self):
         self.assertNotIn('Rising Topic 相關新聞', self.page(rising_by_source=None))

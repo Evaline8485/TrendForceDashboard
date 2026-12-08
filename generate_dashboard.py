@@ -58,12 +58,18 @@ assert set(VIDEO_REGIONS) == {r for r, _ in _VIDEO_REGION_KEYWORDS}, \
     'VIDEO_REGIONS must stay in sync with video_ranking.py REGION_KEYWORDS'
 
 # FR-03 (Sentiment/Competitor Watch) explicitly spec's "hourly / every 4
-# hours / daily / monthly / quarterly" - no 8h, no 1w. FR-01/02 (Topic
-# Gaps - now Hot News - /Rising Trends) only need 4h/8h/1d/1w/1q per those FRs' own
-# scheduling section - no 1h, no 1mo. Derived by filtering RANGE_ORDER
-# rather than hardcoding the order, so these stay consistent if
+# hours / daily / monthly / quarterly" - no 8h, no 1w. Derived by filtering
+# RANGE_ORDER rather than hardcoding the order, so it stays consistent if
 # RANGE_ORDER's own ordering ever changes.
-FR0102_RANGES = [r for r in RANGE_ORDER if r in {'4h', '8h', '1d', '1w', '1q'}]
+#
+# Rising Trends offers every range since 2026-12-09, when the user asked for
+# Last hour and Last month there too (it had been 4h/8h/1d/1w/1q, FR-02's
+# own scheduling section). Nothing new is computed: fuzzy_trend.py's full
+# run already writes all seven ranges, and the tab's Hot News Topic ranking
+# exists for all seven. Last hour usually has too few posts for FR-02, so
+# its panels show the last hour that had enough - the window caption says
+# so in words ("showing the last window with enough data").
+RISING_RANGES = list(RANGE_ORDER)
 FR03_RANGES = [r for r in RANGE_ORDER if r in {'1h', '4h', '1d', '1mo', '1q'}]
 
 BASE = os.path.dirname(__file__)
@@ -993,7 +999,7 @@ def main():
     <span id="range-window" class="muted"></span>
   </div>
   <section id="hot" class="active" data-ranged="true" data-ranges="{','.join(HOT_NEWS_RANGES)}"><h2>Hot News &middot; 熱門新聞</h2><div id="hot-content"></div></section>
-  <section id="rising" data-ranged="true" data-ranges="{','.join(FR0102_RANGES)}"><h2>FR-02 &middot; Rising Topics &amp; KOLs</h2><div id="rising-content"></div></section>
+  <section id="rising" data-ranged="true" data-ranges="{','.join(RISING_RANGES)}"><h2>FR-02 &middot; Rising Topics &amp; KOLs</h2><div id="rising-content"></div></section>
   <section id="sentiment" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>FR-03 &middot; Sentiment Dashboard</h2><div id="sentiment-content"></div></section>
   <section id="competitor" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>Competitor Watch</h2>{panel(f'''
     <div class="keyword-search-bar">
