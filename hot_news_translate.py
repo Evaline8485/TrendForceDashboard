@@ -100,6 +100,22 @@ class RateLimited(Exception):
     pass
 
 
+# True once a translate_many call in this run was cut short by rate limiting
+# or an error. hot_news.py's optional passes (the rising-topic table) check
+# it and leave the endpoint alone, instead of queueing more 429s or 20 s
+# timeouts behind a failure. build_outputs resets it at the start of a run.
+_stopped = False
+
+
+def stopped():
+    return _stopped
+
+
+def reset_stopped():
+    global _stopped
+    _stopped = False
+
+
 def _chunks(texts):
     batch, size = [], 0
     for t in texts:
@@ -117,6 +133,7 @@ def translate_many(session, texts, source_lang='auto', max_requests=60):
     the line count survives the round trip, else falls back to one request
     per line. Stops quietly on rate limiting or after max_requests; whatever
     is missing is retried next run."""
+    global _stopped
     clean = [t.replace('\n', ' ').strip() for t in texts if t and t.strip()]
     unique = list(dict.fromkeys(clean))
     out, requests_made = {}, 0
@@ -137,7 +154,10 @@ def translate_many(session, texts, source_lang='auto', max_requests=60):
                 requests_made += 1
                 time.sleep(PAUSE_BETWEEN_REQUESTS)
     except RateLimited:
+        _stopped = True
         print('[hot_news] translation rate-limited - remaining headlines retry next run')
-    except (requests.RequestException, ValueError, IndexError, TypeError) as e:
+    except (requests.RequestException, ValueError, IndexError, TypeError, KeyError, AttributeError) as e:
+        # KeyError/AttributeError: a reply that is JSON but not the expected list (an error object)
+        _stopped = True
         print(f'[hot_news] translation stopped: {e!r} - remaining headlines retry next run')
     return out

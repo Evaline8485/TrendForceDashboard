@@ -26,6 +26,20 @@ import hot_news_translate as translate  # noqa: E402
 UTC = timezone.utc
 
 
+def setUpModule():
+    # main() hands ANALYSIS_DIR to build_outputs, which reads FR-02's files
+    # from it: point it at an empty folder so these tests never read the real one.
+    global _analysis_tmp, _analysis_patch
+    _analysis_tmp = tempfile.TemporaryDirectory()
+    _analysis_patch = mock.patch.object(hot_news, 'ANALYSIS_DIR', _analysis_tmp.name)
+    _analysis_patch.start()
+
+
+def tearDownModule():
+    _analysis_patch.stop()
+    _analysis_tmp.cleanup()
+
+
 def article(url, title, published, outlet='CNBC', page='cnbc_tech', summary='', lang='en', **extra):
     a = {'url': url, 'title': title, 'summary': summary, 'outlet': outlet, 'pages': [page],
          'lang': lang, 'published_utc': published.isoformat(), 'precision': 'exact',

@@ -13,6 +13,10 @@ render_topic_ranking() is the Hot News sources' Topic ranking shown as the
 first panel of the Rising Trends tab (2026-12-08). It reuses that tab's own
 card classes (rising-card / badge score / chip); its only CSS is one spacing
 rule (.hn-foot).
+
+render_rising_by_source() is the table between the cards and 來源檢查紀錄
+(2026-12-09): per source page, up to five articles related to FR-02's
+rising topics. Its CSS (.hn-rising*) is layout only.
 """
 import html
 from datetime import datetime, timedelta, timezone
@@ -31,6 +35,10 @@ TOPIC_OUTLET_CHIPS = 4    # like the KOL chips on the FR-02 cards
 HOT_NEWS_CSS = """
   .hn-note { margin: 0 0 14px; }
   .hn-note.hn-foot { margin: 12px 0 0; }
+  .hn-rising td { vertical-align: top; }
+  .hn-rising-src { min-width: 11em; }
+  .hn-rising-list { list-style: none; margin: 0; padding: 0; }
+  .hn-rising-list li { padding: 4px 0; line-height: 1.5; }
   .hn-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
   .hn-chip {
     font: inherit; font-size: 14px; padding: 4px 10px; cursor: pointer; border-radius: 0;
@@ -160,6 +168,56 @@ def _source_check(rows):
             f'<span class="panel-eyebrow">每頁在這個區間內的相關報導數與採用數</span></div>{table}</div>')
 
 
+# --- news related to FR-02's rising topics, per source page ---------------
+def _rising_article(row):
+    zh, orig = row.get('title_zh'), row['title']
+    label = f"{esc(zh)}（{esc(orig)}）" if zh and zh != orig else esc(orig)
+    keywords = '、'.join(dict.fromkeys(t['keyword'] for t in row['topics']))
+    meta = ' · '.join(esc(part) for part in (row.get('broker_zh') or row.get('broker'),
+                                              tw_time(row['published_utc'], row.get('precision')),
+                                              f'關鍵字 {keywords}') if part)
+    badges = ''.join(f' <span class="badge cat">{esc(t["label"])}</span>' for t in row['topics'])
+    return (f'<li><a href="{esc(row["url"])}" target="_blank" rel="noopener noreferrer">{label}</a>'
+            f' <span class="muted">— {meta}</span>{badges}</li>')
+
+
+def _rising_source_row(src):
+    items = ''.join(_rising_article(row) for row in src['articles'])
+    news = (f'<ul class="hn-rising-list">{items}</ul>' if items
+            else '<span class="muted">這個區間內沒有相關新聞。</span>')
+    return f"""
+      <tr>
+        <td class="cell-primary hn-rising-src"><a href="{esc(src['url'])}" target="_blank" rel="noopener noreferrer">{esc(src['label'])}</a><div class="muted">相關 {src['n_related']} 篇</div></td>
+        <td>{news}</td>
+      </tr>"""
+
+
+def render_rising_by_source(data):
+    """'' when the range has no rising-topic table (no FR-02 file to read,
+    or a hot_news file written before the table existed)."""
+    table = (data or {}).get('rising_by_source')
+    if not table:
+        return ''
+    used = esc(table.get('rising_label') or table.get('rising_range') or '')
+    computed = tw_time(table.get('rising_generated_at'))
+    borrowed = ''
+    if data.get('range') and table.get('rising_range') != data['range']:
+        borrowed = f"Rising Trends 沒有「{esc(data.get('label') or data['range'])}」這個區間，這裡用「{used}」的 Rising Topics。"
+    intro = (f'<p class="muted hn-note">{borrowed}下面的 Rising Topics 取自 Rising Trends 分頁（{used}'
+             f'{f"，{esc(computed)} 計算" if computed else ""}）各平台上升中的主題，數字是 Rising 分數。'
+             '新聞的標題或摘要出現該主題的關鍵字就算相關；每個來源頁最多列 5 則，先比 Rising 分數、再比新舊。'
+             '同站的來源頁會重疊，所以每頁先列其他頁還沒列過的，不夠 5 則才重複；'
+             '「相關」是該頁在這個區間內的相關總篇數。</p>')
+    chips = ''.join(f'<span class="chip">{esc(t["label"])} <b>{t["score"]:g}</b></span>' for t in table['topics'])
+    rows = ''.join(_rising_source_row(src) for src in table['sources'])
+    return (f'<div class="panel"><div class="panel-head"><h3>各來源的 Rising Topic 相關新聞</h3>'
+            f'<span class="panel-eyebrow">每個來源頁最多 5 則</span></div>{intro}'
+            f'<div class="hn-chips">{chips}</div>'
+            f'<div class="table-wrap"><table class="hn-rising">'
+            f'<thead><tr><th>來源頁</th><th>與 Rising Topic 關鍵字相關的新聞</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></div>')
+
+
 def render_hot_news(data):
     if not data:
         return '<p class="empty">No Hot News data yet — run hot_news.py.</p>'
@@ -171,7 +229,8 @@ def render_hot_news(data):
         body = '<p class="empty">這個區間內沒有符合的科技／半導體新聞。</p>'
     else:
         body = _chips(events) + ''.join(_card(ev) for ev in events)
-    return f'<div class="hn-root">{intro}{notes}{body}{_source_check(data.get("source_check") or [])}</div>'
+    return (f'<div class="hn-root">{intro}{notes}{body}{render_rising_by_source(data)}'
+            f'{_source_check(data.get("source_check") or [])}</div>')
 
 
 # --- Topic ranking (first panel of the Rising Trends tab) ----------------

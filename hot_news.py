@@ -20,7 +20,10 @@ Files:
   analysis/hot_news_<range>.json   ranked events per range, read by
                                    generate_dashboard.py; 'topic_ranking' in
                                    it (hot_news_topics.py) is the Topic
-                                   ranking at the top of the Rising Trends tab
+                                   ranking at the top of the Rising Trends tab,
+                                   'rising_by_source' (hot_news_rising.py) the
+                                   per-source table of news related to FR-02's
+                                   rising topics, read from fuzzy_trends_<range>.json
 
 Usage:
   python3 hot_news.py                  fetch (unless fetched <30 min ago) + rebuild
@@ -38,6 +41,7 @@ from datetime import datetime, timedelta, timezone
 
 import hot_news_classify as classify
 import hot_news_rank as rank
+import hot_news_rising as rising
 import hot_news_sources as sources
 import hot_news_topics as topics
 import hot_news_translate as translate
@@ -56,6 +60,9 @@ MIN_FETCH_INTERVAL = timedelta(minutes=30)
 COVERAGE_GRACE = timedelta(hours=1)
 SUMMARY_MAX_CHARS = 280
 TRANSLATE_MAX_REQUESTS = 80
+# Per pass of the rising-topic table (Korean headlines to match on, then the
+# headlines it shows). ~45 Korean or ~20 English headlines fit one request.
+RISING_TRANSLATE_MAX_REQUESTS = 30
 KST = sources.KST
 TAIWAN_TZ = timezone(timedelta(hours=8))
 
@@ -239,6 +246,37 @@ def translate_missing(store, ranked_by_range):
             a['summary_zh'] = done[_trim(a['summary'])]
 
 
+def translate_titles(store, articles, max_requests):
+    """Cache a Chinese headline on each of these articles that lacks one,
+    newest article first (a backlog bigger than max_requests is then
+    finished by later runs without holding back today's headlines). Does
+    nothing if the translator already failed in this run."""
+    if translate.stopped():
+        return
+    wanted = {'en': [], 'ko': []}
+    for a in sorted(articles, key=lambda a: a['published_utc'], reverse=True):
+        if not a.get('title_zh'):
+            wanted[a.get('lang', 'en')].append(a['title'])
+    if not any(wanted.values()):
+        return
+    session = sources.make_session()
+    done = {}
+    for lang in ('en', 'ko'):
+        if wanted[lang]:
+            done.update(translate.translate_many(session, list(dict.fromkeys(wanted[lang])), lang, max_requests))
+    for a in store['articles'].values():
+        if not a.get('title_zh') and a['title'] in done:
+            a['title_zh'] = done[a['title']]
+
+
+def translate_brokers(store, articles):
+    """Cache the Chinese name of these articles' Naver brokers."""
+    known = store.setdefault('broker_zh', {})
+    brokers = {(a.get('extra') or {}).get('broker') for a in articles} - set(known) - {None, ''}
+    if brokers and not translate.stopped():
+        known.update(translate.translate_many(sources.make_session(), sorted(brokers), 'ko', 5))
+
+
 def _trim(text):
     return text if len(text) <= SUMMARY_MAX_CHARS else text[:SUMMARY_MAX_CHARS].rsplit(' ', 1)[0] + '…'
 
@@ -303,6 +341,44 @@ def serialize_event(rank_no, urls, scored, store, window_start):
     }
 
 
+def rising_tables(store, windows, analysis_dir):
+    """{range: its per-source table of news related to FR-02's rising topics}
+    (hot_news_rising.py). A range FR-02 has no file for is left out. The
+    table is an extra on a step every pipeline job runs, so nothing in it
+    may cost the tab its cards: on any error (FR-01's cluster_topics or
+    topic_taxonomy.json unusable, an odd article record, ...) every range
+    is left out for this run and the reason is logged."""
+    if not analysis_dir:
+        return {}
+    try:
+        return _rising_tables(store, windows, analysis_dir)
+    except Exception as e:
+        print(f'[hot_news] rising-topic table failed ({e!r}) - the tab is built without it this run')
+        return {}
+
+
+def _rising_tables(store, windows, analysis_dir):
+    loaded = {key: rising.load_rising_topics(key, analysis_dir) for key in windows}
+    rising_by_range = {key: found for key, found in loaded.items() if found}
+    if not rising_by_range:
+        return {}
+    matchers = rising.taxonomy_matchers({t['code'] for r in rising_by_range.values() for t in r['topics']})
+    earliest = min(windows[key][0] for key in rising_by_range)
+    articles = [a for a in store['articles'].values() if rank.ts(a) >= earliest]
+    # The taxonomy has no Korean keywords: Naver headlines are matched through
+    # their Chinese translation, so every one in reach gets translated (once).
+    translate_titles(store, [a for a in articles if a.get('lang') == 'ko'], RISING_TRANSLATE_MAX_REQUESTS)
+    hits = rising.keyword_hits(articles, matchers)
+    source_keys = [src['key'] for src in sources.SOURCES]
+    picks = {key: rising.pick_by_source(articles, hits, source_keys, *windows[key], found['topics'])
+             for key, found in rising_by_range.items()}
+    shown = [a for by_source in picks.values() for row in by_source.values() for a, _ in row['articles']]
+    translate_titles(store, shown, RISING_TRANSLATE_MAX_REQUESTS)
+    translate_brokers(store, shown)
+    broker_zh = store.get('broker_zh', {})
+    return {key: rising.build_table(rising_by_range[key], picks[key], sources.SOURCES, broker_zh) for key in picks}
+
+
 def source_check(store, ranked, window_start, window_end):
     used_urls = {a['url'] for _, scored in ranked for a in scored['in_window']}
     rows = []
@@ -322,7 +398,10 @@ def source_check(store, ranked, window_start, window_end):
     return rows
 
 
-def build_outputs(store, now):
+def build_outputs(store, now, analysis_dir=None):
+    """analysis_dir: where FR-02's fuzzy_trends_<range>.json live; without
+    it the outputs carry no rising-topic table ('rising_by_source': None)."""
+    translate.reset_stopped()
     articles = list(store['articles'].values())
     by_url = {a['url']: a for a in articles}
     events = rank.build_events(articles)
@@ -337,6 +416,7 @@ def build_outputs(store, now):
         topic_ranking_by_range[key] = topics.rank_topics(in_window)
         ranked_by_range[key] = in_window[:EVENT_LIMIT[key]]
     translate_missing(store, ranked_by_range)
+    rising_by_range = rising_tables(store, windows, analysis_dir)
     outputs = {}
     for key, ranked in ranked_by_range.items():
         start, end = windows[key]
@@ -349,6 +429,7 @@ def build_outputs(store, now):
             'coverage_notes': coverage_notes(store, start),
             'events': [serialize_event(i + 1, urls, scored, store, start) for i, (urls, scored) in enumerate(ranked)],
             'topic_ranking': topic_ranking_by_range[key],
+            'rising_by_source': rising_by_range.get(key),
             'source_check': source_check(store, ranked, start, end),
         }
     return outputs
@@ -376,7 +457,7 @@ def main(argv=None):
         print(f'[hot_news] {added} new relevant articles, {failures} source(s) failed')
     prune(store, now)
     write_json_atomic(STORE_PATH, store)  # keep this run's fetch even if ranking below fails
-    outputs = build_outputs(store, now)
+    outputs = build_outputs(store, now, ANALYSIS_DIR)
     write_json_atomic(STORE_PATH, store)  # + cached translations
     for key, data in outputs.items():
         write_json_atomic(OUTPUT_TEMPLATE.format(key), data)
