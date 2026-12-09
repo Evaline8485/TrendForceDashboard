@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08T21:01:01.947000+08:00",
+  "generated_at": "2026-12-09T00:26:39+08:00",
   "time_range": "8h",
   "window": {
-    "start_utc": "2026-12-08T13:01:01.947000+08:00",
-    "end_utc": "2026-12-08T21:01:01.947000+08:00",
-    "start_tw": "Dec 08, 13:01",
-    "end_tw": "Dec 08, 21:01"
+    "start_utc": "2026-12-08T16:26:39+08:00",
+    "end_utc": "2026-12-09T00:26:39+08:00",
+    "start_tw": "Dec 08, 16:26",
+    "end_tw": "Dec 09, 00:26"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 60,
+      "total_posts": 88,
       "sentiment_counts": {
-        "positive": 17,
-        "negative": 25,
-        "neutral": 18
+        "positive": 31,
+        "negative": 28,
+        "neutral": 29
       },
       "sentiment_share": {
-        "positive": 0.283,
-        "negative": 0.417,
-        "neutral": 0.3
+        "positive": 0.352,
+        "negative": 0.318,
+        "neutral": 0.33
       },
       "top_terms": [
         "反而",
@@ -30,24 +30,33 @@
         "看更多",
         "而更",
         "反而更",
-        "算力",
-        "更能"
+        "mrf",
+        "算力"
       ]
     },
     "temperature_bar": [
       {
         "topic_id": 3,
-        "label": "openai / sees / anthropic",
+        "label": "lu / mrf / jobs / opening",
         "heat": 90.0,
-        "volume": 3,
-        "engagement": 167,
+        "volume": 5,
+        "engagement": 570,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 4,
+        "topic_id": 12,
+        "label": "germany / premier / secret / lu",
+        "heat": 50.0,
+        "volume": 2,
+        "engagement": 924,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
         "label": "輝達",
-        "heat": 73.9,
+        "heat": 31.8,
         "volume": 4,
         "engagement": 54,
         "entities": [
@@ -60,34 +69,11 @@
         "is_catchall": false
       },
       {
-        "topic_id": 9,
-        "label": "smugglers / nvidia / hubs / illegal",
-        "heat": 45.0,
-        "volume": 2,
-        "engagement": 100,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "anthropic / net",
-        "heat": 32.0,
-        "volume": 2,
-        "engagement": 78,
-        "entities": [
-          "美國國家",
-          "安全局",
-          "貢獻領",
-          "中國"
-        ],
-        "is_catchall": false
-      },
-      {
         "topic_id": 1,
-        "label": "spacex / growing / faces",
-        "heat": 19.5,
-        "volume": 2,
-        "engagement": 38,
+        "label": "spacex / 特斯拉",
+        "heat": 14.0,
+        "volume": 3,
+        "engagement": 61,
         "entities": [
           "戴蒙",
           "馬斯克"
@@ -96,74 +82,135 @@
       },
       {
         "topic_id": 7,
-        "label": "特斯拉 / spacex",
-        "heat": 16.2,
-        "volume": 2,
-        "engagement": 24,
+        "label": "amd / nvidia / gaming / kong",
+        "heat": 12.5,
+        "volume": 3,
+        "engagement": 36,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "dram",
-        "heat": 15.9,
+        "topic_id": 13,
+        "label": "battery / tech / yoy / trends",
+        "heat": 10.0,
         "volume": 2,
-        "engagement": 23,
+        "engagement": 71,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "lme / ccl / prices",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 3,
         "entities": [
-          "高盛",
+          "金居",
+          "富喬"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "marvell / active / electrical / mrvl",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 18,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 16,
+        "label": "acer / rex / wu / cybersecurity",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 33,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "sk / hbm / hynix / nm",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 22,
+        "entities": [
+          "朝鮮日報"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 15,
+        "label": "重點摘要 / substrate",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 9,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "ocasio / senate / alexandria / cortez",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 271,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
+        "label": "dram / demand / microsoft",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 32,
+        "entities": [
           "福特",
           "美光"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 6,
-        "label": "booked / fell / nvidia / net",
-        "heat": 11.8,
+        "topic_id": 14,
+        "label": "inp / substrate / customers",
+        "heat": 10.0,
         "volume": 2,
-        "engagement": 10,
+        "engagement": 21,
+        "entities": [
+          "聯亞",
+          "雷射"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "diverted / doj / nvda / megaspeed",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 36,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "allegedly / mrf / lu",
+        "topic_id": 4,
+        "label": "dram / sndk / investment / ds",
         "heat": 10.0,
-        "volume": 1,
-        "engagement": 47,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 10,
-        "label": "smugglers",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 74,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 11,
-        "label": "allegedly / nvidia",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 6,
+        "volume": 2,
+        "engagement": 75,
         "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，38 篇）",
+        "label": "其他（未分群，49 篇）",
         "heat": 10.0,
-        "volume": 38,
-        "engagement": 1021,
+        "volume": 49,
+        "engagement": 1698,
         "entities": [
+          "三菱",
           "台積電",
           "三星",
           "加密",
-          "小鎮蓋",
-          "美國"
+          "小鎮蓋"
         ],
         "is_catchall": true
       }
@@ -174,23 +221,23 @@
         "count": 4
       },
       {
-        "entity": "高盛",
-        "count": 3
+        "entity": "三菱",
+        "count": 2
       },
       {
         "entity": "台積電",
         "count": 2
       },
       {
-        "entity": "美國國家",
+        "entity": "金居",
         "count": 1
       },
       {
-        "entity": "安全局",
+        "entity": "富喬",
         "count": 1
       },
       {
-        "entity": "貢獻領",
+        "entity": "朝鮮日報",
         "count": 1
       },
       {
@@ -232,248 +279,8 @@
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-08T13:01:01.947002+08:00",
-        "bucket_end": "2026-12-08T13:35:19.089859+08:00",
-        "positive": 2,
-        "neutral": 1,
-        "negative": 3,
-        "positive_engagement": 48,
-        "neutral_engagement": 34,
-        "negative_engagement": 127,
-        "net_sentiment": -16.7,
-        "post_count": 6,
-        "engagement": 209,
-        "top_topics": [
-          {
-            "topic_id": 10,
-            "label": "smugglers",
-            "count": 1
-          },
-          {
-            "topic_id": 6,
-            "label": "booked / fell / nvidia / net",
-            "count": 1
-          },
-          {
-            "topic_id": 3,
-            "label": "openai / sees / anthropic",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Chinese smugglers reroute AI chips through Europe",
-            "url": "https://x.com/FT/status/2130169768032260279",
-            "interaction": 74
-          },
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Jeff Pu sees AI labs taking 10-15% share in cybersecurity, while contributing 6-8% of combined 2027 consensus sales of OpenAI + Anthropic.  Should be interesting to see if it actually happens...  $ANT",
-            "url": "https://x.com/pequityresearch/status/2130168009117315251",
-            "interaction": 46
-          }
-        ],
-        "net_sentiment_smoothed": -31.1,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T13:35:19.089859+08:00",
-        "bucket_end": "2026-12-08T14:09:36.232716+08:00",
-        "positive": 2,
-        "neutral": 1,
-        "negative": 3,
-        "positive_engagement": 104,
-        "neutral_engagement": 15,
-        "negative_engagement": 583,
-        "net_sentiment": -16.7,
-        "post_count": 6,
-        "engagement": 702,
-        "top_topics": [
-          {
-            "topic_id": 5,
-            "label": "anthropic / net",
-            "count": 1
-          },
-          {
-            "topic_id": 9,
-            "label": "smugglers / nvidia / hubs / illegal",
-            "count": 1
-          },
-          {
-            "topic_id": 3,
-            "label": "openai / sees / anthropic",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Spain’s new PM set to inherit a slowing economy and a mountain of debt",
-            "url": "https://x.com/FT/status/2130176455476658372",
-            "interaction": 465
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "FT Exclusive: In recent months, smugglers have turned to the UK, France, Germany and Denmark as new hubs through which to purchase Nvidia AI chips, after a US crackdown on illegal trading through sout",
-            "url": "https://x.com/FT/status/2130181758817554832",
-            "interaction": 98
-          }
-        ],
-        "net_sentiment_smoothed": -15.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T14:09:36.232716+08:00",
-        "bucket_end": "2026-12-08T14:43:53.375573+08:00",
-        "positive": 0,
-        "neutral": 2,
-        "negative": 3,
-        "positive_engagement": 0,
-        "neutral_engagement": 21,
-        "negative_engagement": 105,
-        "net_sentiment": -60.0,
-        "post_count": 5,
-        "engagement": 126,
-        "top_topics": [
-          {
-            "topic_id": 8,
-            "label": "allegedly / mrf / lu",
-            "count": 1
-          },
-          {
-            "topic_id": 9,
-            "label": "smugglers / nvidia / hubs / illegal",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Gold, the anti-robot trade? ft.trib.al/RNhnlnw  | opinion",
-            "url": "https://x.com/FT/status/2130191217241567367",
-            "interaction": 56
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Australian police have arrested an accountant in Sydney for allegedly providing information to China’s Ministry of State Security mrf.lu/2nPD-",
-            "url": "https://x.com/FT/status/2130189594704429167",
-            "interaction": 47
-          }
-        ],
-        "net_sentiment_smoothed": 8.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T14:43:53.375573+08:00",
-        "bucket_end": "2026-12-08T15:18:10.518430+08:00",
-        "positive": 2,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 39,
-        "neutral_engagement": 0,
-        "negative_engagement": 31,
-        "net_sentiment": 33.3,
-        "post_count": 3,
-        "engagement": 70,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "QQ_Timmy",
-            "platform": "X",
-            "text": "〈艦長水木會議紀要：2027 年轉為空頭的機率升高〉  1、結論摘要 1）整體立場保守偏空：Jonah （艦長）認為 2027 年轉為空頭的機率越來越高，基本面每週都傳出新的惡化訊息。 2）AI 資本支出動能已經見頂：2027 年雲端服務業者（CSP）資本支出約 1 兆至 1.2 兆美元，雖較 2026 年的 8,000 Show more",
-            "url": "https://x.com/QQ_Timmy/status/2130192552116797922",
-            "interaction": 31
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "South Korea holds opportunities beyond the chipmakers ft.trib.al/h1MDRdB  | opinion",
-            "url": "https://x.com/FT/status/2130191949898420699",
-            "interaction": 23
-          }
-        ],
-        "net_sentiment_smoothed": 18.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T15:18:10.518430+08:00",
-        "bucket_end": "2026-12-08T15:52:27.661287+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 1,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 1,
-        "top_topics": [
-          {
-            "topic_id": 1,
-            "label": "spacex / growing / faces",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "🤔 What would have been the biggest merger in history is off. Tesla and SpaceX have ended months of talks over valuation disputes, with geopolitical and regulatory concerns potentially adding to the hu",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7535972181944692736/",
-            "interaction": 1
-          }
-        ],
-        "net_sentiment_smoothed": 19.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T15:52:27.661287+08:00",
-        "bucket_end": "2026-12-08T16:26:44.804144+08:00",
-        "positive": 2,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 5,
-        "neutral_engagement": 0,
-        "negative_engagement": 11,
-        "net_sentiment": 33.3,
-        "post_count": 3,
-        "engagement": 16,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "dram",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Growing fears over AI-powered cyber attacks are raising questions about the financial impact of tech disruption.   How can we make our personal finances more resilient? The FT’s Claer Barrett shares h",
-            "url": "https://x.com/FT/status/2130210823788253334",
-            "interaction": 11
-          },
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "🚀 Nikon is tapping U.S.-based Deca to explore real-time wiring adjustments based on actual die positions for its 2027 maskless lithography tools, aiming to boost AI chip yields in advanced packaging. ",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7535976644864307200/",
-            "interaction": 3
-          }
-        ],
-        "net_sentiment_smoothed": 11.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-08T16:26:44.804144+08:00",
-        "bucket_end": "2026-12-08T17:01:01.947001+08:00",
+        "bucket_start": "2026-12-08T16:26:39.000002+08:00",
+        "bucket_end": "2026-12-08T17:00:56.142859+08:00",
         "positive": 8,
         "neutral": 14,
         "negative": 12,
@@ -485,18 +292,18 @@
         "engagement": 512,
         "top_topics": [
           {
-            "topic_id": 4,
+            "topic_id": 5,
             "label": "輝達",
             "count": 4
           },
           {
-            "topic_id": 7,
-            "label": "特斯拉 / spacex",
-            "count": 2
+            "topic_id": 1,
+            "label": "spacex / 特斯拉",
+            "count": 3
           },
           {
-            "topic_id": 2,
-            "label": "dram",
+            "topic_id": 11,
+            "label": "dram / demand / microsoft",
             "count": 1
           }
         ],
@@ -516,43 +323,50 @@
             "interaction": 37
           }
         ],
-        "net_sentiment_smoothed": 4.3,
+        "net_sentiment_smoothed": -3.9,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-08T17:01:01.947001+08:00",
-        "bucket_end": "2026-12-08T17:35:19.089858+08:00",
-        "positive": 0,
-        "neutral": 0,
+        "bucket_start": "2026-12-08T17:00:56.142859+08:00",
+        "bucket_end": "2026-12-08T17:35:13.285716+08:00",
+        "positive": 1,
+        "neutral": 2,
         "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
+        "positive_engagement": 43,
+        "neutral_engagement": 147,
         "negative_engagement": 6,
-        "net_sentiment": -100.0,
-        "post_count": 1,
-        "engagement": 6,
+        "net_sentiment": 0.0,
+        "post_count": 4,
+        "engagement": 196,
         "top_topics": [
           {
-            "topic_id": 11,
-            "label": "allegedly / nvidia",
+            "topic_id": 3,
+            "label": "lu / mrf / jobs / opening",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "subhash-km-6b5443123",
-            "platform": "LinkedIn",
-            "text": "Jensen Huang’s return to Nvidia is now facing a legal battle.   An Nvidia shareholder is suing the board for reinstating Huang as CEO, allegedly bowing to pressure from Donald Trump before an independ",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7535995765089923072/",
-            "interaction": 6
+            "handle": "FT",
+            "platform": "X",
+            "text": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
+            "url": "https://x.com/FT/status/2130231965345259820",
+            "interaction": 91
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "US tech stocks steady after Nvidia sparks sell-off",
+            "url": "https://x.com/FT/status/2130234273735021003",
+            "interaction": 56
           }
         ],
-        "net_sentiment_smoothed": -15.7,
+        "net_sentiment_smoothed": -19.6,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T17:35:19.089858+08:00",
-        "bucket_end": "2026-12-08T18:09:36.232715+08:00",
+        "bucket_start": "2026-12-08T17:35:13.285716+08:00",
+        "bucket_end": "2026-12-08T18:09:30.428573+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -564,107 +378,486 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -22.4,
+        "net_sentiment_smoothed": 4.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T18:09:36.232715+08:00",
-        "bucket_end": "2026-12-08T18:43:53.375572+08:00",
+        "bucket_start": "2026-12-08T18:09:30.428573+08:00",
+        "bucket_end": "2026-12-08T18:43:47.571430+08:00",
         "positive": 0,
-        "neutral": 0,
-        "negative": 0,
+        "neutral": 1,
+        "negative": 2,
         "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": -20.0,
+        "neutral_engagement": 39,
+        "negative_engagement": 393,
+        "net_sentiment": -66.7,
+        "post_count": 3,
+        "engagement": 432,
+        "top_topics": [
+          {
+            "topic_id": 3,
+            "label": "lu / mrf / jobs / opening",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "The New York Times is suing Elon Musk’s SpaceX for breach of copyright, claiming its AI-powered chatbot Grok produced content that 'recites Times content verbatim, closely summarises it, and mimics it",
+            "url": "https://x.com/FT/status/2130248773863444914",
+            "interaction": 383
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Bank of Korea chief defends rising rates in face of AI boom",
+            "url": "https://x.com/FT/status/2130247288651907128",
+            "interaction": 39
+          }
+        ],
+        "net_sentiment_smoothed": 10.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T18:43:53.375572+08:00",
-        "bucket_end": "2026-12-08T19:18:10.518429+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-08T18:43:47.571430+08:00",
+        "bucket_end": "2026-12-08T19:18:04.714287+08:00",
+        "positive": 1,
         "neutral": 0,
         "negative": 0,
-        "positive_engagement": 0,
+        "positive_engagement": 12,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 12,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Trafigura to hand $8bn to traders as profits hit record",
+            "url": "https://x.com/FT/status/2130260322401276033",
+            "interaction": 12
+          }
+        ],
+        "net_sentiment_smoothed": -4.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T19:18:10.518429+08:00",
-        "bucket_end": "2026-12-08T19:52:27.661286+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "bucket_start": "2026-12-08T19:18:04.714287+08:00",
+        "bucket_end": "2026-12-08T19:52:21.857144+08:00",
+        "positive": 2,
+        "neutral": 2,
+        "negative": 1,
+        "positive_engagement": 644,
+        "neutral_engagement": 38,
+        "negative_engagement": 301,
+        "net_sentiment": 20.0,
+        "post_count": 5,
+        "engagement": 983,
+        "top_topics": [
+          {
+            "topic_id": 12,
+            "label": "germany / premier / secret / lu",
+            "count": 2
+          },
+          {
+            "topic_id": 16,
+            "label": "acer / rex / wu / cybersecurity",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Just in: Ulrich Siegmund, who led Alternative for Germany to victory in Saxony-Anhalt with 44% of the votes in September, was elected state premier after securing a majority of the votes in a secret b",
+            "url": "https://x.com/FT/status/2130266256116789296",
+            "interaction": 623
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Germany elects first far-right state premier since second world war",
+            "url": "https://x.com/FT/status/2130268257248510017",
+            "interaction": 301
+          }
+        ],
+        "net_sentiment_smoothed": -0.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T19:52:27.661286+08:00",
-        "bucket_end": "2026-12-08T20:26:44.804143+08:00",
+        "bucket_start": "2026-12-08T19:52:21.857144+08:00",
+        "bucket_end": "2026-12-08T20:26:39.000001+08:00",
         "positive": 0,
-        "neutral": 0,
-        "negative": 0,
+        "neutral": 1,
+        "negative": 3,
         "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "neutral_engagement": 67,
+        "negative_engagement": 388,
+        "net_sentiment": -75.0,
+        "post_count": 4,
+        "engagement": 455,
+        "top_topics": [
+          {
+            "topic_id": 13,
+            "label": "battery / tech / yoy / trends",
+            "count": 1
+          },
+          {
+            "topic_id": 3,
+            "label": "lu / mrf / jobs / opening",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
+            "url": "https://x.com/FT/status/2130275014649741822",
+            "interaction": 169
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "People opening social media accounts in Britain will be asked to verify their age through passport or credit card details in order to enforce a ban on access for under-16s. mrf.lu/2n4b3",
+            "url": "https://x.com/FT/status/2130271499168714875",
+            "interaction": 122
+          }
+        ],
+        "net_sentiment_smoothed": 17.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-08T20:26:44.804143+08:00",
-        "bucket_end": "2026-12-08T21:01:01.947000+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-08T20:26:39.000001+08:00",
+        "bucket_end": "2026-12-08T21:00:56.142858+08:00",
+        "positive": 2,
+        "neutral": 2,
+        "negative": 1,
+        "positive_engagement": 94,
+        "neutral_engagement": 24,
+        "negative_engagement": 39,
+        "net_sentiment": 20.0,
+        "post_count": 5,
+        "engagement": 157,
+        "top_topics": [
+          {
+            "topic_id": 7,
+            "label": "amd / nvidia / gaming / kong",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Why can't we retire? Rising costs and declining job prospects are creating a perfect storm for mid-career executives, which could cause a global economic calamity. ft.trib.al/S75k0Il",
+            "url": "https://x.com/FT/status/2130286424234619032",
+            "interaction": 74
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Rubio and Vance’s futile battle to succeed Trump",
+            "url": "https://x.com/FT/status/2130286350695895524",
+            "interaction": 39
+          }
+        ],
+        "net_sentiment_smoothed": 17.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T21:00:56.142858+08:00",
+        "bucket_end": "2026-12-08T21:35:13.285715+08:00",
+        "positive": 4,
+        "neutral": 4,
+        "negative": 2,
+        "positive_engagement": 86,
+        "neutral_engagement": 285,
+        "negative_engagement": 20,
+        "net_sentiment": 20.0,
+        "post_count": 10,
+        "engagement": 391,
+        "top_topics": [
+          {
+            "topic_id": 9,
+            "label": "sk / hbm / hynix / nm",
+            "count": 2
+          },
+          {
+            "topic_id": 15,
+            "label": "重點摘要 / substrate",
+            "count": 2
+          },
+          {
+            "topic_id": 6,
+            "label": "ocasio / senate / alexandria / cortez",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Breaking news: Leftwing Democrat Alexandria Ocasio-Cortez has said she intends to run for the US Senate in 2028 in New York, in effect ruling herself out of a presidential run. mrf.lu/2nKzC",
+            "url": "https://x.com/FT/status/2130292350547108016",
+            "interaction": 181
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
+            "url": "https://x.com/FT/status/2130293135745880084",
+            "interaction": 90
+          }
+        ],
+        "net_sentiment_smoothed": 5.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T21:35:13.285715+08:00",
+        "bucket_end": "2026-12-08T22:09:30.428572+08:00",
+        "positive": 4,
         "neutral": 0,
         "negative": 0,
-        "positive_engagement": 0,
+        "positive_engagement": 80,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 4,
+        "engagement": 80,
+        "top_topics": [
+          {
+            "topic_id": 3,
+            "label": "lu / mrf / jobs / opening",
+            "count": 1
+          },
+          {
+            "topic_id": 4,
+            "label": "dram / sndk / investment / ds",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "DS Investment & Securities: recent memory price trends  $MU $DRAM $EWY $SKHY $SNDK",
+            "url": "https://x.com/pequityresearch/status/2130301386554212704",
+            "interaction": 54
+          },
+          {
+            "handle": "HyperTechInvest",
+            "platform": "X",
+            "text": "Excellent insights by Jim, as always!  Makes me wanna post my own version",
+            "url": "https://x.com/HyperTechInvest/status/2130299047315702171",
+            "interaction": 15
+          }
+        ],
+        "net_sentiment_smoothed": 33.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T22:09:30.428572+08:00",
+        "bucket_end": "2026-12-08T22:43:47.571429+08:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 3,
+        "positive_engagement": 16,
+        "neutral_engagement": 20,
+        "negative_engagement": 41,
+        "net_sentiment": -40.0,
+        "post_count": 5,
+        "engagement": 77,
+        "top_topics": [
+          {
+            "topic_id": 11,
+            "label": "dram / demand / microsoft",
+            "count": 1
+          },
+          {
+            "topic_id": 14,
+            "label": "inp / substrate / customers",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "tphuang",
+            "platform": "X",
+            "text": "China NEV penetration climbing from 2022 to 2026: src 痛快舒畅 59.17% overall in 2026, but was 72.6% in Nov Huge jump vs 59% in 2025 & 52% in 2024. Last such high jump was 2023 to 2024. Iran War really ac",
+            "url": "https://x.com/tphuang/status/2130304815271944611",
+            "interaction": 21
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "US unveils final rules opening up retirement funds to private equity",
+            "url": "https://x.com/FT/status/2130308416690143377",
+            "interaction": 20
+          }
+        ],
+        "net_sentiment_smoothed": 49.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T22:43:47.571429+08:00",
+        "bucket_end": "2026-12-08T23:18:04.714286+08:00",
+        "positive": 2,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 20,
+        "neutral_engagement": 36,
+        "negative_engagement": 0,
+        "net_sentiment": 66.7,
+        "post_count": 3,
+        "engagement": 56,
+        "top_topics": [
+          {
+            "topic_id": 10,
+            "label": "marvell / active / electrical / mrvl",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "CEO of Cerebras, Andrew Feldman, on export controls:  \"If you withhold, you are driving them to innovation. If you don't withhold and you deliver, they will often use it against you. Right? There is r",
+            "url": "https://x.com/pequityresearch/status/2130316492504015220",
+            "interaction": 36
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Insurers’ clever dealings put US watchdogs on guard ft.trib.al/y7aiNKb  | opinion",
+            "url": "https://x.com/FT/status/2130315248557027432",
+            "interaction": 11
+          }
+        ],
+        "net_sentiment_smoothed": 47.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T23:18:04.714286+08:00",
+        "bucket_end": "2026-12-08T23:52:21.857143+08:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 476,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 476,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "Crusoe raises its on-demand GPU prices today. H100 goes from $3.90 to $4.50/hr (+15%), H200 from $4.29 to $5.40 (+26%) and B300 from $8.96 to $9.90 (+10%). Not really what a GPU glut looks like. (1/3)",
+            "url": "https://x.com/SemiAnalysis_/status/2130321417233191417",
+            "interaction": 476
+          }
+        ],
+        "net_sentiment_smoothed": 34.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-08T23:52:21.857143+08:00",
+        "bucket_end": "2026-12-09T00:26:39+08:00",
+        "positive": 4,
+        "neutral": 1,
+        "negative": 3,
+        "positive_engagement": 42,
+        "neutral_engagement": 28,
+        "negative_engagement": 21,
+        "net_sentiment": 12.5,
+        "post_count": 8,
+        "engagement": 91,
+        "top_topics": [
+          {
+            "topic_id": 8,
+            "label": "lme / ccl / prices",
+            "count": 2
+          },
+          {
+            "topic_id": 2,
+            "label": "diverted / doj / nvda / megaspeed",
+            "count": 2
+          },
+          {
+            "topic_id": 13,
+            "label": "battery / tech / yoy / trends",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "AP NEWS: DOJ alleges Megaspeed diverted chips to China   $NVDA",
+            "url": "https://x.com/pequityresearch/status/2130334877824258102",
+            "interaction": 28
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "DS Investment & Securities: \"According to a supplier case we recently identified, LTA volumes signed with 14 major customers amount to more than 50% of total production capacity for 2027-2028.\"  $DRAM",
+            "url": "https://x.com/pequityresearch/status/2130331575984292234",
+            "interaction": 21
+          }
+        ],
+        "net_sentiment_smoothed": 59.7,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 4,
-        "label": "輝達",
+        "topic_id": 3,
+        "label": "lu / mrf / jobs / opening",
         "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -679,9 +872,15 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
+            "net_sentiment": -100.0,
+            "volume": 1
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "輝達",
+        "cells": [
           {
             "net_sentiment": -100.0,
             "volume": 4
@@ -713,44 +912,6 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 3,
-        "label": "openai / sees / anthropic",
-        "cells": [
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -779,9 +940,17 @@
         ]
       },
       {
-        "topic_id": 2,
-        "label": "dram",
+        "topic_id": 7,
+        "label": "amd / nvidia / gaming / kong",
         "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -829,28 +998,16 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 5,
-        "label": "anthropic / net",
+        "topic_id": 1,
+        "label": "spacex / 特斯拉",
         "cells": [
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "volume": 3
           },
           {
             "net_sentiment": 0.0,
@@ -859,64 +1016,6 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 9,
-        "label": "smugglers / nvidia / hubs / illegal",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -965,11 +1064,35 @@
         ]
       },
       {
-        "topic_id": 6,
-        "label": "booked / fell / nvidia / net",
+        "topic_id": 13,
+        "label": "battery / tech / yoy / trends",
         "cells": [
           {
-            "net_sentiment": -100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
             "volume": 1
           },
           {
@@ -997,6 +1120,36 @@
             "volume": 0
           },
           {
+            "net_sentiment": 100.0,
+            "volume": 1
+          }
+        ]
+      },
+      {
+        "topic_id": 8,
+        "label": "lme / ccl / prices",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
             "net_sentiment": 0.0,
             "volume": 0
           },
@@ -1023,16 +1176,60 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 2
           }
         ]
       }
     ],
     "coverage_focus_ranking": [
       {
+        "handle": "tphuang",
+        "platform": "X",
+        "top_topic_id": 13,
+        "top_topic_label": "battery / tech / yoy / trends",
+        "focus_share": 1.0,
+        "post_count": 4,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "TrendForce",
+        "platform": "LinkedIn",
+        "top_topic_id": 7,
+        "top_topic_label": "amd / nvidia / gaming / kong",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "SemiAnalysis_",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，49 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "HyperTechInvest",
+        "platform": "X",
+        "top_topic_id": 9,
+        "top_topic_label": "sk / hbm / hynix / nm",
+        "focus_share": 1.0,
+        "post_count": 5,
+        "unclustered_posts": 4
+      },
+      {
         "handle": "TrendForce.tw",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，38 篇）",
+        "top_topic_label": "其他（未分群，49 篇）",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 1
@@ -1041,118 +1238,138 @@
         "handle": "ctee.fans",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，38 篇）",
+        "top_topic_label": "其他（未分群，49 篇）",
         "focus_share": 1.0,
         "post_count": 8,
         "unclustered_posts": 8
       },
       {
-        "handle": "statementdog",
-        "platform": "X",
-        "top_topic_id": 6,
-        "top_topic_label": "booked / fell / nvidia / net",
+        "handle": "subhash-km-6b5443123",
+        "platform": "LinkedIn",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，49 篇）",
         "focus_share": 1.0,
         "post_count": 1,
-        "unclustered_posts": 0
-      },
-      {
-        "handle": "pequityresearch",
-        "platform": "X",
-        "top_topic_id": 3,
-        "top_topic_label": "openai / sees / anthropic",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 0
-      },
-      {
-        "handle": "QQ_Timmy",
-        "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "dram",
-        "focus_share": 0.5,
-        "post_count": 4,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "TrendForce",
-        "platform": "LinkedIn",
-        "top_topic_id": 6,
-        "top_topic_label": "booked / fell / nvidia / net",
-        "focus_share": 0.5,
-        "post_count": 3,
         "unclustered_posts": 1
       },
       {
-        "handle": "subhash-km-6b5443123",
-        "platform": "LinkedIn",
-        "top_topic_id": 9,
-        "top_topic_label": "smugglers / nvidia / hubs / illegal",
+        "handle": "TrendForce",
+        "platform": "X",
+        "top_topic_id": 13,
+        "top_topic_label": "battery / tech / yoy / trends",
         "focus_share": 0.5,
         "post_count": 2,
         "unclustered_posts": 0
-      },
-      {
-        "handle": "technewsinside",
-        "platform": "Facebook",
-        "top_topic_id": 4,
-        "top_topic_label": "輝達",
-        "focus_share": 0.4,
-        "post_count": 25,
-        "unclustered_posts": 15
       },
       {
         "handle": "FT",
         "platform": "X",
-        "top_topic_id": 8,
-        "top_topic_label": "allegedly / mrf / lu",
+        "top_topic_id": 3,
+        "top_topic_label": "lu / mrf / jobs / opening",
+        "focus_share": 0.5,
+        "post_count": 22,
+        "unclustered_posts": 12
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "diverted / doj / nvda / megaspeed",
+        "focus_share": 0.5,
+        "post_count": 5,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 5,
+        "top_topic_label": "輝達",
+        "focus_share": 0.444,
+        "post_count": 25,
+        "unclustered_posts": 16
+      },
+      {
+        "handle": "QQ_Timmy",
+        "platform": "X",
+        "top_topic_id": 15,
+        "top_topic_label": "重點摘要 / substrate",
         "focus_share": 0.333,
-        "post_count": 14,
-        "unclustered_posts": 11
+        "post_count": 7,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "statementdog",
+        "platform": "X",
+        "top_topic_id": 8,
+        "top_topic_label": "lme / ccl / prices",
+        "focus_share": 0.2,
+        "post_count": 6,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
+        "topic_id": 12,
+        "label": "germany / premier / secret / lu",
+        "total_engagement": 924,
+        "post_count": 2,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 924,
+        "is_catchall": false
+      },
+      {
         "topic_id": 3,
-        "label": "openai / sees / anthropic",
-        "total_engagement": 167,
-        "post_count": 3,
-        "top_account": "pequityresearch",
+        "label": "lu / mrf / jobs / opening",
+        "total_engagement": 570,
+        "post_count": 5,
+        "top_account": "FT",
         "top_account_platform": "X",
-        "top_account_engagement": 137,
+        "top_account_engagement": 570,
         "is_catchall": false
       },
       {
-        "topic_id": 9,
-        "label": "smugglers / nvidia / hubs / illegal",
-        "total_engagement": 100,
+        "topic_id": 6,
+        "label": "ocasio / senate / alexandria / cortez",
+        "total_engagement": 271,
         "post_count": 2,
         "top_account": "FT",
         "top_account_platform": "X",
-        "top_account_engagement": 98,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "anthropic / net",
-        "total_engagement": 78,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 65,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 10,
-        "label": "smugglers",
-        "total_engagement": 74,
-        "post_count": 1,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 74,
+        "top_account_engagement": 271,
         "is_catchall": false
       },
       {
         "topic_id": 4,
+        "label": "dram / sndk / investment / ds",
+        "total_engagement": 75,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 75,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
+        "label": "battery / tech / yoy / trends",
+        "total_engagement": 71,
+        "post_count": 2,
+        "top_account": "tphuang",
+        "top_account_platform": "X",
+        "top_account_engagement": 67,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "spacex / 特斯拉",
+        "total_engagement": 61,
+        "post_count": 3,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 61,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
         "label": "輝達",
         "total_engagement": 54,
         "post_count": 4,
@@ -1162,39 +1379,39 @@
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "allegedly / mrf / lu",
-        "total_engagement": 47,
-        "post_count": 1,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 47,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "spacex / growing / faces",
-        "total_engagement": 38,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 37,
-        "is_catchall": false
-      },
-      {
         "topic_id": 7,
-        "label": "特斯拉 / spacex",
-        "total_engagement": 24,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 24,
+        "label": "amd / nvidia / gaming / kong",
+        "total_engagement": 36,
+        "post_count": 3,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 20,
         "is_catchall": false
       },
       {
         "topic_id": 2,
-        "label": "dram",
-        "total_engagement": 23,
+        "label": "diverted / doj / nvda / megaspeed",
+        "total_engagement": 36,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 36,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 16,
+        "label": "acer / rex / wu / cybersecurity",
+        "total_engagement": 33,
+        "post_count": 2,
+        "top_account": "statementdog",
+        "top_account_platform": "X",
+        "top_account_engagement": 21,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
+        "label": "dram / demand / microsoft",
+        "total_engagement": 32,
         "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
@@ -1202,33 +1419,63 @@
         "is_catchall": false
       },
       {
-        "topic_id": 6,
-        "label": "booked / fell / nvidia / net",
-        "total_engagement": 10,
+        "topic_id": 9,
+        "label": "sk / hbm / hynix / nm",
+        "total_engagement": 22,
         "post_count": 2,
-        "top_account": "statementdog",
+        "top_account": "HyperTechInvest",
         "top_account_platform": "X",
-        "top_account_engagement": 10,
+        "top_account_engagement": 20,
         "is_catchall": false
       },
       {
-        "topic_id": 11,
-        "label": "allegedly / nvidia",
-        "total_engagement": 6,
-        "post_count": 1,
-        "top_account": "subhash-km-6b5443123",
-        "top_account_platform": "LinkedIn",
-        "top_account_engagement": 6,
+        "topic_id": 14,
+        "label": "inp / substrate / customers",
+        "total_engagement": 21,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 12,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "marvell / active / electrical / mrvl",
+        "total_engagement": 18,
+        "post_count": 2,
+        "top_account": "QQ_Timmy",
+        "top_account_platform": "X",
+        "top_account_engagement": 9,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 15,
+        "label": "重點摘要 / substrate",
+        "total_engagement": 9,
+        "post_count": 2,
+        "top_account": "QQ_Timmy",
+        "top_account_platform": "X",
+        "top_account_engagement": 9,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "lme / ccl / prices",
+        "total_engagement": 3,
+        "post_count": 2,
+        "top_account": "statementdog",
+        "top_account_platform": "X",
+        "top_account_engagement": 3,
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，38 篇）",
-        "total_engagement": 1021,
-        "post_count": 38,
+        "label": "其他（未分群，49 篇）",
+        "total_engagement": 1698,
+        "post_count": 49,
         "top_account": "FT",
         "top_account_platform": "X",
-        "top_account_engagement": 691,
+        "top_account_engagement": 690,
         "is_catchall": true
       }
     ],
@@ -1241,25 +1488,25 @@
           "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 59,
-          "likes": 1268,
-          "engagement": 1642,
-          "avg_engagement": 27.8
+          "post_count": 38,
+          "likes": 648,
+          "engagement": 708,
+          "avg_engagement": 18.6
         },
         "evening": {
-          "post_count": 1,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 41,
+          "likes": 2232,
+          "engagement": 3119,
+          "avg_engagement": 76.1
         },
         "late_night": {
-          "post_count": 0,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 9,
+          "likes": 75,
+          "engagement": 107,
+          "avg_engagement": 11.9
         }
       },
-      "peak_slot": "afternoon"
+      "peak_slot": "evening"
     },
     "competitor_mentions": null,
     "platform_share_bar": null,
