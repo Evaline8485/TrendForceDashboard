@@ -57,7 +57,7 @@ for this reason anymore:
 - `TrendforceTwitterScraper`: `scrape_video_discovery.js`, `enrich_video_locations.js`, `run_daily.sh`, `scrape_accounts.js`
 - `TrendforceFacebookScraper`: `run_all.sh`
 
-**What's still hardcoded**: the 10 `launchd` `.plist` files themselves
+**What's still hardcoded**: the 11 `launchd` `.plist` files themselves
 (see §5) - `.plist` XML has no relative-path or `$HOME`-expansion concept
 for `ProgramArguments`/`StandardOutPath`, so each one still needs its
 `/Users/elainekao/...` strings replaced with the new machine's real
@@ -115,7 +115,16 @@ com.elainekao.trendforcedash-core.plist          (FR-01/02/03 full, 2x/day: 0/12
 com.elainekao.trendforcedash-accounts.plist      (FR-05, 3x/day: 0/8/16h)
 com.elainekao.trendforcedash-daily.plist         (FR-06, 1x/day: 7h)
 com.elainekao.trendforcedash-autoapprove.plist   (account-request polling, every 5 min)
+com.elainekao.trendforcedash-catchup.plist       (at login + hourly: restarts runs missed while the Mac was shut down)
 ```
+
+The catch-up job (added 2026-12-03) exists because `launchd` only makes up
+a scheduled time that passed while the Mac was **asleep**; a time that
+passes while it is **shut down** is dropped. It starts each missed
+`core`/`scan`/`accounts`/`daily` run and the Facebook full backfill, once
+per missed time after each startup.
+Its plist is not in any repo - `scheduling.md` lists its contents for
+recreating it.
 
 To move these to a new **Mac**: copy `~/Library/LaunchAgents/com.elainekao.*.plist`,
 fix the hardcoded paths inside them (see §3 - this is the one place that
@@ -149,8 +158,10 @@ Lenovo ThinkBook) instead:
 - **Use Git Bash**, not WSL - the manual-login flow needs a real visible
   browser window, which Git Bash gives you natively on Windows. WSL2's GUI
   support (WSLg) is Windows-11-only and less reliable for this.
-- **`launchd` → Windows Task Scheduler.** Each of the 10 jobs above becomes
-  a Task Scheduler task pointed at `bash.exe` with the same trigger times.
+- **`launchd` → Windows Task Scheduler.** Each of the jobs above becomes
+  a Task Scheduler task pointed at `bash.exe` with the same trigger times,
+  except the catch-up job: tick "Run task as soon as possible after a
+  scheduled start is missed" on each task instead.
   One thing gets *simpler*: Task Scheduler has a built-in "Wake the
   computer to run this task" checkbox, so §5c's `pmset`/sudo workaround
   becomes unnecessary entirely on Windows.
