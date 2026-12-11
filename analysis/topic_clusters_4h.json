@@ -1,6 +1,53 @@
 {
   "clusters": [
     {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 7,
+      "accounts": {
+        "SemiAnalysis_": 1,
+        "pequityresearch": 1,
+        "technewsinside": 3,
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "SemiAnalysis_": 189,
+        "pequityresearch": 52,
+        "technewsinside": 116,
+        "ctee.fans": 58
+      }
+    },
+    {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 6,
+      "accounts": {
+        "dnystedt": 1,
+        "technewsinside": 4,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 6,
+        "technewsinside": 1419,
+        "ctee.fans": 29
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 6,
+      "accounts": {
+        "technewsinside": 3,
+        "ctee.fans": 1,
+        "clubhousetechjob": 2
+      },
+      "engagement_by_account": {
+        "technewsinside": 58,
+        "ctee.fans": 10,
+        "clubhousetechjob": 533
+      }
+    },
+    {
       "id": "L",
       "label": "總經 / Fed",
       "size": 6,
@@ -14,29 +61,20 @@
       }
     },
     {
-      "id": "B",
-      "label": "GPU / AI 加速器",
+      "id": "A",
+      "label": "記憶體 / HBM",
       "size": 5,
       "accounts": {
-        "technewsinside": 3,
-        "ctee.fans": 2
+        "jukan05": 1,
+        "dnystedt": 1,
+        "pequityresearch": 2,
+        "technewsinside": 1
       },
       "engagement_by_account": {
-        "technewsinside": 116,
-        "ctee.fans": 58
-      }
-    },
-    {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 5,
-      "accounts": {
-        "technewsinside": 4,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 1419,
-        "ctee.fans": 29
+        "jukan05": 62,
+        "dnystedt": 19,
+        "pequityresearch": 92,
+        "technewsinside": 23
       }
     },
     {
@@ -53,27 +91,44 @@
       }
     },
     {
-      "id": "K",
-      "label": "AI 模型 / 應用",
-      "size": 4,
-      "accounts": {
-        "technewsinside": 3,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 58,
-        "ctee.fans": 10
-      }
-    },
-    {
       "id": "D",
       "label": "CSP / 資料中心",
-      "size": 3,
+      "size": 4,
       "accounts": {
+        "SemiAnalysis_": 1,
         "technewsinside": 3
       },
       "engagement_by_account": {
+        "SemiAnalysis_": 189,
         "technewsinside": 143
+      }
+    },
+    {
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 3,
+      "accounts": {
+        "statementdog": 1,
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "statementdog": 3,
+        "ctee.fans": 16
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 3,
+      "accounts": {
+        "statementdog": 1,
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "statementdog": 3,
+        "technewsinside": 72,
+        "ctee.fans": 18
       }
     },
     {
@@ -90,30 +145,6 @@
       }
     },
     {
-      "id": "E",
-      "label": "AI 伺服器供應鏈",
-      "size": 2,
-      "accounts": {
-        "ctee.fans": 2
-      },
-      "engagement_by_account": {
-        "ctee.fans": 16
-      }
-    },
-    {
-      "id": "J",
-      "label": "PCB / 載板 / 被動元件",
-      "size": 2,
-      "accounts": {
-        "technewsinside": 1,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 72,
-        "ctee.fans": 18
-      }
-    },
-    {
       "id": "N",
       "label": "地緣政治 / 政策",
       "size": 2,
@@ -124,17 +155,6 @@
       "engagement_by_account": {
         "technewsinside": 23,
         "ctee.fans": 3
-      }
-    },
-    {
-      "id": "A",
-      "label": "記憶體 / HBM",
-      "size": 1,
-      "accounts": {
-        "technewsinside": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 23
       }
     },
     {
@@ -157,6 +177,17 @@
       },
       "engagement_by_account": {
         "technewsinside": 72
+      }
+    },
+    {
+      "id": "I",
+      "label": "電源 / 電力設備",
+      "size": 1,
+      "accounts": {
+        "dnystedt": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 40
       }
     },
     {
@@ -184,6 +215,52 @@
   ],
   "gaps": [
     {
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 1,
+      "competitor_count": 4,
+      "competitor_engagement": 173,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Deutsche Bank on Micron:  \"With this note we are applying slightly more conservatism to our forward assumptions for MU to reflect a more uncertain AI infrastructure spending environment. Most notably, we assume a less favorable NAND pricing environment into 2027. In DRAM, while Show more",
+          "url": "https://x.com/pequityresearch/status/2131197273417695605",
+          "timestamp": "2026-12-11T09:20:00.000+08:00",
+          "interaction": 64
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "South Korea’s December export data is out, and it looks pretty strong.  * December 1–10 DRAM export ASPs: Surged to a new all-time high, significantly surpassing the previous record.",
+          "url": "https://x.com/jukan05/status/2131243224220270887",
+          "timestamp": "2026-12-11T12:22:35.000+08:00",
+          "interaction": 62
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Senior VP of Research at TrendForce says meaningful, large-scale HBM production from China will be something to look for beyond 2028.   \"I acknowledge that some new (HBM) production will come from Chinese companies starting next year,\" Wu said, but added, \"For truly meaningful, large-scale (producti",
+          "url": "https://x.com/pequityresearch/status/2131229737129271499",
+          "timestamp": "2026-12-11T11:29:00.000+08:00",
+          "interaction": 28
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix is testing Korean-made prototypes of high-purity glass containers for lithography thinner and photoresist to break dependence on Japan (Toyo Glass), media report. SK Hynix spin-off Oldowan targets initial supply of thinner bottles in the 1st quarter of 2027—about 6 months ahead of its 2nd-h",
+          "url": "https://x.com/dnystedt/status/2131199216014032910",
+          "timestamp": "2026-12-11T09:27:43.000+08:00",
+          "interaction": 19
+        }
+      ]
+    },
+    {
       "cluster_id": "L",
       "label": "總經 / Fed",
       "own_count": 1,
@@ -276,12 +353,95 @@
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid042QP8dFcG3iH9e8vHYP4AwWLN7EwfXWfJvCB8iGEMhtWXNZGUviCZsRig4G6s2kvl?__cft__[0]=AZgOqhggd5ZGxIqA56a8H4T9rfy5U2295tbwW3BDmROBGM6PiJXzNZwk0NylL14-l-tVmZh2vuNQDSg_nPUhVN2mk09ZlLSaNNU9djQoTCsWCPgrQNta6--Sg0Vf8nABBKtnozzQjuJ2BatTl_rInetR55Go5kZM52vHh0abpuA3IXkJm2aHv1OLUcE",
           "timestamp": "2026-12-11T03:22:33.546668+00:00",
           "interaction": 4
+        }
+      ]
+    },
+    {
+      "cluster_id": "E",
+      "label": "AI 伺服器供應鏈",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 19,
+      "competitors_covering": [
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "技嘉集團（2376）旗下技鋼科技今（10）日宣布位於新北市土城的首座自有算力中心 GAIFA （GIGABYTE AI Factory Accelerator）正式啟用。GAIFA 由技鋼科技研發設計與建置，並將由子公司技算力科技負責營運，預計明年起分兩階段分別提供裸機（Bare Metal）及GPU 算力租賃服務…",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02RNWweaWC5CSuMiXVxmM3aYyX8QNj5263S7rHu1AmocjrCc1GrKYZXL8aLHa5WPhKl?__cft__[0]=AZhBxkQaBwMhP3whh36Gs3Ss4HYN65iBl6Q6FucDVsBwScg7EtGDcPTEpgw6zyKRlUVTOQ6UfwkboKbZqp2sRV1jJkPdPTrE9CihpdG7afhEwihQNTsKV5x9qr_-HcB6hl5OLRu82__Lb01vmNFBlb8TzkXbf8HpbZJXcbSC4tDvjvQeMU3TaN8gq0g",
+          "timestamp": "2026-12-11T01:16:24.779911+00:00",
+          "interaction": 11
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "【12／10台股雷達｜所羅門、楠梓電、頎邦帶量衝原因一次看】\n今（10）日所羅門、楠梓電、頎邦等個股在買盤加持下放量上漲，反觀技嘉、華南金等個股則出現回檔修正走勢。《工商財經網》精選今日盤面上最熱門具話題性的10檔熱門股，幫助讀者掌握最新市場動態及資金流向...…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02zTEHaV5iSQ2Gr3MCuvdCB2kbm5JKtk7by3DaLxZUVrufStBQy7yF7xR7mosbe6edl?__cft__[0]=AZg01zCZcOiNWQhclv1DWcX8FiSyDlgCRSt3SKz4_FTPlp496GvVJZmPIYx-ffZrSaZqJgIqBRPvpXt9W8b8KRt0qBG_xr1deW-ol1G1Wqk_EzZNi472giZjnP6NU5oZpl2BJVI1Eolq7KcgUfzW5qd285vWlhHeiFzvWsgSvZmtfkfPrcxlEQKNvj8",
+          "timestamp": "2026-12-11T01:16:24.779911+00:00",
+          "interaction": 5
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "High-grade glass cloth for AI server boards and chip substrates could get a supply boost in 2027.   During the GB200 ramp, $NVDA and substrate maker Unimicron asked Taiwan Glass (1802 TT) to speed up low-expansion glass cloth production. On the laminate side, Elite Material (2383 Show more",
+          "url": "https://x.com/statementdog/status/2131239415880220682",
+          "timestamp": "2026-12-11T12:07:27.000+08:00",
+          "interaction": 3
         }
       ]
     }
   ],
   "suggested_entry_points": [
     {
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 1,
+      "competitor_count": 4,
+      "competitor_engagement": 173,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Deutsche Bank on Micron:  \"With this note we are applying slightly more conservatism to our forward assumptions for MU to reflect a more uncertain AI infrastructure spending environment. Most notably, we assume a less favorable NAND pricing environment into 2027. In DRAM, while Show more",
+          "url": "https://x.com/pequityresearch/status/2131197273417695605",
+          "timestamp": "2026-12-11T09:20:00.000+08:00",
+          "interaction": 64
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "South Korea’s December export data is out, and it looks pretty strong.  * December 1–10 DRAM export ASPs: Surged to a new all-time high, significantly surpassing the previous record.",
+          "url": "https://x.com/jukan05/status/2131243224220270887",
+          "timestamp": "2026-12-11T12:22:35.000+08:00",
+          "interaction": 62
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Senior VP of Research at TrendForce says meaningful, large-scale HBM production from China will be something to look for beyond 2028.   \"I acknowledge that some new (HBM) production will come from Chinese companies starting next year,\" Wu said, but added, \"For truly meaningful, large-scale (producti",
+          "url": "https://x.com/pequityresearch/status/2131229737129271499",
+          "timestamp": "2026-12-11T11:29:00.000+08:00",
+          "interaction": 28
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix is testing Korean-made prototypes of high-purity glass containers for lithography thinner and photoresist to break dependence on Japan (Toyo Glass), media report. SK Hynix spin-off Oldowan targets initial supply of thinner bottles in the 1st quarter of 2027—about 6 months ahead of its 2nd-h",
+          "url": "https://x.com/dnystedt/status/2131199216014032910",
+          "timestamp": "2026-12-11T09:27:43.000+08:00",
+          "interaction": 19
+        }
+      ]
+    },
+    {
       "cluster_id": "L",
       "label": "總經 / Fed",
       "own_count": 1,
@@ -376,12 +536,49 @@
           "interaction": 4
         }
       ]
+    },
+    {
+      "cluster_id": "E",
+      "label": "AI 伺服器供應鏈",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 19,
+      "competitors_covering": [
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "技嘉集團（2376）旗下技鋼科技今（10）日宣布位於新北市土城的首座自有算力中心 GAIFA （GIGABYTE AI Factory Accelerator）正式啟用。GAIFA 由技鋼科技研發設計與建置，並將由子公司技算力科技負責營運，預計明年起分兩階段分別提供裸機（Bare Metal）及GPU 算力租賃服務…",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02RNWweaWC5CSuMiXVxmM3aYyX8QNj5263S7rHu1AmocjrCc1GrKYZXL8aLHa5WPhKl?__cft__[0]=AZhBxkQaBwMhP3whh36Gs3Ss4HYN65iBl6Q6FucDVsBwScg7EtGDcPTEpgw6zyKRlUVTOQ6UfwkboKbZqp2sRV1jJkPdPTrE9CihpdG7afhEwihQNTsKV5x9qr_-HcB6hl5OLRu82__Lb01vmNFBlb8TzkXbf8HpbZJXcbSC4tDvjvQeMU3TaN8gq0g",
+          "timestamp": "2026-12-11T01:16:24.779911+00:00",
+          "interaction": 11
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "【12／10台股雷達｜所羅門、楠梓電、頎邦帶量衝原因一次看】\n今（10）日所羅門、楠梓電、頎邦等個股在買盤加持下放量上漲，反觀技嘉、華南金等個股則出現回檔修正走勢。《工商財經網》精選今日盤面上最熱門具話題性的10檔熱門股，幫助讀者掌握最新市場動態及資金流向...…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02zTEHaV5iSQ2Gr3MCuvdCB2kbm5JKtk7by3DaLxZUVrufStBQy7yF7xR7mosbe6edl?__cft__[0]=AZg01zCZcOiNWQhclv1DWcX8FiSyDlgCRSt3SKz4_FTPlp496GvVJZmPIYx-ffZrSaZqJgIqBRPvpXt9W8b8KRt0qBG_xr1deW-ol1G1Wqk_EzZNi472giZjnP6NU5oZpl2BJVI1Eolq7KcgUfzW5qd285vWlhHeiFzvWsgSvZmtfkfPrcxlEQKNvj8",
+          "timestamp": "2026-12-11T01:16:24.779911+00:00",
+          "interaction": 5
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "High-grade glass cloth for AI server boards and chip substrates could get a supply boost in 2027.   During the GB200 ramp, $NVDA and substrate maker Unimicron asked Taiwan Glass (1802 TT) to speed up low-expansion glass cloth production. On the laminate side, Elite Material (2383 Show more",
+          "url": "https://x.com/statementdog/status/2131239415880220682",
+          "timestamp": "2026-12-11T12:07:27.000+08:00",
+          "interaction": 3
+        }
+      ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-10T23:22:33.546668+00:00",
-    "end_utc": "2026-12-11T03:22:33.546668+00:00",
-    "start_tw": "Dec 11, 07:22",
-    "end_tw": "Dec 11, 11:22"
+    "start_utc": "2026-12-11T00:42:55.384007+00:00",
+    "end_utc": "2026-12-11T04:42:55.384007+00:00",
+    "start_tw": "Dec 11, 08:42",
+    "end_tw": "Dec 11, 12:42"
   }
 }
