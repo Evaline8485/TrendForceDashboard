@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-12T12:16:34+08:00",
+  "generated_at": "2026-12-13T01:59:58.492891+00:00",
   "time_range": "8h",
   "window": {
-    "start_utc": "2026-12-12T04:16:34+08:00",
-    "end_utc": "2026-12-12T12:16:34+08:00",
-    "start_tw": "Dec 12, 04:16",
-    "end_tw": "Dec 12, 12:16"
+    "start_utc": "2026-12-12T17:59:58.492891+00:00",
+    "end_utc": "2026-12-13T01:59:58.492891+00:00",
+    "start_tw": "Dec 13, 01:59",
+    "end_tw": "Dec 13, 09:59"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 67,
+      "total_posts": 26,
       "sentiment_counts": {
-        "positive": 27,
-        "negative": 20,
-        "neutral": 20
+        "neutral": 9,
+        "negative": 12,
+        "positive": 5
       },
       "sentiment_share": {
-        "positive": 0.403,
-        "negative": 0.299,
-        "neutral": 0.299
+        "neutral": 0.346,
+        "negative": 0.462,
+        "positive": 0.192
       },
       "top_terms": [
         "查看",
@@ -27,749 +27,392 @@
         "更多",
         "查看更",
         "看更多",
-        "openai",
-        "rack",
-        "scale",
-        "ipo",
-        "nvidia"
+        "指數",
+        "台股",
+        "輝達",
+        "上漲",
+        "台積"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 7,
-        "label": "openai / ipo / insider / ve",
+        "topic_id": 2,
+        "label": "美股",
         "heat": 90.0,
-        "volume": 3,
-        "engagement": 980,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 10,
-        "label": "revenue / wsj / openai / product",
-        "heat": 68.9,
         "volume": 2,
-        "engagement": 932,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 4,
-        "label": "rack / nvda / morgan / stanley",
-        "heat": 61.4,
-        "volume": 4,
-        "engagement": 158,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 3,
-        "label": "lu / mrf / don / projects",
-        "heat": 52.4,
-        "volume": 3,
-        "engagement": 384,
-        "entities": [],
+        "engagement": 23,
+        "entities": [
+          "輝達",
+          "美國",
+          "費城",
+          "美國商務部",
+          "長盧特"
+        ],
         "is_catchall": false
       },
       {
         "topic_id": 1,
-        "label": "memory / fab / scale / maker",
-        "heat": 46.3,
-        "volume": 3,
-        "engagement": 267,
-        "entities": [],
+        "label": "產能過剩",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 9,
+        "entities": [
+          "中國",
+          "葛里爾",
+          "杭州",
+          "暨發展組織",
+          "美國"
+        ],
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "anthropic / internal / ipo",
-        "heat": 20.0,
-        "volume": 2,
-        "engagement": 220,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "元關卡",
-        "heat": 12.4,
-        "volume": 2,
-        "engagement": 53,
-        "entities": [
-          "台積電",
-          "阿美",
-          "台北",
-          "匯銀",
-          "修正"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 11,
-        "label": "investors / worried / biggest",
-        "heat": 11.0,
-        "volume": 2,
-        "engagement": 33,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 9,
-        "label": "nvidia / export / vs / investors",
-        "heat": 10.6,
-        "volume": 2,
-        "engagement": 28,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 6,
-        "label": "台股",
-        "heat": 10.3,
-        "volume": 2,
-        "engagement": 25,
-        "entities": [
-          "上市",
-          "財務業務",
-          "高達",
-          "永豐"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 12,
-        "label": "export / launches",
+        "label": "其他（未分群，22 篇）",
         "heat": 10.0,
-        "volume": 1,
-        "engagement": 39,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 8,
-        "label": "kv / cache",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 21,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 2,
-        "label": "其他（未分群，40 篇）",
-        "heat": 10.0,
-        "volume": 40,
-        "engagement": 7076,
+        "volume": 22,
+        "engagement": 1109,
         "entities": [
-          "中國",
           "台灣",
-          "歐元",
-          "新加坡",
-          "香港"
+          "美國",
+          "日本",
+          "上海",
+          "台積電"
         ],
         "is_catchall": true
       }
     ],
     "named_entities": [
       {
-        "entity": "中國",
-        "count": 4
+        "entity": "美國",
+        "count": 5
       },
       {
         "entity": "台灣",
+        "count": 5
+      },
+      {
+        "entity": "輝達",
         "count": 3
+      },
+      {
+        "entity": "日本",
+        "count": 3
+      },
+      {
+        "entity": "中國",
+        "count": 2
+      },
+      {
+        "entity": "美國商務部",
+        "count": 2
+      },
+      {
+        "entity": "上海",
+        "count": 2
       },
       {
         "entity": "台積電",
         "count": 2
       },
       {
-        "entity": "修正",
-        "count": 2
-      },
-      {
-        "entity": "上市",
-        "count": 2
-      },
-      {
-        "entity": "歐元",
-        "count": 2
-      },
-      {
-        "entity": "新加坡",
-        "count": 2
-      },
-      {
-        "entity": "香港",
-        "count": 2
-      },
-      {
-        "entity": "南韓",
-        "count": 2
-      },
-      {
-        "entity": "英國",
+        "entity": "玉米",
         "count": 1
       },
       {
-        "entity": "阿帕契",
+        "entity": "聯準會",
         "count": 1
       },
       {
-        "entity": "黃仁勳",
+        "entity": "葛里爾",
         "count": 1
       },
       {
-        "entity": "祖克柏",
+        "entity": "杭州",
         "count": 1
       },
       {
-        "entity": "東南亞",
+        "entity": "暨發展組織",
         "count": 1
       },
       {
-        "entity": "卡住",
+        "entity": "費城",
+        "count": 1
+      },
+      {
+        "entity": "長盧特",
         "count": 1
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-12T04:16:34.000002+08:00",
-        "bucket_end": "2026-12-12T04:50:51.142859+08:00",
-        "positive": 2,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 303,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 2,
-        "engagement": 303,
-        "top_topics": [
-          {
-            "topic_id": 3,
-            "label": "lu / mrf / don / projects",
-            "count": 2
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Netflix will screen the 2030 and 2034 editions of the men's Fifa World Cup in the US after striking a deal worth between $3.5bn and $4bn. mrf.lu/2JdHg",
-            "url": "https://x.com/FT/status/2131488434770341984",
-            "interaction": 211
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Two-thirds of proposed data centre projects in Texas don't have secured customers. So what does this mean for America's AI boom? mrf.lu/2Jd89",
-            "url": "https://x.com/FT/status/2131487938353430569",
-            "interaction": 92
-          }
-        ],
-        "net_sentiment_smoothed": 50.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T04:50:51.142859+08:00",
-        "bucket_end": "2026-12-12T05:25:08.285716+08:00",
+        "bucket_start": "2026-12-12T17:59:58.492893+00:00",
+        "bucket_end": "2026-12-12T18:34:15.635750+00:00",
         "positive": 0,
-        "neutral": 1,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 38,
-        "negative_engagement": 25,
-        "net_sentiment": -50.0,
-        "post_count": 2,
-        "engagement": 63,
-        "top_topics": [
-          {
-            "topic_id": 11,
-            "label": "investors / worried / biggest",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Bernstein: CoreWeave customer contracts vs. contract-backed DDTLs, by tenant  $CRWV",
-            "url": "https://x.com/pequityresearch/status/2131494237099237773",
-            "interaction": 38
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
-            "url": "https://x.com/FT/status/2131496807133847647",
-            "interaction": 25
-          }
-        ],
-        "net_sentiment_smoothed": 42.5,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T05:25:08.285716+08:00",
-        "bucket_end": "2026-12-12T05:59:25.428573+08:00",
-        "positive": 1,
         "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 451,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 451,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "jukan05",
-            "platform": "X",
-            "text": "How’s 6.3? Is it good enough to crush 5.5?",
-            "url": "https://x.com/jukan05/status/2131506787610505609",
-            "interaction": 451
-          }
-        ],
-        "net_sentiment_smoothed": 54.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T05:59:25.428573+08:00",
-        "bucket_end": "2026-12-12T06:33:42.571430+08:00",
-        "positive": 2,
-        "neutral": 2,
-        "negative": 1,
-        "positive_engagement": 70,
-        "neutral_engagement": 432,
-        "negative_engagement": 3,
-        "net_sentiment": 20.0,
-        "post_count": 5,
-        "engagement": 505,
-        "top_topics": [
-          {
-            "topic_id": 7,
-            "label": "openai / ipo / insider / ve",
-            "count": 2
-          },
-          {
-            "topic_id": 12,
-            "label": "export / launches",
-            "count": 1
-          },
-          {
-            "topic_id": 4,
-            "label": "rack / nvda / morgan / stanley",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "jukan05",
-            "platform": "X",
-            "text": "Business Insider: OpenAI is targeting an IPO in the first half of 2027.",
-            "url": "https://x.com/jukan05/status/2131512698559250778",
-            "interaction": 300
-          },
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Morgan Stanley: We estimate NVL72 rack output in November at ~8.8K (+21% m/m).  $NVDA",
-            "url": "https://x.com/pequityresearch/status/2131509340775350349",
-            "interaction": 132
-          }
-        ],
-        "net_sentiment_smoothed": 40.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T06:33:42.571430+08:00",
-        "bucket_end": "2026-12-12T07:07:59.714287+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 83,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 83,
-        "top_topics": [
-          {
-            "topic_id": 1,
-            "label": "memory / fab / scale / maker",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "SemiAnalysis_",
-            "platform": "X",
-            "text": "Huawei showcased the OceanStor M900 at Huawei Connect 2026, branded as “Context Memory Storage”. It adds shared KV cache storage directly onto UnifiedBus, the same scale-up fabric as the Ascend NPUs a",
-            "url": "https://x.com/SemiAnalysis_/status/2131522069892374561",
-            "interaction": 83
-          }
-        ],
-        "net_sentiment_smoothed": 50.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T07:07:59.714287+08:00",
-        "bucket_end": "2026-12-12T07:42:16.857144+08:00",
-        "positive": 2,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 421,
-        "neutral_engagement": 0,
-        "negative_engagement": 894,
-        "net_sentiment": 33.3,
-        "post_count": 3,
-        "engagement": 1315,
-        "top_topics": [
-          {
-            "topic_id": 10,
-            "label": "revenue / wsj / openai / product",
-            "count": 1
-          },
-          {
-            "topic_id": 1,
-            "label": "memory / fab / scale / maker",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "jukan05",
-            "platform": "X",
-            "text": "WSJ: OpenAI’s Revenue from Major Customers Plunged in November; Enterprise Product Revenue Missed Target by 42%  The Wall Street Journal (WSJ), citing internal documents, reported that OpenAI fell sho",
-            "url": "https://x.com/jukan05/status/2131533716837249419",
-            "interaction": 894
-          },
-          {
-            "handle": "jukan05",
-            "platform": "X",
-            "text": "Honestly, do you think there are any meaningful barriers to switching from your current AI to a newer, better AI from another company? I’m not so sure there are.",
-            "url": "https://x.com/jukan05/status/2131531447639195691",
-            "interaction": 356
-          }
-        ],
-        "net_sentiment_smoothed": 30.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T07:42:16.857144+08:00",
-        "bucket_end": "2026-12-12T08:16:34.000001+08:00",
-        "positive": 2,
-        "neutral": 0,
-        "negative": 2,
-        "positive_engagement": 28,
-        "neutral_engagement": 0,
-        "negative_engagement": 119,
-        "net_sentiment": 0.0,
-        "post_count": 4,
-        "engagement": 147,
-        "top_topics": [
-          {
-            "topic_id": 9,
-            "label": "nvidia / export / vs / investors",
-            "count": 2
-          },
-          {
-            "topic_id": 3,
-            "label": "lu / mrf / don / projects",
-            "count": 1
-          },
-          {
-            "topic_id": 10,
-            "label": "revenue / wsj / openai / product",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic? mrf.lu/2J82t",
-            "url": "https://x.com/FT/status/2131538332773474715",
-            "interaction": 81
-          },
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "WSJ: OpenAI Financials Show Just How Much It Has Riding on New Model Launches  The ChatGPT-maker lagged behind on everything from consumer subscriptions to enterprise sales, and was behind on an inter",
-            "url": "https://x.com/pequityresearch/status/2131536080851935564",
-            "interaction": 38
-          }
-        ],
-        "net_sentiment_smoothed": 28.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T08:16:34.000001+08:00",
-        "bucket_end": "2026-12-12T08:50:51.142858+08:00",
-        "positive": 0,
-        "neutral": 1,
         "negative": 0,
         "positive_engagement": 0,
-        "neutral_engagement": 31,
+        "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 1,
-        "engagement": 31,
+        "post_count": 0,
+        "engagement": 0,
         "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "dnystedt",
-            "platform": "X",
-            "text": "Taiwan's GlobalWafers, 3rd biggest silicon wafer maker behind Japan's Shin-Etsu and SUMCO. Initial investment $3.5B, future plans raise site to $7.5B plus land for more.",
-            "url": "https://x.com/dnystedt/status/2131551214123020412",
-            "interaction": 31
-          }
-        ],
-        "net_sentiment_smoothed": 8.2,
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-12T08:50:51.142858+08:00",
-        "bucket_end": "2026-12-12T09:25:08.285715+08:00",
-        "positive": 13,
-        "neutral": 15,
-        "negative": 10,
-        "positive_engagement": 2723,
-        "neutral_engagement": 2065,
-        "negative_engagement": 1460,
-        "net_sentiment": 7.9,
-        "post_count": 38,
-        "engagement": 6248,
+        "bucket_start": "2026-12-12T18:34:15.635750+00:00",
+        "bucket_end": "2026-12-12T19:08:32.778607+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T19:08:32.778607+00:00",
+        "bucket_end": "2026-12-12T19:42:49.921464+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T19:42:49.921464+00:00",
+        "bucket_end": "2026-12-12T20:17:07.064321+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T20:17:07.064321+00:00",
+        "bucket_end": "2026-12-12T20:51:24.207178+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T20:51:24.207178+00:00",
+        "bucket_end": "2026-12-12T21:25:41.350035+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T21:25:41.350035+00:00",
+        "bucket_end": "2026-12-12T21:59:58.492892+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T21:59:58.492892+00:00",
+        "bucket_end": "2026-12-12T22:34:15.635749+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -4.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T22:34:15.635749+00:00",
+        "bucket_end": "2026-12-12T23:08:32.778606+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -4.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-12T23:08:32.778606+00:00",
+        "bucket_end": "2026-12-12T23:42:49.921463+00:00",
+        "positive": 5,
+        "neutral": 9,
+        "negative": 11,
+        "positive_engagement": 65,
+        "neutral_engagement": 755,
+        "negative_engagement": 231,
+        "net_sentiment": -24.0,
+        "post_count": 25,
+        "engagement": 1051,
         "top_topics": [
           {
-            "topic_id": 5,
-            "label": "元關卡",
-            "count": 2
-          },
-          {
-            "topic_id": 6,
-            "label": "台股",
+            "topic_id": 2,
+            "label": "美股",
             "count": 2
           },
           {
             "topic_id": 1,
-            "label": "memory / fab / scale / maker",
-            "count": 1
+            "label": "產能過剩",
+            "count": 2
           }
         ],
         "top_posts": [
           {
-            "handle": "yutinghaosfinance",
+            "handle": "ctee.fans",
             "platform": "Facebook",
-            "text": "非核家園政策正式取消。本週行政院通過《環境基本法》及《氣候變遷因應法》等修正草案，刪除入法近25年的非核家園政策目標，改以逐步達成溫室氣體淨零排放為方向，將核能安全相關原則納入法律規範。…… \n查看更多",
-            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02m3DZuuzNa5GWsyjQBK8eFusBpfGBsdQLz3Puwgmtz3FkzPRpH6AdjsYDtqjBGtRTl?comment_id=3076218626048478",
-            "interaction": 1954
+            "text": "股災殺紅眼，國家隊逆勢挑好貨！…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid02xiKYjgzAJbLrcSMSez4rAmPjVFnSQj2WPnx2u6up4q8g5pno2ALKCjAecmaivYdsl?__cft__[0]=AZgdkwep_aDvb2vYMawYcCo1aDWbFYk2Y9cL-D-JlCwkS71Um4MPqkiaNMARg_mf4Dhvg4gkG8D6j6W-jTWkfOt6MGQMiVK7ZbCwS8tVJFOque0MNuaCTV9tkHc3UBOW720to1rkUSfIaG1lJSdsb_37tSk9Y_fEeYrb_Z1wzV-Vj1rIe02C29LtcBc",
+            "interaction": 244
           },
           {
-            "handle": "yutinghaosfinance",
+            "handle": "ctee.fans",
             "platform": "Facebook",
-            "text": "台灣稱霸亞太，亞銀上修台灣經濟成長率至12.8%，遠高於新加坡的6%、香港的5.3%及南韓的3.8%。台灣2027年經濟成長率也上修至5.5%，高於新加坡的4%、南韓的3.2%及香港的2.5%，主要受惠於AI相關出口需求強勁。…… \n查看更多",
-            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid034Z6CCNB47BUiLQVMMG85UkoS1gcDMAwewcPPbvPNuERC8zeSKP7enqaAvVcxucHil?__cft__[0]=AZg7DnxFB8loRqycBnw-mfAUF_Lujno596oOZkmel53TswWbB-vVzdYp_P4YS30pqRDgW5u02o8EQMucqS7LZln5HD0kwANj6A8LBZKP_oY123qs3O2rkVZmFWiCGf0XZdKiaTPM4a4VHy3ziIL8_PFBVd2eJx5TITYlE8iszJBJ4hRTqD68Oao96lA",
-            "interaction": 966
+            "text": "台股沒人氣，這18檔卻有戲！…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid0322riczaq1z6KPpo2VTq1t7gHjL88CrR6hHbeW83wBSHs3jezghd4xbxaUqywbCybl?__cft__[0]=AZgPAWBN37U2Lxyz-WCc9KshyRWe130DbZEbyiRu1YGJHH1t-reGOaJjxVfFMR_OKhhEIqGu8bZuDiTI-HyEtmX5X01zfNVJXFybF_ohZ2vCaRLPpxfFkw3C9jICiPYu55n15aWqA_R75Rk6ufYeP9SIq2faloon3ZYyOkh79niG1oswlkdULvJhJ8I",
+            "interaction": 192
           }
         ],
-        "net_sentiment_smoothed": 1.6,
+        "net_sentiment_smoothed": -4.8,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-12T09:25:08.285715+08:00",
-        "bucket_end": "2026-12-12T09:59:25.428572+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 649,
-        "neutral_engagement": 0,
-        "negative_engagement": 51,
-        "net_sentiment": 0.0,
-        "post_count": 2,
-        "engagement": 700,
-        "top_topics": [
-          {
-            "topic_id": 7,
-            "label": "openai / ipo / insider / ve",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "aleabitoreddit",
-            "platform": "X",
-            "text": "OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date.  Also just now, OpenAI signaled H1 2027 IPO following $ANT per BI.  Maybe Astra sees market conditions favor",
-            "url": "https://x.com/aleabitoreddit/status/2131565766101307670",
-            "interaction": 649
-          },
-          {
-            "handle": "dnystedt",
-            "platform": "X",
-            "text": "TSMC’s pause on 16/14nm & below advanced chip shipments to China customers in line with new US policies is likely causing 4th quarter (Q4) revenue to lag prior-year pacing, media report, citing Bernst",
-            "url": "https://x.com/dnystedt/status/2131565266480058580",
-            "interaction": 51
-          }
-        ],
-        "net_sentiment_smoothed": 1.6,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T09:59:25.428572+08:00",
-        "bucket_end": "2026-12-12T10:33:42.571429+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 10,
-        "neutral_engagement": 0,
-        "negative_engagement": 201,
-        "net_sentiment": 0.0,
-        "post_count": 2,
-        "engagement": 211,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "anthropic / internal / ipo",
-            "count": 1
-          },
-          {
-            "topic_id": 4,
-            "label": "rack / nvda / morgan / stanley",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "SemiAnalysis_",
-            "platform": "X",
-            "text": "🚨 DIRTY LOOPER ALERT🚨: Anthropic's internal model shows a sudden jump in no-CoT capabilities.  This is a telltale sign of a looped transformer.",
-            "url": "https://x.com/SemiAnalysis_/status/2131577539206230118",
-            "interaction": 201
-          },
-          {
-            "handle": "statementdog",
-            "platform": "X",
-            "text": "$NVDA's move to co-packaged optics in scale-up racks will lift the number of optical engines that need a fiber array aligned from 30 million a year in 2027 to more than 100 million a year by 2029, Cit",
-            "url": "https://x.com/statementdog/status/2131577014226432094",
-            "interaction": 10
-          }
-        ],
-        "net_sentiment_smoothed": -18.4,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T10:33:42.571429+08:00",
-        "bucket_end": "2026-12-12T11:07:59.714286+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 3,
-        "neutral_engagement": 0,
-        "negative_engagement": 17,
-        "net_sentiment": 0.0,
-        "post_count": 2,
-        "engagement": 20,
-        "top_topics": [
-          {
-            "topic_id": 4,
-            "label": "rack / nvda / morgan / stanley",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "US Senate averts shutdown by passing short-term funding bill",
-            "url": "https://x.com/FT/status/2131579496012648641",
-            "interaction": 17
-          },
-          {
-            "handle": "statementdog",
-            "platform": "X",
-            "text": "$NVDA could own a Vera Rubin rack and still buy it from $DELL.  Dell says most of its new orders are already for NVIDIA's Vera Rubin NVL72. How much of that business is at risk depends on who gets the",
-            "url": "https://x.com/statementdog/status/2131582850189410375",
-            "interaction": 3
-          }
-        ],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-12T11:07:59.714286+08:00",
-        "bucket_end": "2026-12-12T11:42:16.857143+08:00",
+        "bucket_start": "2026-12-12T23:42:49.921463+00:00",
+        "bucket_end": "2026-12-13T00:17:07.064320+00:00",
         "positive": 0,
         "neutral": 0,
-        "negative": 2,
+        "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 21,
-        "net_sentiment": -100.0,
-        "post_count": 2,
-        "engagement": 21,
-        "top_topics": [
-          {
-            "topic_id": 11,
-            "label": "investors / worried / biggest",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "David Friedberg @friedberg on what a ban on open source models in the U.S. would look like:   \"If we ban open source, it's not going to work. Worldwide, many parts of the world will say, Oh my goodnes",
-            "url": "https://x.com/pequityresearch/status/2131591623079235768",
-            "interaction": 13
-          },
-          {
-            "handle": "statementdog",
-            "platform": "X",
-            "text": "Three of the world's biggest AI server manufacturers shortened their cash conversion cycles in Q3.  Only one saw its receivable days fall.  With investors increasingly worried about who can afford to ",
-            "url": "https://x.com/statementdog/status/2131589765732688183",
-            "interaction": 8
-          }
-        ],
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -4.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T00:17:07.064320+00:00",
+        "bucket_end": "2026-12-13T00:51:24.207177+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -4.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T00:51:24.207177+00:00",
+        "bucket_end": "2026-12-13T01:25:41.350034+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
         "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-12T11:42:16.857143+08:00",
-        "bucket_end": "2026-12-12T12:16:34+08:00",
-        "positive": 1,
+        "bucket_start": "2026-12-13T01:25:41.350034+00:00",
+        "bucket_end": "2026-12-13T01:59:58.492891+00:00",
+        "positive": 0,
         "neutral": 0,
         "negative": 0,
-        "positive_engagement": 13,
+        "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 13,
-        "top_topics": [
-          {
-            "topic_id": 4,
-            "label": "rack / nvda / morgan / stanley",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "SemiAnalysis_",
-            "platform": "X",
-            "text": "Great talk by @BanghuaZ & @alxnails at AWS re:Invent! 🚀 Alex & Banghua are cracked af engineers! 🚀",
-            "url": "https://x.com/SemiAnalysis_/status/2131595613540381029",
-            "interaction": 13
-          }
-        ],
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
         "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 4,
-        "label": "rack / nvda / morgan / stanley",
+        "topic_id": 2,
+        "label": "美股",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -785,10 +428,6 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 0
           },
           {
@@ -812,26 +451,30 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": -50.0,
+            "volume": 2
           },
           {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
         "topic_id": 1,
-        "label": "memory / fab / scale / maker",
+        "label": "產能過剩",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -850,24 +493,8 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -887,239 +514,7 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 7,
-        "label": "openai / ipo / insider / ve",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 50.0,
             "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 3,
-        "label": "lu / mrf / don / projects",
-        "cells": [
-          {
-            "net_sentiment": 100.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 0,
-        "label": "anthropic / internal / ipo",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 10,
-        "label": "revenue / wsj / openai / product",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -1142,270 +537,53 @@
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "tengyanAI",
-        "platform": "X",
-        "top_topic_id": 1,
-        "top_topic_label": "memory / fab / scale / maker",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 0
-      },
-      {
-        "handle": "QQ_Timmy",
-        "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "其他（未分群，40 篇）",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "dnystedt",
-        "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "其他（未分群，40 篇）",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "aleabitoreddit",
-        "platform": "X",
-        "top_topic_id": 7,
-        "top_topic_label": "openai / ipo / insider / ve",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "yutinghaosfinance",
-        "platform": "Facebook",
-        "top_topic_id": 2,
-        "top_topic_label": "其他（未分群，40 篇）",
-        "focus_share": 1.0,
-        "post_count": 7,
-        "unclustered_posts": 7
-      },
-      {
         "handle": "clubhousetechjob",
         "platform": "Facebook",
-        "top_topic_id": 2,
-        "top_topic_label": "其他（未分群，40 篇）",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "josepozophotonics",
-        "platform": "LinkedIn",
-        "top_topic_id": 2,
-        "top_topic_label": "其他（未分群，40 篇）",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，22 篇）",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 1
-      },
-      {
-        "handle": "FT",
-        "platform": "X",
-        "top_topic_id": 3,
-        "top_topic_label": "lu / mrf / don / projects",
-        "focus_share": 0.75,
-        "post_count": 5,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "statementdog",
-        "platform": "X",
-        "top_topic_id": 4,
-        "top_topic_label": "rack / nvda / morgan / stanley",
-        "focus_share": 0.667,
-        "post_count": 3,
-        "unclustered_posts": 0
       },
       {
         "handle": "ctee.fans",
         "platform": "Facebook",
-        "top_topic_id": 6,
-        "top_topic_label": "台股",
-        "focus_share": 0.667,
-        "post_count": 12,
-        "unclustered_posts": 9
-      },
-      {
-        "handle": "tphuang",
-        "platform": "X",
-        "top_topic_id": 9,
-        "top_topic_label": "nvidia / export / vs / investors",
-        "focus_share": 0.667,
-        "post_count": 3,
-        "unclustered_posts": 0
-      },
-      {
-        "handle": "jukan05",
-        "platform": "X",
-        "top_topic_id": 10,
-        "top_topic_label": "revenue / wsj / openai / product",
+        "top_topic_id": 2,
+        "top_topic_label": "美股",
         "focus_share": 0.5,
-        "post_count": 4,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "SemiAnalysis_",
-        "platform": "X",
-        "top_topic_id": 4,
-        "top_topic_label": "rack / nvda / morgan / stanley",
-        "focus_share": 0.333,
-        "post_count": 3,
-        "unclustered_posts": 0
-      },
-      {
-        "handle": "technewsinside",
-        "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "anthropic / internal / ipo",
-        "focus_share": 0.333,
-        "post_count": 15,
-        "unclustered_posts": 12
-      },
-      {
-        "handle": "pequityresearch",
-        "platform": "X",
-        "top_topic_id": 4,
-        "top_topic_label": "rack / nvda / morgan / stanley",
-        "focus_share": 0.25,
-        "post_count": 6,
-        "unclustered_posts": 2
+        "post_count": 25,
+        "unclustered_posts": 21
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 7,
-        "label": "openai / ipo / insider / ve",
-        "total_engagement": 980,
-        "post_count": 3,
-        "top_account": "aleabitoreddit",
-        "top_account_platform": "X",
-        "top_account_engagement": 649,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 10,
-        "label": "revenue / wsj / openai / product",
-        "total_engagement": 932,
+        "topic_id": 2,
+        "label": "美股",
+        "total_engagement": 23,
         "post_count": 2,
-        "top_account": "jukan05",
-        "top_account_platform": "X",
-        "top_account_engagement": 894,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 3,
-        "label": "lu / mrf / don / projects",
-        "total_engagement": 384,
-        "post_count": 3,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 384,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 23,
         "is_catchall": false
       },
       {
         "topic_id": 1,
-        "label": "memory / fab / scale / maker",
-        "total_engagement": 267,
-        "post_count": 3,
-        "top_account": "tengyanAI",
-        "top_account_platform": "X",
-        "top_account_engagement": 119,
+        "label": "產能過剩",
+        "total_engagement": 9,
+        "post_count": 2,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 9,
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "anthropic / internal / ipo",
-        "total_engagement": 220,
-        "post_count": 2,
-        "top_account": "SemiAnalysis_",
-        "top_account_platform": "X",
-        "top_account_engagement": 201,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 4,
-        "label": "rack / nvda / morgan / stanley",
-        "total_engagement": 158,
-        "post_count": 4,
-        "top_account": "pequityresearch",
-        "top_account_platform": "X",
-        "top_account_engagement": 132,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "元關卡",
-        "total_engagement": 53,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 33,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 12,
-        "label": "export / launches",
-        "total_engagement": 39,
-        "post_count": 1,
-        "top_account": "tphuang",
-        "top_account_platform": "X",
-        "top_account_engagement": 39,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 11,
-        "label": "investors / worried / biggest",
-        "total_engagement": 33,
-        "post_count": 2,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 25,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 9,
-        "label": "nvidia / export / vs / investors",
-        "total_engagement": 28,
-        "post_count": 2,
-        "top_account": "tphuang",
-        "top_account_platform": "X",
-        "top_account_engagement": 28,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 6,
-        "label": "台股",
-        "total_engagement": 25,
-        "post_count": 2,
+        "label": "其他（未分群，22 篇）",
+        "total_engagement": 1109,
+        "post_count": 22,
         "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 25,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 8,
-        "label": "kv / cache",
-        "total_engagement": 21,
-        "post_count": 1,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 21,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 2,
-        "label": "其他（未分群，40 篇）",
-        "total_engagement": 7076,
-        "post_count": 40,
-        "top_account": "yutinghaosfinance",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 4765,
+        "top_account_engagement": 1019,
         "is_catchall": true
       }
     ],
