@@ -1,47 +1,167 @@
 {
   "clusters": [
     {
-      "id": "D",
-      "label": "CSP / 資料中心",
-      "size": 2,
+      "id": "L",
+      "label": "總經 / Fed",
+      "size": 3,
       "accounts": {
-        "ctee.fans": 1,
+        "ctee.fans": 2,
         "yutinghaosfinance": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 64,
-        "yutinghaosfinance": 349
+        "ctee.fans": 23,
+        "yutinghaosfinance": 324
       }
     },
     {
-      "id": "K",
-      "label": "AI 模型 / 應用",
-      "size": 1,
+      "id": "A",
+      "label": "記憶體 / HBM",
+      "size": 2,
       "accounts": {
-        "ctee.fans": 1
+        "ctee.fans": 2
       },
       "engagement_by_account": {
-        "ctee.fans": 4
+        "ctee.fans": 8
       }
     },
     {
       "id": "M",
       "label": "台股市場",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "ctee.fans": 5
+      }
+    },
+    {
+      "id": "C",
+      "label": "ASIC / 自研晶片",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 43
+        "ctee.fans": 28
+      }
+    },
+    {
+      "id": "D",
+      "label": "CSP / 資料中心",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 28
+      }
+    },
+    {
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 7
+      }
+    },
+    {
+      "id": "G",
+      "label": "IC 設計",
+      "size": 1,
+      "accounts": {
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 28
       }
     }
   ],
-  "gaps": [],
-  "suggested_entry_points": [],
+  "gaps": [
+    {
+      "cluster_id": "L",
+      "label": "總經 / Fed",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 347,
+      "competitors_covering": [
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/videos/1815240133043315/?__cft__[0]=AZgNTrOWzon_N2q-cgQFgmmoSAwBqOK-swl4kMKAQCLj429SXUJY9--ZKC4anBMMQPKS0ka6QhCCWVH68P1hRt5aI0wEEj90n_sT11DYjoLRJwbSIyj6c_11UyP9swMT-82D8RUWcfoQAUHZmV93yXsFGNVh7cQNBpbaKcQfJXCICZqXPVuiDcvFL82U9B7FS9BT5Q",
+          "timestamp": "2026-12-14T03:52:54.000408+00:00",
+          "interaction": 324
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "「超級央行周」登場，美國聯準會（Fed）升息1碼（0.25個百分點）後，我央行17日接續召開第四季理監事會。據本報對金融業者問卷調查顯示，業者對央行決策看法分歧，其中高達63.6％押注央行將升息半碼，9.1％認為將升息1碼，但仍有近3成預估利率「連11凍」。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0sGpC9sjdMcCLHg4waL4tqN13nfVAjVi74trk2hNdwhodWQrvF38xmwjBoX9GVSFml?__cft__[0]=AZi8N4L_FpXjSfHKx-3wZ8G719l7beoljORf1SciEJo2HlgTIprVXTTEuxrhUHnzFtdUzcb5VjZ-zgd8Vr7vEtRE4wUzAr6xPx2oTxydcfdiQT5xoIPk833qpN3R_oIFDZi1f55TzGyr9sW-72s3V7tFIL2_FP1grh-tMt6jwuy73Akcni8iwJNmhag",
+          "timestamp": "2026-12-14T03:12:47.736268+00:00",
+          "interaction": 18
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "日本、歐洲與英國本周公布貨幣決策，市場預期三大央行將跟進美國聯準會（Fed）腳步升息1碼。其中，日本央行（日銀）將利率從目前的1.25％調升至1.5％，這將是該央行1989年泡沫經濟時期以來首度在一年內升息三次。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0ggqQ2Ucg4TPv6eiWMSDhsuC3Zn7f6Wjvc3RY8jk6K7aFtgNFTF8eQEBFwqAozQ3Sl?__cft__[0]=AZgv8-bngSCvTgA0WH3EGRCfkwTb21CX89rFJ6K3J7X6amNdJWYJqHECxl2QSWaNS66GJuNYzrB4YRMqa4QCH_4OCOttcIBLbpY63Lx9wO3C0-jGAsTR_cgkflHSr27ycac10oTJR6wL4rDM9o_rorLvVq0hxsQwW9wG2mxUXsGdcwqe_skU_nVWKrU",
+          "timestamp": "2026-12-14T03:12:47.736268+00:00",
+          "interaction": 5
+        }
+      ]
+    }
+  ],
+  "suggested_entry_points": [
+    {
+      "cluster_id": "L",
+      "label": "總經 / Fed",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 347,
+      "competitors_covering": [
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/videos/1815240133043315/?__cft__[0]=AZgNTrOWzon_N2q-cgQFgmmoSAwBqOK-swl4kMKAQCLj429SXUJY9--ZKC4anBMMQPKS0ka6QhCCWVH68P1hRt5aI0wEEj90n_sT11DYjoLRJwbSIyj6c_11UyP9swMT-82D8RUWcfoQAUHZmV93yXsFGNVh7cQNBpbaKcQfJXCICZqXPVuiDcvFL82U9B7FS9BT5Q",
+          "timestamp": "2026-12-14T03:52:54.000408+00:00",
+          "interaction": 324
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "「超級央行周」登場，美國聯準會（Fed）升息1碼（0.25個百分點）後，我央行17日接續召開第四季理監事會。據本報對金融業者問卷調查顯示，業者對央行決策看法分歧，其中高達63.6％押注央行將升息半碼，9.1％認為將升息1碼，但仍有近3成預估利率「連11凍」。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0sGpC9sjdMcCLHg4waL4tqN13nfVAjVi74trk2hNdwhodWQrvF38xmwjBoX9GVSFml?__cft__[0]=AZi8N4L_FpXjSfHKx-3wZ8G719l7beoljORf1SciEJo2HlgTIprVXTTEuxrhUHnzFtdUzcb5VjZ-zgd8Vr7vEtRE4wUzAr6xPx2oTxydcfdiQT5xoIPk833qpN3R_oIFDZi1f55TzGyr9sW-72s3V7tFIL2_FP1grh-tMt6jwuy73Akcni8iwJNmhag",
+          "timestamp": "2026-12-14T03:12:47.736268+00:00",
+          "interaction": 18
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "日本、歐洲與英國本周公布貨幣決策，市場預期三大央行將跟進美國聯準會（Fed）腳步升息1碼。其中，日本央行（日銀）將利率從目前的1.25％調升至1.5％，這將是該央行1989年泡沫經濟時期以來首度在一年內升息三次。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0ggqQ2Ucg4TPv6eiWMSDhsuC3Zn7f6Wjvc3RY8jk6K7aFtgNFTF8eQEBFwqAozQ3Sl?__cft__[0]=AZgv8-bngSCvTgA0WH3EGRCfkwTb21CX89rFJ6K3J7X6amNdJWYJqHECxl2QSWaNS66GJuNYzrB4YRMqa4QCH_4OCOttcIBLbpY63Lx9wO3C0-jGAsTR_cgkflHSr27ycac10oTJR6wL4rDM9o_rorLvVq0hxsQwW9wG2mxUXsGdcwqe_skU_nVWKrU",
+          "timestamp": "2026-12-14T03:12:47.736268+00:00",
+          "interaction": 5
+        }
+      ]
+    }
+  ],
   "window": {
-    "start_utc": "2026-12-13T17:32:15.947131+00:00",
-    "end_utc": "2026-12-13T18:32:15.947131+00:00",
-    "start_tw": "Dec 14, 01:32",
-    "end_tw": "Dec 14, 02:32"
+    "start_utc": "2026-12-14T02:52:54.000408+00:00",
+    "end_utc": "2026-12-14T03:52:54.000408+00:00",
+    "start_tw": "Dec 14, 10:52",
+    "end_tw": "Dec 14, 11:52"
   }
 }
