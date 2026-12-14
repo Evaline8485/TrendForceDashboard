@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-14T03:52:54.000408+00:00",
+  "generated_at": "2026-12-14T04:33:09.863868+00:00",
   "time_range": "8h",
   "window": {
-    "start_utc": "2026-12-13T19:52:54.000408+00:00",
-    "end_utc": "2026-12-14T03:52:54.000408+00:00",
-    "start_tw": "Dec 14, 03:52",
-    "end_tw": "Dec 14, 11:52"
+    "start_utc": "2026-12-13T20:33:09.863868+00:00",
+    "end_utc": "2026-12-14T04:33:09.863868+00:00",
+    "start_tw": "Dec 14, 04:33",
+    "end_tw": "Dec 14, 12:33"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 35,
+      "total_posts": 71,
       "sentiment_counts": {
-        "positive": 16,
-        "neutral": 12,
-        "negative": 7
+        "positive": 31,
+        "neutral": 26,
+        "negative": 14
       },
       "sentiment_share": {
-        "positive": 0.457,
-        "neutral": 0.343,
-        "negative": 0.2
+        "positive": 0.437,
+        "neutral": 0.366,
+        "negative": 0.197
       },
       "top_terms": [
         "查看",
@@ -27,18 +27,103 @@
         "更多",
         "查看更",
         "看更多",
-        "客戶",
-        "卡位",
-        "引爆",
-        "面臨",
-        "融資"
+        "openai",
+        "google",
+        "anthropic",
+        "prices",
+        "tpu"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 1,
-        "label": "fed",
+        "topic_id": 6,
+        "label": "hbm / memory / amd / mediatek",
         "heat": 90.0,
+        "volume": 4,
+        "engagement": 315,
+        "entities": [
+          "三星"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "tpu / google / external / customers",
+        "heat": 88.4,
+        "volume": 3,
+        "engagement": 492,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "lu / mrf / lqjw / cyber",
+        "heat": 87.2,
+        "volume": 4,
+        "engagement": 235,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "tsmc / mature / quarter / prices",
+        "heat": 62.4,
+        "volume": 3,
+        "engagement": 249,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "openai / engineering",
+        "heat": 62.2,
+        "volume": 2,
+        "engagement": 447,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "usage / models / gemini / claude",
+        "heat": 50.0,
+        "volume": 1,
+        "engagement": 503,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
+        "label": "roughly / cybersecurity / anthropic / openai",
+        "heat": 37.1,
+        "volume": 2,
+        "engagement": 254,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
+        "label": "decades / bullish / reports",
+        "heat": 19.9,
+        "volume": 2,
+        "engagement": 105,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "meta / anthropic / core / openai",
+        "heat": 19.7,
+        "volume": 2,
+        "engagement": 103,
+        "entities": [
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "fed",
+        "heat": 12.9,
         "volume": 2,
         "engagement": 23,
         "entities": [
@@ -51,8 +136,17 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "軟銀 / 資料中心 / 新創 / skyvault",
+        "topic_id": 12,
+        "label": "warfare",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 49,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "軟銀 / 資料中心 / skyvault / 新創",
         "heat": 10.0,
         "volume": 2,
         "engagement": 2,
@@ -64,17 +158,31 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，31 篇）",
+        "topic_id": 9,
+        "label": "asic / google",
         "heat": 10.0,
-        "volume": 31,
-        "engagement": 1755,
+        "volume": 1,
+        "engagement": 28,
+        "entities": [
+          "聯發科",
+          "谷歌",
+          "超微",
+          "台廠"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "其他（未分群，42 篇）",
+        "heat": 10.0,
+        "volume": 42,
+        "engagement": 3705,
         "entities": [
           "台灣",
           "張忠謀",
-          "聯發科",
           "戴爾",
-          "世代交替"
+          "世代交替",
+          "鴻海"
         ],
         "is_catchall": true
       }
@@ -143,209 +251,414 @@
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-13T19:52:54.000410+00:00",
-        "bucket_end": "2026-12-13T20:27:11.143267+00:00",
-        "positive": 0,
+        "bucket_start": "2026-12-13T20:33:09.863870+00:00",
+        "bucket_end": "2026-12-13T21:07:27.006727+00:00",
+        "positive": 1,
         "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
+        "negative": 1,
+        "positive_engagement": 79,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
+        "negative_engagement": 90,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T20:27:11.143267+00:00",
-        "bucket_end": "2026-12-13T21:01:28.286124+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T21:01:28.286124+00:00",
-        "bucket_end": "2026-12-13T21:35:45.428981+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T21:35:45.428981+00:00",
-        "bucket_end": "2026-12-13T22:10:02.571838+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T22:10:02.571838+00:00",
-        "bucket_end": "2026-12-13T22:44:19.714695+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T22:44:19.714695+00:00",
-        "bucket_end": "2026-12-13T23:18:36.857552+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T23:18:36.857552+00:00",
-        "bucket_end": "2026-12-13T23:52:54.000409+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-13T23:52:54.000409+00:00",
-        "bucket_end": "2026-12-14T00:27:11.143266+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T00:27:11.143266+00:00",
-        "bucket_end": "2026-12-14T01:01:28.286123+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T01:01:28.286123+00:00",
-        "bucket_end": "2026-12-14T01:35:45.428980+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 4.5,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T01:35:45.428980+00:00",
-        "bucket_end": "2026-12-14T02:10:02.571837+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 11.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T02:10:02.571837+00:00",
-        "bucket_end": "2026-12-14T02:44:19.714694+00:00",
-        "positive": 9,
-        "neutral": 9,
-        "negative": 4,
-        "positive_engagement": 108,
-        "neutral_engagement": 1173,
-        "negative_engagement": 60,
-        "net_sentiment": 22.7,
-        "post_count": 22,
-        "engagement": 1341,
+        "post_count": 2,
+        "engagement": 169,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "軟銀 / 資料中心 / 新創 / skyvault",
+            "topic_id": 8,
+            "label": "lu / mrf / lqjw / cyber",
+            "count": 1
+          },
+          {
+            "topic_id": 7,
+            "label": "meta / anthropic / core / openai",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "US consumers have stockpiled goods and changed travel plans in response to tech outages over the past month, with cyber attacks and AI-related glitches joining hurricanes and blizzards as events that ",
+            "url": "https://x.com/FT/status/2132219330989273219",
+            "interaction": 90
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Former Meta employee on the value of AI across Meta's core business:  > While the market focuses on Meta competing head-to-head with OpenAI and Anthropic on general Q&A or coding assistants, the core ",
+            "url": "https://x.com/pequityresearch/status/2132219012805435762",
+            "interaction": 79
+          }
+        ],
+        "net_sentiment_smoothed": -16.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T21:07:27.006727+00:00",
+        "bucket_end": "2026-12-13T21:41:44.149584+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 131,
+        "net_sentiment": -100.0,
+        "post_count": 1,
+        "engagement": 131,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Chip-backed AI debt deals surpass $200bn",
+            "url": "https://x.com/FT/status/2132223791254196367",
+            "interaction": 131
+          }
+        ],
+        "net_sentiment_smoothed": -12.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T21:41:44.149584+00:00",
+        "bucket_end": "2026-12-13T22:16:01.292441+00:00",
+        "positive": 2,
+        "neutral": 2,
+        "negative": 0,
+        "positive_engagement": 193,
+        "neutral_engagement": 69,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 4,
+        "engagement": 262,
+        "top_topics": [
+          {
+            "topic_id": 4,
+            "label": "tsmc / mature / quarter / prices",
             "count": 2
+          },
+          {
+            "topic_id": 5,
+            "label": "openai / engineering",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Morgan Stanley on capex spending:  By 2028, major cloud providers with strong credit ratings are expected to grow their operating cash flow much faster than their infrastructure spending (26% vs. 9%).",
+            "url": "https://x.com/pequityresearch/status/2132234109951021388",
+            "interaction": 106
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "TSMC will raise prices for mature chip production another 10% in the 1st quarter next year amid continued strong demand, with other chip foundries weighing multiple 2027 price increases, media report,",
+            "url": "https://x.com/dnystedt/status/2132237744952996152",
+            "interaction": 87
+          }
+        ],
+        "net_sentiment_smoothed": -10.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T22:16:01.292441+00:00",
+        "bucket_end": "2026-12-13T22:50:18.435298+00:00",
+        "positive": 0,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 386,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 1,
+        "engagement": 386,
+        "top_topics": [
+          {
+            "topic_id": 0,
+            "label": "tpu / google / external / customers",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "Taiwanese media report:  To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028.  As ",
+            "url": "https://x.com/jukan05/status/2132246616216424590",
+            "interaction": 386
+          }
+        ],
+        "net_sentiment_smoothed": -10.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T22:50:18.435298+00:00",
+        "bucket_end": "2026-12-13T23:24:35.578155+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 117,
+        "neutral_engagement": 0,
+        "negative_engagement": 100,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 217,
+        "top_topics": [
+          {
+            "topic_id": 0,
+            "label": "tpu / google / external / customers",
+            "count": 1
+          },
+          {
+            "topic_id": 4,
+            "label": "tsmc / mature / quarter / prices",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "TSMC expected to increase prices on mature processes by about 10% next quarter.  $TSM",
+            "url": "https://x.com/pequityresearch/status/2132246798299259139",
+            "interaction": 117
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Supply chain sources indicate that Google plans to primarily use its ninth-generation TPU for its own computing power and has no plans to sell it to external customers.  The tenth-generation TPU, howe",
+            "url": "https://x.com/pequityresearch/status/2132252971995914543",
+            "interaction": 100
+          }
+        ],
+        "net_sentiment_smoothed": 26.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T23:24:35.578155+00:00",
+        "bucket_end": "2026-12-13T23:58:52.721012+00:00",
+        "positive": 0,
+        "neutral": 2,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 389,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 389,
+        "top_topics": [
+          {
+            "topic_id": 6,
+            "label": "hbm / memory / amd / mediatek",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "I think we’ve entered the era of “generating” games with AI. For real.  Is this bullish for established gaming companies? I’m starting to see why Microsoft wants to sell off Xbox...",
+            "url": "https://x.com/jukan05/status/2132262316603584535",
+            "interaction": 305
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "Google's TPU v10i chip, due in Q1 2029, will pack 16 TSMC N2P dies and 512GB of HBM4E as a Broadcom turnkey design, with AMD a potential rival, while Alchip may compete with MediaTek for back-end work",
+            "url": "https://x.com/dnystedt/status/2132256186967982134",
+            "interaction": 84
+          }
+        ],
+        "net_sentiment_smoothed": 36.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-13T23:58:52.721012+00:00",
+        "bucket_end": "2026-12-14T00:33:09.863869+00:00",
+        "positive": 4,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 415,
+        "neutral_engagement": 45,
+        "negative_engagement": 0,
+        "net_sentiment": 80.0,
+        "post_count": 5,
+        "engagement": 460,
+        "top_topics": [
+          {
+            "topic_id": 6,
+            "label": "hbm / memory / amd / mediatek",
+            "count": 1
+          },
+          {
+            "topic_id": 12,
+            "label": "warfare",
+            "count": 1
+          },
+          {
+            "topic_id": 13,
+            "label": "decades / bullish / reports",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "OpenAI’s Jalapeño and Amazon’s Trainium3 both split the chip into compute-memory pairs, with each group of cores tightly coupled to its own HBM.  Jalapeño pairs 64 core slices with 64 HBM slices. Each",
+            "url": "https://x.com/SemiAnalysis_/status/2132264645205340265",
+            "interaction": 219
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Evercore ISI: server CPU ASPs rising for both Intel and AMD but AMD still has nearly 53% premium vs Intel server CPUs.   AMD ASPs increased +12% QoQ and +34% YoY Intel ASPs increased 12% QoQ and +49% ",
+            "url": "https://x.com/pequityresearch/status/2132267575283482988",
+            "interaction": 93
+          }
+        ],
+        "net_sentiment_smoothed": 46.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T00:33:09.863869+00:00",
+        "bucket_end": "2026-12-14T01:07:27.006726+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 17,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 17,
+        "top_topics": [
+          {
+            "topic_id": 8,
+            "label": "lu / mrf / lqjw / cyber",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Good morning, Asia. This was one of our most-read stories while you were sleeping: mrf.lu/2lQ_d",
+            "url": "https://x.com/FT/status/2132277141018423599",
+            "interaction": 17
+          }
+        ],
+        "net_sentiment_smoothed": 46.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T01:07:27.006726+00:00",
+        "bucket_end": "2026-12-14T01:41:44.149583+00:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 10,
+        "neutral_engagement": 28,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 38,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "CEO of Anthropic, Dario Amodei, says Claude is being used to compress the time of clinical studies from months to few days and working with partners on drug repurposing:   \"We've done work with pharma",
+            "url": "https://x.com/pequityresearch/status/2132281939914543284",
+            "interaction": 28
+          },
+          {
+            "handle": "statementdog",
+            "platform": "X",
+            "text": "Probe card lead times at Taiwan’s Chunghwa Precision Test (6510 TT) have dropped from 10 weeks to 8, according to Goldman Sachs. I think those two weeks could help CHPT win more orders from AI chipmak",
+            "url": "https://x.com/statementdog/status/2132288295858290697",
+            "interaction": 10
+          }
+        ],
+        "net_sentiment_smoothed": 49.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T01:41:44.149583+00:00",
+        "bucket_end": "2026-12-14T02:16:01.292440+00:00",
+        "positive": 1,
+        "neutral": 2,
+        "negative": 1,
+        "positive_engagement": 196,
+        "neutral_engagement": 481,
+        "negative_engagement": 108,
+        "net_sentiment": 0.0,
+        "post_count": 4,
+        "engagement": 785,
+        "top_topics": [
+          {
+            "topic_id": 11,
+            "label": "roughly / cybersecurity / anthropic / openai",
+            "count": 2
+          },
+          {
+            "topic_id": 5,
+            "label": "openai / engineering",
+            "count": 1
+          },
+          {
+            "topic_id": 8,
+            "label": "lu / mrf / lqjw / cyber",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "Specs circulating in China’s supply chain for a device OpenAI is rumored to be launching in 2027.",
+            "url": "https://x.com/jukan05/status/2132293905467224189",
+            "interaction": 423
+          },
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "FundaAI just published an excellent report on cybersecurity!  > Based on channel checks, cybersecurity use cases will add roughly $10b in ARR for Anthropic and OpenAI in 26Q4  > 2027 Enterprise Cyber ",
+            "url": "https://x.com/jukan05/status/2132295374648041840",
+            "interaction": 196
+          }
+        ],
+        "net_sentiment_smoothed": 42.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T02:16:01.292440+00:00",
+        "bucket_end": "2026-12-14T02:50:18.435297+00:00",
+        "positive": 9,
+        "neutral": 9,
+        "negative": 5,
+        "positive_engagement": 108,
+        "neutral_engagement": 1173,
+        "negative_engagement": 66,
+        "net_sentiment": 17.4,
+        "post_count": 23,
+        "engagement": 1347,
+        "top_topics": [
+          {
+            "topic_id": 3,
+            "label": "軟銀 / 資料中心 / skyvault / 新創",
+            "count": 2
+          },
+          {
+            "topic_id": 0,
+            "label": "tpu / google / external / customers",
+            "count": 1
+          },
+          {
+            "topic_id": 6,
+            "label": "hbm / memory / amd / mediatek",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -364,69 +677,126 @@
             "interaction": 205
           }
         ],
-        "net_sentiment_smoothed": 11.2,
+        "net_sentiment_smoothed": 22.9,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-14T02:44:19.714694+00:00",
-        "bucket_end": "2026-12-14T03:18:36.857551+00:00",
-        "positive": 7,
-        "neutral": 2,
+        "bucket_start": "2026-12-14T02:50:18.435297+00:00",
+        "bucket_end": "2026-12-14T03:24:35.578154+00:00",
+        "positive": 11,
+        "neutral": 3,
         "negative": 3,
-        "positive_engagement": 53,
-        "neutral_engagement": 15,
+        "positive_engagement": 595,
+        "neutral_engagement": 66,
         "negative_engagement": 47,
-        "net_sentiment": 33.3,
-        "post_count": 12,
-        "engagement": 115,
+        "net_sentiment": 47.1,
+        "post_count": 17,
+        "engagement": 708,
         "top_topics": [
           {
-            "topic_id": 1,
+            "topic_id": 2,
             "label": "fed",
             "count": 2
+          },
+          {
+            "topic_id": 10,
+            "label": "usage / models / gemini / claude",
+            "count": 1
+          },
+          {
+            "topic_id": 8,
+            "label": "lu / mrf / lqjw / cyber",
+            "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "ctee.fans",
-            "platform": "Facebook",
-            "text": "AI客製化晶片（ASIC）競爭加劇，供應鏈消息指出，聯發科大客戶谷歌（Google）規劃第九代TPU以自家算力建置為主，暫無對外銷售規劃，第十代TPU則引爆美、台ASIC大廠搶單戰，除博通、超微與邁威爾強勢卡位，台廠世芯-KY亦傳切入戰局，聯發科中長期成長動能面臨考驗。",
-            "url": "https://www.facebook.com/ctee.fans/posts/pfbid0Am3sAWVrPmjMnqLPkunuh9ggeHMzqHYvdWn2znLnYtk1oeXkhroc1nMtvxQvBkJSl?__cft__[0]=AZhO25WangJAp9FFHOUG6uGXOTEecdbDItYJB_iXUHJHrGqB4bTY_26VVcq51LbBHH88kiGi5xb-vU9gxGMgSvsmEUrLomRxY0kTqBM_ev1oEtexI9e8mqz6-7t5PNvzI1Wr8OY_CJWREiBlSohl7PmGoyPTyOx4YuWCjLKQei85eEayWiQ1sg77yiA",
-            "interaction": 28
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "OpenAI said GPT-6.3 Astra comes with 3x the usage of earlier Astra models. We measured it, and it's 3x.  ChatGPT Pro 200's usage limit is now worth $10,474 a month of GPT-6.3 Astra at API prices, 52x ",
+            "url": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+            "interaction": 503
           },
           {
-            "handle": "ctee.fans",
-            "platform": "Facebook",
-            "text": "退休到底要準備多少錢才夠？這道題沒有標準答案。著眼台灣邁入超高齡社會，國內壽險公司紛紛推出退休相關商品，壽險業者不約而同表示，退休準備不能只看存了多少錢，更要思考這筆錢如何轉化為退休後的現金流。綜合而言，活得多長、何時退休、會不會生大病，可說是決定退休金需求的三大變數。…… \n查看更多",
-            "url": "https://www.facebook.com/ctee.fans/posts/pfbid0wjXt1zhifUGA7coFkLwMWy5ZVWpBmSGuAXFSa6D5zCDdgAnqMGc7KxSDRmyAVSaol?__cft__[0]=AZjrFqDC9-Z-7GMLznjL2AMf4zH7WPAVHY7oenSshUGK9WjzmTTPuN5GqaZBZxbgeQBP0eunhWQLqOStZw2axjYZ5yof9L4LCjxDLQi0q2Ooa5MI8bQ_2VaZVQu-xrbrXzxWS_cZCbhQNQVf_nCIDnVlzzjtUui6_osmxKTImPHYKb-yiHyaMUJfu1I",
-            "interaction": 27
+            "handle": "FT",
+            "platform": "X",
+            "text": "Japan Inc reports most bullish sentiment in three decades",
+            "url": "https://x.com/FT/status/2132310368533782763",
+            "interaction": 51
           }
         ],
-        "net_sentiment_smoothed": 14.0,
+        "net_sentiment_smoothed": -7.1,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T03:18:36.857551+00:00",
-        "bucket_end": "2026-12-14T03:52:54.000408+00:00",
+        "bucket_start": "2026-12-14T03:24:35.578154+00:00",
+        "bucket_end": "2026-12-14T03:58:52.721011+00:00",
         "positive": 0,
-        "neutral": 0,
+        "neutral": 2,
         "negative": 0,
         "positive_engagement": 0,
-        "neutral_engagement": 0,
+        "neutral_engagement": 329,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
+        "post_count": 2,
+        "engagement": 329,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 18.7,
+        "top_posts": [
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/videos/1815240133043315/?__cft__[0]=AZgNTrOWzon_N2q-cgQFgmmoSAwBqOK-swl4kMKAQCLj429SXUJY9--ZKC4anBMMQPKS0ka6QhCCWVH68P1hRt5aI0wEEj90n_sT11DYjoLRJwbSIyj6c_11UyP9swMT-82D8RUWcfoQAUHZmV93yXsFGNVh7cQNBpbaKcQfJXCICZqXPVuiDcvFL82U9B7FS9BT5Q",
+            "interaction": 324
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "image",
+            "url": "https://x.com/QQ_Timmy/status/2132316395614683345",
+            "interaction": 5
+          }
+        ],
+        "net_sentiment_smoothed": -8.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T03:58:52.721011+00:00",
+        "bucket_end": "2026-12-14T04:33:09.863868+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 2,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 37,
+        "net_sentiment": -100.0,
+        "post_count": 2,
+        "engagement": 37,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "J.P. Morgan: \"We estimate 2026 total U.S. data center supply capacity at 48.3 GW, after adding 13.7 GW during the year. By the end of 2029 we see this going to 115.4 GW, adding 22.0 GW in 2027, 22.4 G",
+            "url": "https://x.com/pequityresearch/status/2132328225108005340",
+            "interaction": 21
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+            "url": "https://x.com/FT/status/2132326789242339506",
+            "interaction": 16
+          }
+        ],
+        "net_sentiment_smoothed": -17.6,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 2,
-        "label": "軟銀 / 資料中心 / 新創 / skyvault",
+        "topic_id": 6,
+        "label": "hbm / memory / amd / mediatek",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -450,7 +820,11 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -466,15 +840,11 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -487,8 +857,194 @@
         ]
       },
       {
-        "topic_id": 1,
-        "label": "fed",
+        "topic_id": 8,
+        "label": "lu / mrf / lqjw / cyber",
+        "cells": [
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 0,
+        "label": "tpu / google / external / customers",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "tsmc / mature / quarter / prices",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 11,
+        "label": "roughly / cybersecurity / anthropic / openai",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -527,20 +1083,82 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -50.0,
+            "net_sentiment": 50.0,
             "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "openai / engineering",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -551,36 +1169,227 @@
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "technewsinside",
-        "platform": "Facebook",
-        "top_topic_id": 2,
-        "top_topic_label": "軟銀 / 資料中心 / 新創 / skyvault",
-        "focus_share": 1.0,
-        "post_count": 22,
-        "unclustered_posts": 20
-      },
-      {
-        "handle": "ctee.fans",
-        "platform": "Facebook",
+        "handle": "QQ_Timmy",
+        "platform": "X",
         "top_topic_id": 1,
-        "top_topic_label": "fed",
+        "top_topic_label": "其他（未分群，42 篇）",
         "focus_share": 1.0,
-        "post_count": 12,
-        "unclustered_posts": 10
+        "post_count": 1,
+        "unclustered_posts": 1
       },
       {
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，31 篇）",
+        "top_topic_id": 1,
+        "top_topic_label": "其他（未分群，42 篇）",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 1
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 1,
+        "top_topic_label": "其他（未分群，42 篇）",
+        "focus_share": 1.0,
+        "post_count": 3,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "tphuang",
+        "platform": "X",
+        "top_topic_id": 12,
+        "top_topic_label": "warfare",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": 8,
+        "top_topic_label": "lu / mrf / lqjw / cyber",
+        "focus_share": 0.667,
+        "post_count": 9,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "ctee.fans",
+        "platform": "Facebook",
+        "top_topic_id": 2,
+        "top_topic_label": "fed",
+        "focus_share": 0.667,
+        "post_count": 12,
+        "unclustered_posts": 9
+      },
+      {
+        "handle": "SemiAnalysis_",
+        "platform": "X",
+        "top_topic_id": 10,
+        "top_topic_label": "usage / models / gemini / claude",
+        "focus_share": 0.5,
+        "post_count": 2,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "statementdog",
+        "platform": "X",
+        "top_topic_id": 6,
+        "top_topic_label": "hbm / memory / amd / mediatek",
+        "focus_share": 0.5,
+        "post_count": 3,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "dnystedt",
+        "platform": "X",
+        "top_topic_id": 4,
+        "top_topic_label": "tsmc / mature / quarter / prices",
+        "focus_share": 0.5,
+        "post_count": 4,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 3,
+        "top_topic_label": "軟銀 / 資料中心 / skyvault / 新創",
+        "focus_share": 0.5,
+        "post_count": 22,
+        "unclustered_posts": 18
+      },
+      {
+        "handle": "jukan05",
+        "platform": "X",
+        "top_topic_id": 11,
+        "top_topic_label": "roughly / cybersecurity / anthropic / openai",
+        "focus_share": 0.333,
+        "post_count": 4,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 11,
+        "top_topic_label": "roughly / cybersecurity / anthropic / openai",
+        "focus_share": 0.25,
+        "post_count": 9,
+        "unclustered_posts": 5
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 1,
+        "topic_id": 10,
+        "label": "usage / models / gemini / claude",
+        "total_engagement": 503,
+        "post_count": 1,
+        "top_account": "SemiAnalysis_",
+        "top_account_platform": "X",
+        "top_account_engagement": 503,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "tpu / google / external / customers",
+        "total_engagement": 492,
+        "post_count": 3,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 386,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "openai / engineering",
+        "total_engagement": 447,
+        "post_count": 2,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 423,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "hbm / memory / amd / mediatek",
+        "total_engagement": 315,
+        "post_count": 4,
+        "top_account": "SemiAnalysis_",
+        "top_account_platform": "X",
+        "top_account_engagement": 219,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
+        "label": "roughly / cybersecurity / anthropic / openai",
+        "total_engagement": 254,
+        "post_count": 2,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 196,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "tsmc / mature / quarter / prices",
+        "total_engagement": 249,
+        "post_count": 3,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 132,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "lu / mrf / lqjw / cyber",
+        "total_engagement": 235,
+        "post_count": 4,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 235,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
+        "label": "decades / bullish / reports",
+        "total_engagement": 105,
+        "post_count": 2,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 105,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "meta / anthropic / core / openai",
+        "total_engagement": 103,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 79,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "warfare",
+        "total_engagement": 49,
+        "post_count": 1,
+        "top_account": "tphuang",
+        "top_account_platform": "X",
+        "top_account_engagement": 49,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "asic / google",
+        "total_engagement": 28,
+        "post_count": 1,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 28,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
         "label": "fed",
         "total_engagement": 23,
         "post_count": 2,
@@ -590,8 +1399,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "軟銀 / 資料中心 / 新創 / skyvault",
+        "topic_id": 3,
+        "label": "軟銀 / 資料中心 / skyvault / 新創",
         "total_engagement": 2,
         "post_count": 2,
         "top_account": "technewsinside",
@@ -600,29 +1409,29 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，31 篇）",
-        "total_engagement": 1755,
-        "post_count": 31,
+        "topic_id": 1,
+        "label": "其他（未分群，42 篇）",
+        "total_engagement": 3705,
+        "post_count": 42,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 1339,
+        "top_account_engagement": 1303,
         "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 35,
-          "likes": 1780,
-          "engagement": 1780,
-          "avg_engagement": 50.9
+          "post_count": 63,
+          "likes": 4275,
+          "engagement": 4938,
+          "avg_engagement": 78.4
         },
         "afternoon": {
-          "post_count": 0,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 5,
+          "likes": 1263,
+          "engagement": 1272,
+          "avg_engagement": 254.4
         },
         "evening": {
           "post_count": 0,
@@ -631,10 +1440,10 @@
           "avg_engagement": 0.0
         },
         "late_night": {
-          "post_count": 0,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 3,
+          "likes": 217,
+          "engagement": 300,
+          "avg_engagement": 100.0
         }
       },
       "peak_slot": "morning"
