@@ -1,53 +1,44 @@
 {
-  "generated_at": "2026-12-14T16:13:46+08:00",
+  "generated_at": "2026-12-14T08:56:09.693522+00:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-14T12:13:46+08:00",
-    "end_utc": "2026-12-14T16:13:46+08:00",
-    "start_tw": "Dec 14, 12:13",
-    "end_tw": "Dec 14, 16:13"
+    "start_utc": "2026-12-14T04:56:09.693522+00:00",
+    "end_utc": "2026-12-14T08:56:09.693522+00:00",
+    "start_tw": "Dec 14, 12:56",
+    "end_tw": "Dec 14, 16:56"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 26,
+      "total_posts": 50,
       "sentiment_counts": {
-        "negative": 7,
-        "neutral": 10,
-        "positive": 9
+        "negative": 13,
+        "neutral": 17,
+        "positive": 20
       },
       "sentiment_share": {
-        "negative": 0.269,
-        "neutral": 0.385,
-        "positive": 0.346
+        "negative": 0.26,
+        "neutral": 0.34,
+        "positive": 0.4
       },
       "top_terms": [
-        "stocks",
         "查看",
         "看更",
         "更多",
         "查看更",
         "看更多",
-        "server",
-        "sector",
-        "rise",
-        "bull"
+        "訪時",
+        "成長",
+        "受惠",
+        "資人",
+        "投資人"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 1,
-        "label": "sector / intel",
-        "heat": 90.0,
-        "volume": 2,
-        "engagement": 251,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
         "topic_id": 3,
-        "label": "server / intel / adding",
-        "heat": 49.8,
+        "label": "server / intel / meta",
+        "heat": 90.0,
         "volume": 2,
         "engagement": 164,
         "entities": [],
@@ -55,153 +46,189 @@
       },
       {
         "topic_id": 4,
-        "label": "mrf / lu / rise / bull",
-        "heat": 35.9,
+        "label": "mrf / lu / stocks / bull",
+        "heat": 90.0,
         "volume": 2,
         "engagement": 134,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "stocks / rise",
-        "heat": 10.0,
+        "topic_id": 1,
+        "label": "川普",
+        "heat": 62.1,
         "volume": 2,
-        "engagement": 78,
+        "engagement": 37,
+        "entities": [
+          "川普",
+          "美國",
+          "白宮",
+          "比爾蓋",
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "sector / openai / intel",
+        "heat": 50.0,
+        "volume": 1,
+        "engagement": 206,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，18 篇）",
+        "topic_id": 2,
+        "label": "sector",
         "heat": 10.0,
-        "volume": 18,
-        "engagement": 2078,
+        "volume": 1,
+        "engagement": 45,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "stocks",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 50,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "bull",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 68,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "meta",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 7,
         "entities": [
-          "加薪",
-          "上海"
+          "波及"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "openai",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 22,
+        "entities": [
+          "華爾街日報"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，38 篇）",
+        "heat": 10.0,
+        "volume": 38,
+        "engagement": 1038,
+        "entities": [
+          "中國",
+          "美國",
+          "歐洲",
+          "台灣",
+          "高盛"
         ],
         "is_catchall": true
       }
     ],
     "named_entities": [
       {
-        "entity": "加薪",
+        "entity": "美國",
+        "count": 6
+      },
+      {
+        "entity": "中國",
+        "count": 6
+      },
+      {
+        "entity": "歐洲",
+        "count": 4
+      },
+      {
+        "entity": "台灣",
+        "count": 3
+      },
+      {
+        "entity": "川普",
+        "count": 2
+      },
+      {
+        "entity": "高盛",
+        "count": 2
+      },
+      {
+        "entity": "輝達",
+        "count": 2
+      },
+      {
+        "entity": "華信",
+        "count": 2
+      },
+      {
+        "entity": "辛頓",
         "count": 1
       },
       {
-        "entity": "上海",
+        "entity": "白宮",
+        "count": 1
+      },
+      {
+        "entity": "波及",
+        "count": 1
+      },
+      {
+        "entity": "彭博",
+        "count": 1
+      },
+      {
+        "entity": "古爾曼",
+        "count": 1
+      },
+      {
+        "entity": "三星",
+        "count": 1
+      },
+      {
+        "entity": "韓聯社",
         "count": 1
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-14T12:13:45.999994+08:00",
-        "bucket_end": "2026-12-14T12:30:54.571423+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 155,
-        "net_sentiment": -100.0,
-        "post_count": 1,
-        "engagement": 155,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "J.P. Morgan: \"We estimate 2026 total U.S. data center supply capacity at 48.3 GW, after adding 13.7 GW during the year. By the end of 2029 we see this going to 115.4 GW, adding 22.0 GW in 2027, 22.4 G",
-            "url": "https://x.com/pequityresearch/status/2132328225108005340",
-            "interaction": 155
-          }
-        ],
-        "net_sentiment_smoothed": 8.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T12:30:54.571423+08:00",
-        "bucket_end": "2026-12-14T12:48:03.142852+08:00",
+        "bucket_start": "2026-12-14T04:56:09.693516+00:00",
+        "bucket_end": "2026-12-14T05:13:18.264945+00:00",
         "positive": 1,
-        "neutral": 3,
-        "negative": 0,
-        "positive_engagement": 28,
-        "neutral_engagement": 1235,
-        "negative_engagement": 0,
-        "net_sentiment": 25.0,
-        "post_count": 4,
-        "engagement": 1263,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "stocks / rise",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "clubhousetechjob",
-            "platform": "Facebook",
-            "text": "這次來上海比較感覺不一樣的\n就是到處都有麝香葡萄…… \n查看更多",
-            "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid02oNXhWj2SLoukEJuhNFNRNguPEmiKEPpBrnuK3nRSiHWQ99cU2EXXfmcM6sFj8soMl?__cft__[0]=AZgStL7XB2BJgsA_6yoe8YOzjiV6O5I7-AiSlKwmpbKaltmbLD82dwVykitifFpC4BVBNC-00UinRMU7Qkud9CRTXQa1MPScG_YZ9Ov09LNiDVBIAifV59QEtabDBCsngOPQaZuRJ8EwfDEwyfyr7qswxrjOUizwa4VAKdAHjdYOmNvUk0ySWpD5ius",
-            "interaction": 1235
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Stocks rise as traders hold out hope for ‘Santa rally’",
-            "url": "https://x.com/FT/status/2132335290316362068",
-            "interaction": 28
-          }
-        ],
-        "net_sentiment_smoothed": 6.2,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-14T12:48:03.142852+08:00",
-        "bucket_end": "2026-12-14T13:05:11.714281+08:00",
-        "positive": 1,
-        "neutral": 0,
+        "neutral": 2,
         "negative": 0,
         "positive_engagement": 67,
-        "neutral_engagement": 0,
+        "neutral_engagement": 79,
         "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 67,
+        "net_sentiment": 33.3,
+        "post_count": 3,
+        "engagement": 146,
         "top_topics": [
           {
             "topic_id": 4,
-            "label": "mrf / lu / rise / bull",
+            "label": "mrf / lu / stocks / bull",
+            "count": 1
+          },
+          {
+            "topic_id": 6,
+            "label": "bull",
             "count": 1
           }
         ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "The Chinese president also mentioned trade 'imbalances' with the EU, and pledged there would be opportunities for Europe as China developed policies to stimulate domestic consumption over the next fiv",
-            "url": "https://x.com/FT/status/2132339902477942879",
-            "interaction": 67
-          }
-        ],
-        "net_sentiment_smoothed": -1.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T13:05:11.714281+08:00",
-        "bucket_end": "2026-12-14T13:22:20.285710+08:00",
-        "positive": 0,
-        "neutral": 2,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 79,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 2,
-        "engagement": 79,
-        "top_topics": [],
         "top_posts": [
           {
             "handle": "pequityresearch",
@@ -213,17 +240,17 @@
           {
             "handle": "FT",
             "platform": "X",
-            "text": "The local lawmakers reining in AI",
-            "url": "https://x.com/FT/status/2132342647549235656",
-            "interaction": 11
+            "text": "The Chinese president also mentioned trade 'imbalances' with the EU, and pledged there would be opportunities for Europe as China developed policies to stimulate domestic consumption over the next fiv",
+            "url": "https://x.com/FT/status/2132339902477942879",
+            "interaction": 67
           }
         ],
-        "net_sentiment_smoothed": 18.3,
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T13:22:20.285710+08:00",
-        "bucket_end": "2026-12-14T13:39:28.857139+08:00",
+        "bucket_start": "2026-12-14T05:13:18.264945+00:00",
+        "bucket_end": "2026-12-14T05:30:26.836374+00:00",
         "positive": 1,
         "neutral": 0,
         "negative": 2,
@@ -235,8 +262,8 @@
         "engagement": 498,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "stocks / rise",
+            "topic_id": 8,
+            "label": "stocks",
             "count": 1
           }
         ],
@@ -256,12 +283,12 @@
             "interaction": 103
           }
         ],
-        "net_sentiment_smoothed": 26.7,
+        "net_sentiment_smoothed": 16.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T13:39:28.857139+08:00",
-        "bucket_end": "2026-12-14T13:56:37.428568+08:00",
+        "bucket_start": "2026-12-14T05:30:26.836374+00:00",
+        "bucket_end": "2026-12-14T05:47:35.407803+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -273,12 +300,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 6.7,
+        "net_sentiment_smoothed": 3.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T13:56:37.428568+08:00",
-        "bucket_end": "2026-12-14T14:13:45.999997+08:00",
+        "bucket_start": "2026-12-14T05:47:35.407803+00:00",
+        "bucket_end": "2026-12-14T06:04:43.979232+00:00",
         "positive": 2,
         "neutral": 1,
         "negative": 0,
@@ -291,7 +318,7 @@
         "top_topics": [
           {
             "topic_id": 3,
-            "label": "server / intel / adding",
+            "label": "server / intel / meta",
             "count": 1
           }
         ],
@@ -311,25 +338,25 @@
             "interaction": 22
           }
         ],
-        "net_sentiment_smoothed": 26.7,
+        "net_sentiment_smoothed": 16.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T14:13:45.999997+08:00",
-        "bucket_end": "2026-12-14T14:30:54.571426+08:00",
-        "positive": 1,
+        "bucket_start": "2026-12-14T06:04:43.979232+00:00",
+        "bucket_end": "2026-12-14T06:21:52.550661+00:00",
+        "positive": 0,
         "neutral": 1,
         "negative": 1,
-        "positive_engagement": 39,
+        "positive_engagement": 0,
         "neutral_engagement": 17,
         "negative_engagement": 113,
-        "net_sentiment": 0.0,
-        "post_count": 3,
-        "engagement": 169,
+        "net_sentiment": -50.0,
+        "post_count": 2,
+        "engagement": 130,
         "top_topics": [
           {
             "topic_id": 3,
-            "label": "server / intel / adding",
+            "label": "server / intel / meta",
             "count": 1
           }
         ],
@@ -342,6 +369,31 @@
             "interaction": 113
           },
           {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+            "url": "https://x.com/FT/status/2132358502047711521",
+            "interaction": 17
+          }
+        ],
+        "net_sentiment_smoothed": 23.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T06:21:52.550661+00:00",
+        "bucket_end": "2026-12-14T06:39:01.122090+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 39,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 39,
+        "top_topics": [],
+        "top_posts": [
+          {
             "handle": "dnystedt",
             "platform": "X",
             "text": "TSMC has “expressed clear interest” in moving into the newest expansion to the Longtan Science Park, said NSTC Minister Wu Cheng-wen, media report. The 3rd expansion totals 104.65-hectares of land ear",
@@ -353,21 +405,21 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T14:30:54.571426+08:00",
-        "bucket_end": "2026-12-14T14:48:03.142855+08:00",
+        "bucket_start": "2026-12-14T06:39:01.122090+00:00",
+        "bucket_end": "2026-12-14T06:56:09.693519+00:00",
         "positive": 1,
-        "neutral": 0,
-        "negative": 0,
+        "neutral": 1,
+        "negative": 1,
         "positive_engagement": 67,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 67,
+        "neutral_engagement": 11,
+        "negative_engagement": 20,
+        "net_sentiment": 0.0,
+        "post_count": 3,
+        "engagement": 98,
         "top_topics": [
           {
             "topic_id": 4,
-            "label": "mrf / lu / rise / bull",
+            "label": "mrf / lu / stocks / bull",
             "count": 1
           }
         ],
@@ -378,46 +430,21 @@
             "text": "Wall Street expects US stocks to rise 20% in 2027 despite concerns that higher interest rates and slowing AI investment could puncture the tech-driven bull market. mrf.lu/2ljZX",
             "url": "https://x.com/FT/status/2132366491714498764",
             "interaction": 67
-          }
-        ],
-        "net_sentiment_smoothed": 23.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-14T14:48:03.142855+08:00",
-        "bucket_end": "2026-12-14T15:05:11.714284+08:00",
-        "positive": 0,
-        "neutral": 1,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 11,
-        "negative_engagement": 20,
-        "net_sentiment": -50.0,
-        "post_count": 2,
-        "engagement": 31,
-        "top_topics": [],
-        "top_posts": [
+          },
           {
             "handle": "dnystedt",
             "platform": "X",
             "text": "Micron Technology’s Taoyuan, Taiwan union ended a 168-hour hunger strike against the city government ahead of mediation talks with Micron on Dec. 18, media report, over Taoyuan City’s not yet issuing ",
             "url": "https://x.com/dnystedt/status/2132368091866595610",
             "interaction": 20
-          },
-          {
-            "handle": "QQ_Timmy",
-            "platform": "X",
-            "text": "image",
-            "url": "https://x.com/QQ_Timmy/status/2132368113232740451",
-            "interaction": 11
           }
         ],
         "net_sentiment_smoothed": -10.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T15:05:11.714284+08:00",
-        "bucket_end": "2026-12-14T15:22:20.285713+08:00",
+        "bucket_start": "2026-12-14T06:56:09.693519+00:00",
+        "bucket_end": "2026-12-14T07:13:18.264948+00:00",
         "positive": 0,
         "neutral": 1,
         "negative": 0,
@@ -437,12 +464,12 @@
             "interaction": 9
           }
         ],
-        "net_sentiment_smoothed": -30.0,
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T15:22:20.285713+08:00",
-        "bucket_end": "2026-12-14T15:39:28.857142+08:00",
+        "bucket_start": "2026-12-14T07:13:18.264948+00:00",
+        "bucket_end": "2026-12-14T07:30:26.836377+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 1,
@@ -454,8 +481,8 @@
         "engagement": 45,
         "top_topics": [
           {
-            "topic_id": 1,
-            "label": "sector / intel",
+            "topic_id": 2,
+            "label": "sector",
             "count": 1
           }
         ],
@@ -468,21 +495,38 @@
             "interaction": 45
           }
         ],
-        "net_sentiment_smoothed": -30.0,
+        "net_sentiment_smoothed": -20.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T15:39:28.857142+08:00",
-        "bucket_end": "2026-12-14T15:56:37.428571+08:00",
+        "bucket_start": "2026-12-14T07:30:26.836377+00:00",
+        "bucket_end": "2026-12-14T07:47:35.407806+00:00",
         "positive": 0,
         "neutral": 0,
-        "negative": 1,
+        "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -10.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T07:47:35.407806+00:00",
+        "bucket_end": "2026-12-14T08:04:43.979235+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 15,
+        "neutral_engagement": 0,
         "negative_engagement": 16,
-        "net_sentiment": -100.0,
-        "post_count": 1,
-        "engagement": 16,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 31,
         "top_topics": [],
         "top_posts": [
           {
@@ -491,27 +535,34 @@
             "text": "Hyperscaler valuations are not OK",
             "url": "https://x.com/FT/status/2132383360467059086",
             "interaction": 16
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Markets are not scared enough ft.trib.al/Mafk2lG  | opinion",
+            "url": "https://x.com/FT/status/2132385679875207499",
+            "interaction": 15
           }
         ],
-        "net_sentiment_smoothed": -25.0,
+        "net_sentiment_smoothed": -10.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-14T15:56:37.428571+08:00",
-        "bucket_end": "2026-12-14T16:13:46+08:00",
-        "positive": 2,
-        "neutral": 0,
+        "bucket_start": "2026-12-14T08:04:43.979235+00:00",
+        "bucket_end": "2026-12-14T08:21:52.550664+00:00",
+        "positive": 1,
+        "neutral": 1,
         "negative": 0,
-        "positive_engagement": 221,
-        "neutral_engagement": 0,
+        "positive_engagement": 206,
+        "neutral_engagement": 5,
         "negative_engagement": 0,
-        "net_sentiment": 100.0,
+        "net_sentiment": 50.0,
         "post_count": 2,
-        "engagement": 221,
+        "engagement": 211,
         "top_topics": [
           {
-            "topic_id": 1,
-            "label": "sector / intel",
+            "topic_id": 5,
+            "label": "sector / openai / intel",
             "count": 1
           }
         ],
@@ -524,25 +575,152 @@
             "interaction": 206
           },
           {
-            "handle": "FT",
+            "handle": "QQ_Timmy",
             "platform": "X",
-            "text": "Markets are not scared enough ft.trib.al/Mafk2lG  | opinion",
-            "url": "https://x.com/FT/status/2132385679875207499",
-            "interaction": 15
+            "text": "image",
+            "url": "https://x.com/QQ_Timmy/status/2132388563803361598",
+            "interaction": 5
           }
         ],
-        "net_sentiment_smoothed": -33.3,
+        "net_sentiment_smoothed": 14.3,
         "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T08:21:52.550664+00:00",
+        "bucket_end": "2026-12-14T08:39:01.122093+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 17.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-14T08:39:01.122093+00:00",
+        "bucket_end": "2026-12-14T08:56:09.693522+00:00",
+        "positive": 7,
+        "neutral": 3,
+        "negative": 4,
+        "positive_engagement": 110,
+        "neutral_engagement": 62,
+        "negative_engagement": 83,
+        "net_sentiment": 21.4,
+        "post_count": 14,
+        "engagement": 255,
+        "top_topics": [
+          {
+            "topic_id": 1,
+            "label": "川普",
+            "count": 2
+          },
+          {
+            "topic_id": 7,
+            "label": "meta",
+            "count": 1
+          },
+          {
+            "topic_id": 9,
+            "label": "openai",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "記憶體價格 2027 上半年見頂？\n#小摩估記憶體價2027上半年見頂\n…… \n查看更多",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid029e4xvhXnahh4MpHVn1svwCuv3PmaqGYD4Qv3H7LRMbvQDcxoxGwCFwRDqN29ADNzl?__cft__[0]=AZi2E68e4WLy89tLf10f3OdYclyR_cSJm0DK8WVopPOaOxkDWm5sTU_8d-fQ1p-PmrX43H1IAaADAs4r8dAeB6277O4IgYAkBsWgz9MTXuTJJ8PKn_TVnA8M-EgpnOXwrwr74kEQyLndO2cnP75u2rze_ytQ0i_Zd2ZlZTYoPyxxQAwJrmv5Ltivnr4",
+            "interaction": 49
+          },
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "#Volvo\n 四年市值蒸發近九成陷入營運危機！執行長召開危機會議，為下週員工大會宣告新一波成本縮減做準備。",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid032HPEqetA1dwAgXy4PhEzUEYa81WzRNrLVwspovoTaZSMpvD723vvFzsT58vHY59Yl?__cft__[0]=AZhWmvx9MSY_WM628Vhav5H6xfg_bATXQpCvGQlSWhXFWey-jkAsESAx7ZRFbhY2RjOFLAnc3WwSk8upjnWm_avrLiBUFOYmMG74vpXVcM2CDBZpAvh4m9u8pvlUuvPQNflfDqtZw4siIg2pcCk1I9puRfspbgw-JsSSxXlNW14o9pnX-RI7giwb2es",
+            "interaction": 46
+          }
+        ],
+        "net_sentiment_smoothed": 23.8,
+        "is_anomaly": true
       }
     ],
     "topic_sentiment_heatmap": [
       {
         "topic_id": 3,
-        "label": "server / intel / adding",
+        "label": "server / intel / meta",
         "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "mrf / lu / stocks / bull",
+        "cells": [
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -569,8 +747,8 @@
             "volume": 1
           },
           {
-            "net_sentiment": -100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -600,7 +778,7 @@
       },
       {
         "topic_id": 1,
-        "label": "sector / intel",
+        "label": "川普",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -614,6 +792,56 @@
             "net_sentiment": 0.0,
             "volume": 0
           },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 2
+          }
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "sector",
+        "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -655,56 +883,6 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          }
-        ]
-      },
-      {
-        "topic_id": 4,
-        "label": "mrf / lu / rise / bull",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
           },
@@ -723,8 +901,8 @@
         ]
       },
       {
-        "topic_id": 2,
-        "label": "stocks / rise",
+        "topic_id": 8,
+        "label": "stocks",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -743,8 +921,70 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 6,
+        "label": "bull",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -790,25 +1030,16 @@
         "handle": "jukan05",
         "platform": "X",
         "top_topic_id": 3,
-        "top_topic_label": "server / intel / adding",
+        "top_topic_label": "server / intel / meta",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
       },
       {
-        "handle": "pequityresearch",
-        "platform": "X",
-        "top_topic_id": 3,
-        "top_topic_label": "server / intel / adding",
-        "focus_share": 1.0,
-        "post_count": 3,
-        "unclustered_posts": 2
-      },
-      {
         "handle": "QQ_Timmy",
         "platform": "X",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，18 篇）",
+        "top_topic_label": "其他（未分群，38 篇）",
         "focus_share": 1.0,
         "post_count": 3,
         "unclustered_posts": 3
@@ -817,45 +1048,63 @@
         "handle": "dnystedt",
         "platform": "X",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，18 篇）",
+        "top_topic_label": "其他（未分群，38 篇）",
         "focus_share": 1.0,
         "post_count": 2,
         "unclustered_posts": 2
       },
       {
-        "handle": "clubhousetechjob",
+        "handle": "ctee.fans",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，18 篇）",
+        "top_topic_label": "其他（未分群，38 篇）",
         "focus_share": 1.0,
-        "post_count": 3,
-        "unclustered_posts": 3
+        "post_count": 15,
+        "unclustered_posts": 15
       },
       {
         "handle": "aleabitoreddit",
         "platform": "X",
-        "top_topic_id": 1,
-        "top_topic_label": "sector / intel",
+        "top_topic_id": 5,
+        "top_topic_label": "sector / openai / intel",
         "focus_share": 1.0,
         "post_count": 1,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 3,
+        "top_topic_label": "server / intel / meta",
+        "focus_share": 0.5,
+        "post_count": 2,
         "unclustered_posts": 0
       },
       {
         "handle": "FT",
         "platform": "X",
         "top_topic_id": 4,
-        "top_topic_label": "mrf / lu / rise / bull",
-        "focus_share": 0.4,
-        "post_count": 13,
+        "top_topic_label": "mrf / lu / stocks / bull",
+        "focus_share": 0.5,
+        "post_count": 12,
         "unclustered_posts": 8
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 1,
+        "top_topic_label": "川普",
+        "focus_share": 0.5,
+        "post_count": 14,
+        "unclustered_posts": 10
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 1,
-        "label": "sector / intel",
-        "total_engagement": 251,
-        "post_count": 2,
+        "topic_id": 5,
+        "label": "sector / openai / intel",
+        "total_engagement": 206,
+        "post_count": 1,
         "top_account": "aleabitoreddit",
         "top_account_platform": "X",
         "top_account_engagement": 206,
@@ -863,7 +1112,7 @@
       },
       {
         "topic_id": 3,
-        "label": "server / intel / adding",
+        "label": "server / intel / meta",
         "total_engagement": 164,
         "post_count": 2,
         "top_account": "jukan05",
@@ -873,7 +1122,7 @@
       },
       {
         "topic_id": 4,
-        "label": "mrf / lu / rise / bull",
+        "label": "mrf / lu / stocks / bull",
         "total_engagement": 134,
         "post_count": 2,
         "top_account": "FT",
@@ -882,23 +1131,73 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "stocks / rise",
-        "total_engagement": 78,
-        "post_count": 2,
+        "topic_id": 6,
+        "label": "bull",
+        "total_engagement": 68,
+        "post_count": 1,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 68,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "stocks",
+        "total_engagement": 50,
+        "post_count": 1,
         "top_account": "FT",
         "top_account_platform": "X",
-        "top_account_engagement": 78,
+        "top_account_engagement": 50,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "sector",
+        "total_engagement": 45,
+        "post_count": 1,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 45,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "川普",
+        "total_engagement": 37,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 37,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "openai",
+        "total_engagement": 22,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 22,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "meta",
+        "total_engagement": 7,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 7,
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，18 篇）",
-        "total_engagement": 2078,
-        "post_count": 18,
-        "top_account": "clubhousetechjob",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 1235,
+        "label": "其他（未分群，38 篇）",
+        "total_engagement": 1038,
+        "post_count": 38,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 536,
         "is_catchall": true
       }
     ],
@@ -911,10 +1210,10 @@
           "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 26,
-          "likes": 2379,
-          "engagement": 2705,
-          "avg_engagement": 104.0
+          "post_count": 50,
+          "likes": 1494,
+          "engagement": 1771,
+          "avg_engagement": 35.4
         },
         "evening": {
           "post_count": 0,

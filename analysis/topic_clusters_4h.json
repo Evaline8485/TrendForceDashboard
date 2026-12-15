@@ -3,36 +3,81 @@
     {
       "id": "D",
       "label": "CSP / 資料中心",
-      "size": 3,
+      "size": 6,
       "accounts": {
-        "pequityresearch": 3
+        "pequityresearch": 2,
+        "technewsinside": 2,
+        "ctee.fans": 2
       },
       "engagement_by_account": {
-        "pequityresearch": 274
+        "pequityresearch": 119,
+        "technewsinside": 14,
+        "ctee.fans": 29
       }
     },
     {
       "id": "F",
       "label": "晶圓代工 / 先進製程",
-      "size": 2,
+      "size": 4,
       "accounts": {
         "dnystedt": 1,
-        "pequityresearch": 1
+        "pequityresearch": 1,
+        "technewsinside": 1,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
         "dnystedt": 39,
-        "pequityresearch": 51
+        "pequityresearch": 51,
+        "technewsinside": 32,
+        "ctee.fans": 12
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 3,
+      "accounts": {
+        "aleabitoreddit": 1,
+        "technewsinside": 2
+      },
+      "engagement_by_account": {
+        "aleabitoreddit": 206,
+        "technewsinside": 32
       }
     },
     {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 1,
+      "size": 2,
       "accounts": {
-        "dnystedt": 1
+        "dnystedt": 1,
+        "technewsinside": 1
       },
       "engagement_by_account": {
-        "dnystedt": 20
+        "dnystedt": 20,
+        "technewsinside": 8
+      }
+    },
+    {
+      "id": "M",
+      "label": "台股市場",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "ctee.fans": 49
+      }
+    },
+    {
+      "id": "N",
+      "label": "地緣政治 / 政策",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 2
+      },
+      "engagement_by_account": {
+        "ctee.fans": 63
       }
     },
     {
@@ -47,14 +92,25 @@
       }
     },
     {
-      "id": "K",
-      "label": "AI 模型 / 應用",
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
       "size": 1,
       "accounts": {
-        "aleabitoreddit": 1
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "aleabitoreddit": 206
+        "ctee.fans": 8
+      }
+    },
+    {
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 8
       }
     },
     {
@@ -71,31 +127,17 @@
   ],
   "gaps": [
     {
-      "cluster_id": "D",
-      "label": "CSP / 資料中心",
-      "own_count": 0,
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 274,
+      "competitor_engagement": 102,
       "competitors_covering": [
-        "pequityresearch"
+        "dnystedt",
+        "pequityresearch",
+        "ctee.fans"
       ],
       "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "J.P. Morgan: \"We estimate 2026 total U.S. data center supply capacity at 48.3 GW, after adding 13.7 GW during the year. By the end of 2029 we see this going to 115.4 GW, adding 22.0 GW in 2027, 22.4 GW in 2028, and 22.7 GW in 2029. Despite this, we anticipate demand to continue Show more",
-          "url": "https://x.com/pequityresearch/status/2132328225108005340",
-          "timestamp": "2026-12-14T12:14:00.000+08:00",
-          "interaction": 155
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Evercore ISI on Nvidia's neocloud exposure:  \"In the Bull case, CoreWeave, Nebius and Firmus stand to generate a collective $99B in NVDA sales which amounts to ~47% of the combined expected NVDA Neocloud partner revenue for CY27.\"  \"In CY27, Evercore expects CoreWeave to deploy Show more",
-          "url": "https://x.com/pequityresearch/status/2132342066315407861",
-          "timestamp": "2026-12-14T13:09:00.000+08:00",
-          "interaction": 68
-        },
         {
           "handle": "pequityresearch",
           "platform": "X",
@@ -103,37 +145,39 @@
           "url": "https://x.com/pequityresearch/status/2132354991583011040",
           "timestamp": "2026-12-14T14:00:21.000+08:00",
           "interaction": 51
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC has “expressed clear interest” in moving into the newest expansion to the Longtan Science Park, said NSTC Minister Wu Cheng-wen, media report. The 3rd expansion totals 104.65-hectares of land earmarked for the semiconductor industry and seen requiring 645MW of power once Show more",
+          "url": "https://x.com/dnystedt/status/2132362586956210557",
+          "timestamp": "2026-12-14T14:30:32.000+08:00",
+          "interaction": 39
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台積電創辦人張忠謀日前接受外媒採訪時稱台灣有缺電問題，對此立法院教文會今（14）日也安排國科會、經濟部、台電專案報告。…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02ubgstBaEJFkracMvUWdm6AVvcwHSoEjKsnutDdQae94yHVdRCLMqLHi2TSYBBU4pl?__cft__[0]=AZhhzectujYpiDdHa9-fl8SHnP7bWrnfupB_ootUd5xWnAG71Z56EUy_H6NK0rRw1avnL0ZpnIqtt27MPPz7PiYdAWELQhfkI5DtsSXHYijCrr4lOZNacvRLxR_DhOpOBy-RNi1IgM_X35YNNRzFKS_9DDkqpq4tj6fMD9y0BxBFQdjjyIrKCt8TodA",
+          "timestamp": "2026-12-14T08:56:09.693522+00:00",
+          "interaction": 12
         }
       ]
     }
   ],
   "suggested_entry_points": [
     {
-      "cluster_id": "D",
-      "label": "CSP / 資料中心",
-      "own_count": 0,
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 274,
+      "competitor_engagement": 102,
       "competitors_covering": [
-        "pequityresearch"
+        "dnystedt",
+        "pequityresearch",
+        "ctee.fans"
       ],
       "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "J.P. Morgan: \"We estimate 2026 total U.S. data center supply capacity at 48.3 GW, after adding 13.7 GW during the year. By the end of 2029 we see this going to 115.4 GW, adding 22.0 GW in 2027, 22.4 GW in 2028, and 22.7 GW in 2029. Despite this, we anticipate demand to continue Show more",
-          "url": "https://x.com/pequityresearch/status/2132328225108005340",
-          "timestamp": "2026-12-14T12:14:00.000+08:00",
-          "interaction": 155
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Evercore ISI on Nvidia's neocloud exposure:  \"In the Bull case, CoreWeave, Nebius and Firmus stand to generate a collective $99B in NVDA sales which amounts to ~47% of the combined expected NVDA Neocloud partner revenue for CY27.\"  \"In CY27, Evercore expects CoreWeave to deploy Show more",
-          "url": "https://x.com/pequityresearch/status/2132342066315407861",
-          "timestamp": "2026-12-14T13:09:00.000+08:00",
-          "interaction": 68
-        },
         {
           "handle": "pequityresearch",
           "platform": "X",
@@ -141,14 +185,30 @@
           "url": "https://x.com/pequityresearch/status/2132354991583011040",
           "timestamp": "2026-12-14T14:00:21.000+08:00",
           "interaction": 51
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC has “expressed clear interest” in moving into the newest expansion to the Longtan Science Park, said NSTC Minister Wu Cheng-wen, media report. The 3rd expansion totals 104.65-hectares of land earmarked for the semiconductor industry and seen requiring 645MW of power once Show more",
+          "url": "https://x.com/dnystedt/status/2132362586956210557",
+          "timestamp": "2026-12-14T14:30:32.000+08:00",
+          "interaction": 39
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台積電創辦人張忠謀日前接受外媒採訪時稱台灣有缺電問題，對此立法院教文會今（14）日也安排國科會、經濟部、台電專案報告。…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02ubgstBaEJFkracMvUWdm6AVvcwHSoEjKsnutDdQae94yHVdRCLMqLHi2TSYBBU4pl?__cft__[0]=AZhhzectujYpiDdHa9-fl8SHnP7bWrnfupB_ootUd5xWnAG71Z56EUy_H6NK0rRw1avnL0ZpnIqtt27MPPz7PiYdAWELQhfkI5DtsSXHYijCrr4lOZNacvRLxR_DhOpOBy-RNi1IgM_X35YNNRzFKS_9DDkqpq4tj6fMD9y0BxBFQdjjyIrKCt8TodA",
+          "timestamp": "2026-12-14T08:56:09.693522+00:00",
+          "interaction": 12
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-14T12:13:46+08:00",
-    "end_utc": "2026-12-14T16:13:46+08:00",
-    "start_tw": "Dec 14, 12:13",
-    "end_tw": "Dec 14, 16:13"
+    "start_utc": "2026-12-14T04:56:09.693522+00:00",
+    "end_utc": "2026-12-14T08:56:09.693522+00:00",
+    "start_tw": "Dec 14, 12:56",
+    "end_tw": "Dec 14, 16:56"
   }
 }
