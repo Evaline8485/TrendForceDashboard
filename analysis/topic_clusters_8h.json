@@ -3,59 +3,21 @@
     {
       "id": "D",
       "label": "CSP / 資料中心",
-      "size": 14,
+      "size": 12,
       "accounts": {
         "TrendForce": 1,
-        "jukan05": 1,
-        "tengyanAI": 1,
-        "FT": 1,
-        "statementdog": 1,
-        "dnystedt": 1,
-        "pequityresearch": 8
-      },
-      "engagement_by_account": {
-        "TrendForce": 0,
-        "jukan05": 0,
-        "tengyanAI": 0,
-        "FT": 0,
-        "statementdog": 0,
-        "dnystedt": 0,
-        "pequityresearch": 0
-      }
-    },
-    {
-      "id": "K",
-      "label": "AI 模型 / 應用",
-      "size": 8,
-      "accounts": {
-        "SemiAnalysis_": 2,
         "jukan05": 2,
         "tengyanAI": 1,
         "FT": 1,
-        "pequityresearch": 2
-      },
-      "engagement_by_account": {
-        "SemiAnalysis_": 0,
-        "jukan05": 0,
-        "tengyanAI": 0,
-        "FT": 0,
-        "pequityresearch": 0
-      }
-    },
-    {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 7,
-      "accounts": {
-        "TrendForce": 1,
-        "jukan05": 1,
         "statementdog": 1,
-        "dnystedt": 3,
-        "pequityresearch": 1
+        "dnystedt": 2,
+        "pequityresearch": 4
       },
       "engagement_by_account": {
         "TrendForce": 0,
         "jukan05": 0,
+        "tengyanAI": 0,
+        "FT": 0,
         "statementdog": 0,
         "dnystedt": 0,
         "pequityresearch": 0
@@ -64,39 +26,79 @@
     {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 6,
+      "size": 10,
       "accounts": {
         "TrendForce": 2,
-        "jukan05": 3,
-        "tengyanAI": 1
+        "jukan05": 4,
+        "dnystedt": 1,
+        "pequityresearch": 3
       },
       "engagement_by_account": {
         "TrendForce": 0,
         "jukan05": 0,
-        "tengyanAI": 0
+        "dnystedt": 0,
+        "pequityresearch": 0
+      }
+    },
+    {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 9,
+      "accounts": {
+        "TrendForce": 1,
+        "jukan05": 2,
+        "statementdog": 1,
+        "dnystedt": 4,
+        "pequityresearch": 1
+      },
+      "engagement_by_account": {
+        "TrendForce": 0,
+        "jukan05": 0,
+        "statementdog": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0
       }
     },
     {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 5,
+      "size": 7,
       "accounts": {
         "SemiAnalysis_": 1,
         "tengyanAI": 1,
-        "pequityresearch": 3
+        "FT": 2,
+        "dnystedt": 2,
+        "pequityresearch": 1
       },
       "engagement_by_account": {
         "SemiAnalysis_": 0,
+        "tengyanAI": 0,
+        "FT": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 5,
+      "accounts": {
+        "jukan05": 2,
+        "tengyanAI": 1,
+        "pequityresearch": 2
+      },
+      "engagement_by_account": {
+        "jukan05": 0,
         "tengyanAI": 0,
         "pequityresearch": 0
       }
     },
     {
-      "id": "C",
-      "label": "ASIC / 自研晶片",
-      "size": 3,
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 4,
       "accounts": {
-        "statementdog": 1,
+        "statementdog": 2,
         "dnystedt": 1,
         "pequityresearch": 1
       },
@@ -107,11 +109,11 @@
       }
     },
     {
-      "id": "J",
-      "label": "PCB / 載板 / 被動元件",
-      "size": 3,
+      "id": "C",
+      "label": "ASIC / 自研晶片",
+      "size": 2,
       "accounts": {
-        "statementdog": 2,
+        "statementdog": 1,
         "dnystedt": 1
       },
       "engagement_by_account": {
@@ -122,12 +124,14 @@
     {
       "id": "G",
       "label": "IC 設計",
-      "size": 1,
+      "size": 2,
       "accounts": {
-        "jukan05": 1
+        "jukan05": 1,
+        "pequityresearch": 1
       },
       "engagement_by_account": {
-        "jukan05": 0
+        "jukan05": 0,
+        "pequityresearch": 0
       }
     },
     {
@@ -155,14 +159,94 @@
   ],
   "gaps": [
     {
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 2,
+      "competitor_count": 8,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.  The Japanese government previously pledged $7.5 Show more",
+          "url": "https://x.com/jukan05/status/2132733636118270397",
+          "timestamp": "2026-12-15T15:04:57.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3.  Samsung Foundry’s second-generation 2nm process (SF2P) is reportedly being considered for the c",
+          "url": "https://x.com/jukan05/status/2132672139606294960",
+          "timestamp": "2026-12-15T11:00:35.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "I didn’t even ask, but Claude set it up so clicking on “Micron” takes me straight to its IR page lol. So handy!",
+          "url": "https://x.com/jukan05/status/2132669975605436863",
+          "timestamp": "2026-12-15T10:51:59.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Korean media report that SK hynix is sticking to its HBM-focused production strategy despite the surge in conventional DRAM prices.  HBM’s share of SK hynix’s total DRAM wafer starts rose from 29.2% in Q1 to 30.8% in Q2 and 31.4% in Q3 this year. What’s interesting is that even Show more",
+          "url": "https://x.com/jukan05/status/2132651566859764001",
+          "timestamp": "2026-12-15T09:38:50.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix proposes to work directly with customers to develop customized memory platforms tailored to their AI accelerator chips and workloads – moving beyond standardized, commodity memory chips, it said.   One key technique is manufacturing memory cells and peripheral circuits Show more",
+          "url": "https://x.com/dnystedt/status/2132724926960521663",
+          "timestamp": "2026-12-15T14:30:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Taiwanese media on memory pricing:  > Affected by weak demand for consumer electronics and the release of inventory by Chinese mainland distributors, analysts pointed out that the spot price of NAND Flash has fallen by about 40% since September, and contract prices are expected Show more",
+          "url": "https://x.com/pequityresearch/status/2132747489153634740",
+          "timestamp": "2026-12-15T16:00:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Google's development roadmap for next-generation Arm-based sever CPUs now shows Axion 3-LPU, distinct from existing Axion 3.   In a roadmap presented in a recent report by Samsung Securities based on data from market research firm Counterpoint Research, Samsung Electronics was named as a candidate f",
+          "url": "https://x.com/pequityresearch/status/2132732398131671460",
+          "timestamp": "2026-12-15T15:00:02.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Samsung Electronics will increase its investment in DRAM equipment by more than 50% this year, and speed up the construction of a megafab, which has brought several factories together in Pyeongtaek.   According to market research firm Omdia DRAM Tracker on the 15th, Samsung Show more",
+          "url": "https://x.com/pequityresearch/status/2132702191626666058",
+          "timestamp": "2026-12-15T13:00:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 0,
-      "competitor_count": 5,
+      "competitor_count": 7,
       "competitor_engagement": 0,
       "competitors_covering": [
         "SemiAnalysis_",
         "tengyanAI",
+        "FT",
+        "dnystedt",
         "pequityresearch"
       ],
       "sample_posts": [
@@ -183,65 +267,43 @@
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "FT",
           "platform": "X",
-          "text": "UBS on AI accelerator pricing:  \"AWS began offering Vera Rubin in December (here) at a ~60% gen-on-gen capacity block premium over Blackwell Ultra, vs. the 25% premium Blackwell Ultra commanded over Blackwell at launch. Despite the higher absolute pricing, Vera Rubin offers ~36% Show more",
-          "url": "https://x.com/pequityresearch/status/2132626698894020996",
-          "timestamp": "2026-12-15T08:00:01.000+08:00",
+          "text": "Exclusive: The chip giant signed a contract with Amazon that gave the retail company 364 days to pay for tens of billions of dollars of its AI chips. In a separate deal, Nvidia gave Meta 90 days to pay for its GPUs. mrf.lu/2lwrH",
+          "url": "https://x.com/FT/status/2132739190248911311",
+          "timestamp": "2026-12-15T15:27:01.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "FT",
           "platform": "X",
-          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
-          "url": "https://x.com/pequityresearch/status/2132601364182134809",
-          "timestamp": "2026-12-15T06:19:21.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Bank of Nvidia, Google, Broadcom 🤣",
-          "url": "https://x.com/pequityresearch/status/2132600885725339761",
-          "timestamp": "2026-12-15T06:17:27.000+08:00",
-          "interaction": 0
-        }
-      ]
-    },
-    {
-      "cluster_id": "C",
-      "label": "ASIC / 自研晶片",
-      "own_count": 0,
-      "competitor_count": 3,
-      "competitor_engagement": 0,
-      "competitors_covering": [
-        "statementdog",
-        "dnystedt",
-        "pequityresearch"
-      ],
-      "sample_posts": [
-        {
-          "handle": "statementdog",
-          "platform": "X",
-          "text": "Broadcom is moving closer to adopting glass substrates, but I still expect larger AI chip packages to consume more ABF substrate capacity over the next few years, even if chip shipments stay flat.  According to Korea's ETNews, TOPPAN's Broadcom-backed plant in Singapore is Show more",
-          "url": "https://x.com/statementdog/status/2132654877633609905",
-          "timestamp": "2026-12-15T09:52:00.000+08:00",
+          "text": "Nvidia tells Amazon it can delay chip payments for up to a year",
+          "url": "https://x.com/FT/status/2132710513389850725",
+          "timestamp": "2026-12-15T13:33:04.000+08:00",
           "interaction": 0
         },
         {
           "handle": "dnystedt",
           "platform": "X",
-          "text": "Three Taiwan chip design firms have set up shop in Fukuoka, Japan, about 100km north of TSMC’s Kumamoto fabs, and are gradually forming a cluster, said Chen Chung-hsi, chairman of CMSC, an ASIC design house from Taiwan. He said Japan’s deep semiconductor knowledge, veteran chip Show more",
-          "url": "https://x.com/dnystedt/status/2132650668389495274",
-          "timestamp": "2026-12-15T09:35:16.000+08:00",
+          "text": "SK Hynix proposes to work directly with customers to develop customized memory platforms tailored to their AI accelerator chips and workloads – moving beyond standardized, commodity memory chips, it said.   One key technique is manufacturing memory cells and peripheral circuits Show more",
+          "url": "https://x.com/dnystedt/status/2132724926960521663",
+          "timestamp": "2026-12-15T14:30:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia agreed earlier this year to let Amazon pay for GPUs up to 364 days after delivery, on deals worth 10s of billions of dollars, the FT reports, adding a separate agreement with Meta provides for 90 days. Both are far longer than Nvidia's usual terms, which call for payment soon after delivery. ",
+          "url": "https://x.com/dnystedt/status/2132724612152930483",
+          "timestamp": "2026-12-15T14:29:06.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Bank of Nvidia, Google, Broadcom 🤣",
-          "url": "https://x.com/pequityresearch/status/2132600885725339761",
-          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "text": "Nvidia has offered extended payment terms to some of its biggest customers to remain competitive and ease the financial burden of massive data center investments.  > Amazon was given 364 days to pay for deliveries in a contract signed earlier this year, while Meta was given 90 days.   Going to see A",
+          "url": "https://x.com/pequityresearch/status/2132720297535033773",
+          "timestamp": "2026-12-15T14:11:57.000+08:00",
           "interaction": 0
         }
       ]
@@ -250,7 +312,7 @@
       "cluster_id": "D",
       "label": "CSP / 資料中心",
       "own_count": 1,
-      "competitor_count": 13,
+      "competitor_count": 11,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -261,6 +323,14 @@
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "LG Innotek Discloses Capex Plans for Server and Networking ABF Substrates  ① FC-BGA Production Capacity Expansion in South Korea  - Investment amount: KRW 1.0492 trillion - Purpose: Expand production capacity for high-performance FC-BGA substrates for servers and networking Show more",
+          "url": "https://x.com/jukan05/status/2132750022567747659",
+          "timestamp": "2026-12-15T16:10:04.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "jukan05",
           "platform": "X",
@@ -280,9 +350,9 @@
         {
           "handle": "FT",
           "platform": "X",
-          "text": "Oracle announces early completion of OpenAI data centre",
-          "url": "https://x.com/FT/status/2132590446429794487",
-          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "text": "Exclusive: The chip giant signed a contract with Amazon that gave the retail company 364 days to pay for tens of billions of dollars of its AI chips. In a separate deal, Nvidia gave Meta 90 days to pay for its GPUs. mrf.lu/2lwrH",
+          "url": "https://x.com/FT/status/2132739190248911311",
+          "timestamp": "2026-12-15T15:27:01.000+08:00",
           "interaction": 0
         },
         {
@@ -296,6 +366,14 @@
         {
           "handle": "dnystedt",
           "platform": "X",
+          "text": "Nvidia agreed earlier this year to let Amazon pay for GPUs up to 364 days after delivery, on deals worth 10s of billions of dollars, the FT reports, adding a separate agreement with Meta provides for 90 days. Both are far longer than Nvidia's usual terms, which call for payment soon after delivery. ",
+          "url": "https://x.com/dnystedt/status/2132724612152930483",
+          "timestamp": "2026-12-15T14:29:06.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
           "text": "ASE Technology has acquired more land for its advanced semiconductor packaging capacity build-out, a 20-year lease on a 56,000 sq. meter plot from the Southern Taiwan Science Park’s Kaohsiung campus, media report, citing ASE. The packaging giant raised its 2026 capex budget to US$11.5 billion from U",
           "url": "https://x.com/dnystedt/status/2132653893276565992",
           "timestamp": "2026-12-15T09:48:05.000+08:00",
@@ -304,25 +382,9 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Truist: \"While hyperscaler capex growth is expected to decelerate beginning in 2028, consensus estimates for 2027 and 2028 continue to be revised higher.\"  $META $GOOGL $AMZN $MSFT $SPCX",
-          "url": "https://x.com/pequityresearch/status/2132671991933288732",
-          "timestamp": "2026-12-15T11:00:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Ramp AI: Token Spending  Token spending is ticking up and breaking previous highs.   Per @arakharazian, Ramp AI Index through last week:  OpenAI: +9.4%  Anthropic: +1.4%  Google: +11.5%  Total: +4.5%  For OpenAI, most of this growth is because of 6.2 Sol. It doesn't include the last few days of 6.3 ",
-          "url": "https://x.com/pequityresearch/status/2132656892707262603",
-          "timestamp": "2026-12-15T10:00:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "$ORCL: \"CapEx for this investment cycle will peak over fiscal '27 and fiscal '28. We'll continue to grow our business after that peak, with the strong free cash flows generated by the business itself, alongside a focus on strengthening our balance sheet.\"",
-          "url": "https://x.com/pequityresearch/status/2132602990129533434",
-          "timestamp": "2026-12-15T06:25:49.000+08:00",
+          "text": "Google's development roadmap for next-generation Arm-based sever CPUs now shows Axion 3-LPU, distinct from existing Axion 3.   In a roadmap presented in a recent report by Samsung Securities based on data from market research firm Counterpoint Research, Samsung Electronics was named as a candidate f",
+          "url": "https://x.com/pequityresearch/status/2132732398131671460",
+          "timestamp": "2026-12-15T15:00:02.000+08:00",
           "interaction": 0
         }
       ]
@@ -331,7 +393,7 @@
       "cluster_id": "F",
       "label": "晶圓代工 / 先進製程",
       "own_count": 1,
-      "competitor_count": 6,
+      "competitor_count": 8,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -340,6 +402,14 @@
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.  The Japanese government previously pledged $7.5 Show more",
+          "url": "https://x.com/jukan05/status/2132733636118270397",
+          "timestamp": "2026-12-15T15:04:57.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "jukan05",
           "platform": "X",
@@ -354,6 +424,14 @@
           "text": "$TSM customers could miss their A16 tapeout dates even if the fab is ready. The risk I see is a delay in U.S. export approvals for the design tools engineers in Taiwan need to finish the chip layout.  Take two A16 chips manufactured at the same TSMC fab. Under a new U.S. rule, a Show more",
           "url": "https://x.com/statementdog/status/2132687096804503693",
           "timestamp": "2026-12-15T12:00:01.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan industrial property transactions surged 148% this year through Dec. 6 to NT$296.7 billion, as the AI boom saw companies scramble to buy factories and land to expand capacity, media report, citing Commercial Real Estate Services (CBRE) Taiwan. TSMC played a rare 2nd fiddle to ASE, as the chip ",
+          "url": "https://x.com/dnystedt/status/2132736431424524480",
+          "timestamp": "2026-12-15T15:16:04.000+08:00",
           "interaction": 0
         },
         {
@@ -394,11 +472,12 @@
       "cluster_id": "J",
       "label": "PCB / 載板 / 被動元件",
       "own_count": 0,
-      "competitor_count": 3,
+      "competitor_count": 4,
       "competitor_engagement": 0,
       "competitors_covering": [
         "statementdog",
-        "dnystedt"
+        "dnystedt",
+        "pequityresearch"
       ],
       "sample_posts": [
         {
@@ -424,6 +503,14 @@
           "url": "https://x.com/dnystedt/status/2132650597547696538",
           "timestamp": "2026-12-15T09:34:59.000+08:00",
           "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Unimicron pointed out that it has currently begun customized glass substrate development with two to three clients, focusing on optical communication and optical product integration, as well as large-size die packaging.  According to supply chain sources, Singapore-based Show more",
+          "url": "https://x.com/pequityresearch/status/2132717299886944751",
+          "timestamp": "2026-12-15T14:00:02.000+08:00",
+          "interaction": 0
         }
       ]
     },
@@ -431,32 +518,14 @@
       "cluster_id": "K",
       "label": "AI 模型 / 應用",
       "own_count": 0,
-      "competitor_count": 8,
+      "competitor_count": 5,
       "competitor_engagement": 0,
       "competitors_covering": [
-        "SemiAnalysis_",
         "jukan05",
         "tengyanAI",
-        "FT",
         "pequityresearch"
       ],
       "sample_posts": [
-        {
-          "handle": "SemiAnalysis_",
-          "platform": "X",
-          "text": "Great work by @AravSrinivas  and the team on the amazing Perplexity Slack AI coworker! We're now at over $6M in ARR on it 🚀  We love it, but we have one MAJOR piece of feedback: to unlock even more productivity and ARR, Perplexity needs to allow each Perplexity Teammate to have multiple true co-owne",
-          "url": "https://x.com/SemiAnalysis_/status/2132603479646761354",
-          "timestamp": "2026-12-15T06:27:46.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "SemiAnalysis_",
-          "platform": "X",
-          "text": "🚨🚨 ALERT🚨🚨 We heard feedback from major buyers of compute that there was room for improvement in keeping track of perf updates on InferenceX, and we’ve addressed it. Copy the following into your AI agent for a live newsfeed of major updates. Subscribe me to InferenceX news at Show more",
-          "url": "https://x.com/SemiAnalysis_/status/2132579348443955353",
-          "timestamp": "2026-12-15T04:51:52.000+08:00",
-          "interaction": 0
-        },
         {
           "handle": "jukan05",
           "platform": "X",
@@ -482,14 +551,6 @@
           "interaction": 0
         },
         {
-          "handle": "FT",
-          "platform": "X",
-          "text": "Oracle announces early completion of OpenAI data centre",
-          "url": "https://x.com/FT/status/2132590446429794487",
-          "timestamp": "2026-12-15T05:35:58.000+08:00",
-          "interaction": 0
-        },
-        {
           "handle": "pequityresearch",
           "platform": "X",
           "text": "Ramp AI: Token Spending  Token spending is ticking up and breaking previous highs.   Per @arakharazian, Ramp AI Index through last week:  OpenAI: +9.4%  Anthropic: +1.4%  Google: +11.5%  Total: +4.5%  For OpenAI, most of this growth is because of 6.2 Sol. It doesn't include the last few days of 6.3 ",
@@ -510,14 +571,94 @@
   ],
   "suggested_entry_points": [
     {
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 2,
+      "competitor_count": 8,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.  The Japanese government previously pledged $7.5 Show more",
+          "url": "https://x.com/jukan05/status/2132733636118270397",
+          "timestamp": "2026-12-15T15:04:57.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3.  Samsung Foundry’s second-generation 2nm process (SF2P) is reportedly being considered for the c",
+          "url": "https://x.com/jukan05/status/2132672139606294960",
+          "timestamp": "2026-12-15T11:00:35.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "I didn’t even ask, but Claude set it up so clicking on “Micron” takes me straight to its IR page lol. So handy!",
+          "url": "https://x.com/jukan05/status/2132669975605436863",
+          "timestamp": "2026-12-15T10:51:59.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Korean media report that SK hynix is sticking to its HBM-focused production strategy despite the surge in conventional DRAM prices.  HBM’s share of SK hynix’s total DRAM wafer starts rose from 29.2% in Q1 to 30.8% in Q2 and 31.4% in Q3 this year. What’s interesting is that even Show more",
+          "url": "https://x.com/jukan05/status/2132651566859764001",
+          "timestamp": "2026-12-15T09:38:50.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix proposes to work directly with customers to develop customized memory platforms tailored to their AI accelerator chips and workloads – moving beyond standardized, commodity memory chips, it said.   One key technique is manufacturing memory cells and peripheral circuits Show more",
+          "url": "https://x.com/dnystedt/status/2132724926960521663",
+          "timestamp": "2026-12-15T14:30:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Taiwanese media on memory pricing:  > Affected by weak demand for consumer electronics and the release of inventory by Chinese mainland distributors, analysts pointed out that the spot price of NAND Flash has fallen by about 40% since September, and contract prices are expected Show more",
+          "url": "https://x.com/pequityresearch/status/2132747489153634740",
+          "timestamp": "2026-12-15T16:00:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Google's development roadmap for next-generation Arm-based sever CPUs now shows Axion 3-LPU, distinct from existing Axion 3.   In a roadmap presented in a recent report by Samsung Securities based on data from market research firm Counterpoint Research, Samsung Electronics was named as a candidate f",
+          "url": "https://x.com/pequityresearch/status/2132732398131671460",
+          "timestamp": "2026-12-15T15:00:02.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Samsung Electronics will increase its investment in DRAM equipment by more than 50% this year, and speed up the construction of a megafab, which has brought several factories together in Pyeongtaek.   According to market research firm Omdia DRAM Tracker on the 15th, Samsung Show more",
+          "url": "https://x.com/pequityresearch/status/2132702191626666058",
+          "timestamp": "2026-12-15T13:00:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 0,
-      "competitor_count": 5,
+      "competitor_count": 7,
       "competitor_engagement": 0,
       "competitors_covering": [
         "SemiAnalysis_",
         "tengyanAI",
+        "FT",
+        "dnystedt",
         "pequityresearch"
       ],
       "sample_posts": [
@@ -538,65 +679,43 @@
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "FT",
           "platform": "X",
-          "text": "UBS on AI accelerator pricing:  \"AWS began offering Vera Rubin in December (here) at a ~60% gen-on-gen capacity block premium over Blackwell Ultra, vs. the 25% premium Blackwell Ultra commanded over Blackwell at launch. Despite the higher absolute pricing, Vera Rubin offers ~36% Show more",
-          "url": "https://x.com/pequityresearch/status/2132626698894020996",
-          "timestamp": "2026-12-15T08:00:01.000+08:00",
+          "text": "Exclusive: The chip giant signed a contract with Amazon that gave the retail company 364 days to pay for tens of billions of dollars of its AI chips. In a separate deal, Nvidia gave Meta 90 days to pay for its GPUs. mrf.lu/2lwrH",
+          "url": "https://x.com/FT/status/2132739190248911311",
+          "timestamp": "2026-12-15T15:27:01.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "FT",
           "platform": "X",
-          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
-          "url": "https://x.com/pequityresearch/status/2132601364182134809",
-          "timestamp": "2026-12-15T06:19:21.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Bank of Nvidia, Google, Broadcom 🤣",
-          "url": "https://x.com/pequityresearch/status/2132600885725339761",
-          "timestamp": "2026-12-15T06:17:27.000+08:00",
-          "interaction": 0
-        }
-      ]
-    },
-    {
-      "cluster_id": "C",
-      "label": "ASIC / 自研晶片",
-      "own_count": 0,
-      "competitor_count": 3,
-      "competitor_engagement": 0,
-      "competitors_covering": [
-        "statementdog",
-        "dnystedt",
-        "pequityresearch"
-      ],
-      "sample_posts": [
-        {
-          "handle": "statementdog",
-          "platform": "X",
-          "text": "Broadcom is moving closer to adopting glass substrates, but I still expect larger AI chip packages to consume more ABF substrate capacity over the next few years, even if chip shipments stay flat.  According to Korea's ETNews, TOPPAN's Broadcom-backed plant in Singapore is Show more",
-          "url": "https://x.com/statementdog/status/2132654877633609905",
-          "timestamp": "2026-12-15T09:52:00.000+08:00",
+          "text": "Nvidia tells Amazon it can delay chip payments for up to a year",
+          "url": "https://x.com/FT/status/2132710513389850725",
+          "timestamp": "2026-12-15T13:33:04.000+08:00",
           "interaction": 0
         },
         {
           "handle": "dnystedt",
           "platform": "X",
-          "text": "Three Taiwan chip design firms have set up shop in Fukuoka, Japan, about 100km north of TSMC’s Kumamoto fabs, and are gradually forming a cluster, said Chen Chung-hsi, chairman of CMSC, an ASIC design house from Taiwan. He said Japan’s deep semiconductor knowledge, veteran chip Show more",
-          "url": "https://x.com/dnystedt/status/2132650668389495274",
-          "timestamp": "2026-12-15T09:35:16.000+08:00",
+          "text": "SK Hynix proposes to work directly with customers to develop customized memory platforms tailored to their AI accelerator chips and workloads – moving beyond standardized, commodity memory chips, it said.   One key technique is manufacturing memory cells and peripheral circuits Show more",
+          "url": "https://x.com/dnystedt/status/2132724926960521663",
+          "timestamp": "2026-12-15T14:30:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia agreed earlier this year to let Amazon pay for GPUs up to 364 days after delivery, on deals worth 10s of billions of dollars, the FT reports, adding a separate agreement with Meta provides for 90 days. Both are far longer than Nvidia's usual terms, which call for payment soon after delivery. ",
+          "url": "https://x.com/dnystedt/status/2132724612152930483",
+          "timestamp": "2026-12-15T14:29:06.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Bank of Nvidia, Google, Broadcom 🤣",
-          "url": "https://x.com/pequityresearch/status/2132600885725339761",
-          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "text": "Nvidia has offered extended payment terms to some of its biggest customers to remain competitive and ease the financial burden of massive data center investments.  > Amazon was given 364 days to pay for deliveries in a contract signed earlier this year, while Meta was given 90 days.   Going to see A",
+          "url": "https://x.com/pequityresearch/status/2132720297535033773",
+          "timestamp": "2026-12-15T14:11:57.000+08:00",
           "interaction": 0
         }
       ]
@@ -605,7 +724,7 @@
       "cluster_id": "D",
       "label": "CSP / 資料中心",
       "own_count": 1,
-      "competitor_count": 13,
+      "competitor_count": 11,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -616,6 +735,14 @@
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "LG Innotek Discloses Capex Plans for Server and Networking ABF Substrates  ① FC-BGA Production Capacity Expansion in South Korea  - Investment amount: KRW 1.0492 trillion - Purpose: Expand production capacity for high-performance FC-BGA substrates for servers and networking Show more",
+          "url": "https://x.com/jukan05/status/2132750022567747659",
+          "timestamp": "2026-12-15T16:10:04.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "jukan05",
           "platform": "X",
@@ -635,9 +762,9 @@
         {
           "handle": "FT",
           "platform": "X",
-          "text": "Oracle announces early completion of OpenAI data centre",
-          "url": "https://x.com/FT/status/2132590446429794487",
-          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "text": "Exclusive: The chip giant signed a contract with Amazon that gave the retail company 364 days to pay for tens of billions of dollars of its AI chips. In a separate deal, Nvidia gave Meta 90 days to pay for its GPUs. mrf.lu/2lwrH",
+          "url": "https://x.com/FT/status/2132739190248911311",
+          "timestamp": "2026-12-15T15:27:01.000+08:00",
           "interaction": 0
         },
         {
@@ -651,6 +778,14 @@
         {
           "handle": "dnystedt",
           "platform": "X",
+          "text": "Nvidia agreed earlier this year to let Amazon pay for GPUs up to 364 days after delivery, on deals worth 10s of billions of dollars, the FT reports, adding a separate agreement with Meta provides for 90 days. Both are far longer than Nvidia's usual terms, which call for payment soon after delivery. ",
+          "url": "https://x.com/dnystedt/status/2132724612152930483",
+          "timestamp": "2026-12-15T14:29:06.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
           "text": "ASE Technology has acquired more land for its advanced semiconductor packaging capacity build-out, a 20-year lease on a 56,000 sq. meter plot from the Southern Taiwan Science Park’s Kaohsiung campus, media report, citing ASE. The packaging giant raised its 2026 capex budget to US$11.5 billion from U",
           "url": "https://x.com/dnystedt/status/2132653893276565992",
           "timestamp": "2026-12-15T09:48:05.000+08:00",
@@ -659,25 +794,9 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Truist: \"While hyperscaler capex growth is expected to decelerate beginning in 2028, consensus estimates for 2027 and 2028 continue to be revised higher.\"  $META $GOOGL $AMZN $MSFT $SPCX",
-          "url": "https://x.com/pequityresearch/status/2132671991933288732",
-          "timestamp": "2026-12-15T11:00:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Ramp AI: Token Spending  Token spending is ticking up and breaking previous highs.   Per @arakharazian, Ramp AI Index through last week:  OpenAI: +9.4%  Anthropic: +1.4%  Google: +11.5%  Total: +4.5%  For OpenAI, most of this growth is because of 6.2 Sol. It doesn't include the last few days of 6.3 ",
-          "url": "https://x.com/pequityresearch/status/2132656892707262603",
-          "timestamp": "2026-12-15T10:00:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "$ORCL: \"CapEx for this investment cycle will peak over fiscal '27 and fiscal '28. We'll continue to grow our business after that peak, with the strong free cash flows generated by the business itself, alongside a focus on strengthening our balance sheet.\"",
-          "url": "https://x.com/pequityresearch/status/2132602990129533434",
-          "timestamp": "2026-12-15T06:25:49.000+08:00",
+          "text": "Google's development roadmap for next-generation Arm-based sever CPUs now shows Axion 3-LPU, distinct from existing Axion 3.   In a roadmap presented in a recent report by Samsung Securities based on data from market research firm Counterpoint Research, Samsung Electronics was named as a candidate f",
+          "url": "https://x.com/pequityresearch/status/2132732398131671460",
+          "timestamp": "2026-12-15T15:00:02.000+08:00",
           "interaction": 0
         }
       ]
@@ -686,7 +805,7 @@
       "cluster_id": "F",
       "label": "晶圓代工 / 先進製程",
       "own_count": 1,
-      "competitor_count": 6,
+      "competitor_count": 8,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -695,6 +814,14 @@
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.  The Japanese government previously pledged $7.5 Show more",
+          "url": "https://x.com/jukan05/status/2132733636118270397",
+          "timestamp": "2026-12-15T15:04:57.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "jukan05",
           "platform": "X",
@@ -709,6 +836,14 @@
           "text": "$TSM customers could miss their A16 tapeout dates even if the fab is ready. The risk I see is a delay in U.S. export approvals for the design tools engineers in Taiwan need to finish the chip layout.  Take two A16 chips manufactured at the same TSMC fab. Under a new U.S. rule, a Show more",
           "url": "https://x.com/statementdog/status/2132687096804503693",
           "timestamp": "2026-12-15T12:00:01.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan industrial property transactions surged 148% this year through Dec. 6 to NT$296.7 billion, as the AI boom saw companies scramble to buy factories and land to expand capacity, media report, citing Commercial Real Estate Services (CBRE) Taiwan. TSMC played a rare 2nd fiddle to ASE, as the chip ",
+          "url": "https://x.com/dnystedt/status/2132736431424524480",
+          "timestamp": "2026-12-15T15:16:04.000+08:00",
           "interaction": 0
         },
         {
@@ -749,11 +884,12 @@
       "cluster_id": "J",
       "label": "PCB / 載板 / 被動元件",
       "own_count": 0,
-      "competitor_count": 3,
+      "competitor_count": 4,
       "competitor_engagement": 0,
       "competitors_covering": [
         "statementdog",
-        "dnystedt"
+        "dnystedt",
+        "pequityresearch"
       ],
       "sample_posts": [
         {
@@ -779,14 +915,22 @@
           "url": "https://x.com/dnystedt/status/2132650597547696538",
           "timestamp": "2026-12-15T09:34:59.000+08:00",
           "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Unimicron pointed out that it has currently begun customized glass substrate development with two to three clients, focusing on optical communication and optical product integration, as well as large-size die packaging.  According to supply chain sources, Singapore-based Show more",
+          "url": "https://x.com/pequityresearch/status/2132717299886944751",
+          "timestamp": "2026-12-15T14:00:02.000+08:00",
+          "interaction": 0
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-15T04:34:28+08:00",
-    "end_utc": "2026-12-15T12:34:28+08:00",
-    "start_tw": "Dec 15, 04:34",
-    "end_tw": "Dec 15, 12:34"
+    "start_utc": "2026-12-15T08:17:19+08:00",
+    "end_utc": "2026-12-15T16:17:19+08:00",
+    "start_tw": "Dec 15, 08:17",
+    "end_tw": "Dec 15, 16:17"
   }
 }
