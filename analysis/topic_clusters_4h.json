@@ -3,33 +3,25 @@
     {
       "id": "D",
       "label": "CSP / 資料中心",
-      "size": 6,
+      "size": 7,
       "accounts": {
-        "pequityresearch": 2,
-        "technewsinside": 2,
-        "ctee.fans": 2
+        "FT": 1,
+        "pequityresearch": 6
       },
       "engagement_by_account": {
-        "pequityresearch": 119,
-        "technewsinside": 14,
-        "ctee.fans": 29
+        "FT": 0,
+        "pequityresearch": 0
       }
     },
     {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 4,
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 3,
       "accounts": {
-        "dnystedt": 1,
-        "pequityresearch": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1
+        "pequityresearch": 3
       },
       "engagement_by_account": {
-        "dnystedt": 39,
-        "pequityresearch": 51,
-        "technewsinside": 32,
-        "ctee.fans": 12
+        "pequityresearch": 0
       }
     },
     {
@@ -37,178 +29,340 @@
       "label": "AI 模型 / 應用",
       "size": 3,
       "accounts": {
-        "aleabitoreddit": 1,
-        "technewsinside": 2
+        "SemiAnalysis_": 2,
+        "FT": 1
       },
       "engagement_by_account": {
-        "aleabitoreddit": 206,
-        "technewsinside": 32
+        "SemiAnalysis_": 0,
+        "FT": 0
       }
     },
     {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 2,
+      "size": 1,
       "accounts": {
-        "dnystedt": 1,
-        "technewsinside": 1
+        "tengyanAI": 1
       },
       "engagement_by_account": {
-        "dnystedt": 20,
-        "technewsinside": 8
+        "tengyanAI": 0
       }
     },
     {
-      "id": "M",
-      "label": "台股市場",
-      "size": 2,
-      "accounts": {
-        "ctee.fans": 2
-      },
-      "engagement_by_account": {
-        "ctee.fans": 49
-      }
-    },
-    {
-      "id": "N",
-      "label": "地緣政治 / 政策",
-      "size": 2,
-      "accounts": {
-        "ctee.fans": 2
-      },
-      "engagement_by_account": {
-        "ctee.fans": 63
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
+      "id": "C",
+      "label": "ASIC / 自研晶片",
       "size": 1,
       "accounts": {
         "pequityresearch": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 68
+        "pequityresearch": 0
       }
     },
     {
-      "id": "J",
-      "label": "PCB / 載板 / 被動元件",
+      "id": "M",
+      "label": "台股市場",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 8
-      }
-    },
-    {
-      "id": "O",
-      "label": "邊緣 AI / 新終端",
-      "size": 1,
-      "accounts": {
-        "technewsinside": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 8
-      }
-    },
-    {
-      "id": "Q",
-      "label": "機器人 / Robotics",
-      "size": 1,
-      "accounts": {
-        "aleabitoreddit": 1
-      },
-      "engagement_by_account": {
-        "aleabitoreddit": 206
+        "ctee.fans": 7
       }
     }
   ],
   "gaps": [
     {
-      "cluster_id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "own_count": 1,
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
       "competitor_count": 3,
-      "competitor_engagement": 102,
+      "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
-        "pequityresearch",
-        "ctee.fans"
+        "pequityresearch"
       ],
       "sample_posts": [
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Jeff Pu of GF Securities on CPU orders:  > Meta is adding >1 million 2027E CPU orders, mainly Intel.   > Muse users accelerating to 35 million on December 8th, and retention improved to 32.1%.  > Modest trim to Microsoft 2027E CPU forecast.  > Top-4 CSP general server shipments Show more",
-          "url": "https://x.com/pequityresearch/status/2132354991583011040",
-          "timestamp": "2026-12-14T14:00:21.000+08:00",
-          "interaction": 51
+          "text": "UBS on AI accelerator pricing:  \"AWS began offering Vera Rubin in December (here) at a ~60% gen-on-gen capacity block premium over Blackwell Ultra, vs. the 25% premium Blackwell Ultra commanded over Blackwell at launch. Despite the higher absolute pricing, Vera Rubin offers ~36% Show more",
+          "url": "https://x.com/pequityresearch/status/2132626698894020996",
+          "timestamp": "2026-12-15T08:00:01.000+08:00",
+          "interaction": 0
         },
         {
-          "handle": "dnystedt",
+          "handle": "pequityresearch",
           "platform": "X",
-          "text": "TSMC has “expressed clear interest” in moving into the newest expansion to the Longtan Science Park, said NSTC Minister Wu Cheng-wen, media report. The 3rd expansion totals 104.65-hectares of land earmarked for the semiconductor industry and seen requiring 645MW of power once Show more",
-          "url": "https://x.com/dnystedt/status/2132362586956210557",
-          "timestamp": "2026-12-14T14:30:32.000+08:00",
-          "interaction": 39
+          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
+          "url": "https://x.com/pequityresearch/status/2132601364182134809",
+          "timestamp": "2026-12-15T06:19:21.000+08:00",
+          "interaction": 0
         },
         {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "台積電創辦人張忠謀日前接受外媒採訪時稱台灣有缺電問題，對此立法院教文會今（14）日也安排國科會、經濟部、台電專案報告。…… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02ubgstBaEJFkracMvUWdm6AVvcwHSoEjKsnutDdQae94yHVdRCLMqLHi2TSYBBU4pl?__cft__[0]=AZhhzectujYpiDdHa9-fl8SHnP7bWrnfupB_ootUd5xWnAG71Z56EUy_H6NK0rRw1avnL0ZpnIqtt27MPPz7PiYdAWELQhfkI5DtsSXHYijCrr4lOZNacvRLxR_DhOpOBy-RNi1IgM_X35YNNRzFKS_9DDkqpq4tj6fMD9y0BxBFQdjjyIrKCt8TodA",
-          "timestamp": "2026-12-14T08:56:09.693522+00:00",
-          "interaction": 12
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Bank of Nvidia, Google, Broadcom 🤣",
+          "url": "https://x.com/pequityresearch/status/2132600885725339761",
+          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "D",
+      "label": "CSP / 資料中心",
+      "own_count": 0,
+      "competitor_count": 7,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "FT",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "FT",
+          "platform": "X",
+          "text": "Oracle announces early completion of OpenAI data centre",
+          "url": "https://x.com/FT/status/2132590446429794487",
+          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"CapEx for this investment cycle will peak over fiscal '27 and fiscal '28. We'll continue to grow our business after that peak, with the strong free cash flows generated by the business itself, alongside a focus on strengthening our balance sheet.\"",
+          "url": "https://x.com/pequityresearch/status/2132602990129533434",
+          "timestamp": "2026-12-15T06:25:49.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
+          "url": "https://x.com/pequityresearch/status/2132601364182134809",
+          "timestamp": "2026-12-15T06:19:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Bank of Nvidia, Google, Broadcom 🤣",
+          "url": "https://x.com/pequityresearch/status/2132600885725339761",
+          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"We continue to expect $90 to $95 billion of CapEx in fiscal '27, approximately $70 billion in net cash outlay for CapEx.\"",
+          "url": "https://x.com/pequityresearch/status/2132598922858160222",
+          "timestamp": "2026-12-15T06:09:39.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Oracle's RPO fell to $638 billion in Q2, from $664 billion in Q1. -$26 billion QoQ.   New China rules resulting in some bookings being taken off.   $ORCL",
+          "url": "https://x.com/pequityresearch/status/2132586730809098717",
+          "timestamp": "2026-12-15T05:21:12.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Oracle $ORCL has reported a beat:",
+          "url": "https://x.com/pequityresearch/status/2132584539218149658",
+          "timestamp": "2026-12-15T05:12:30.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "SemiAnalysis_",
+        "FT"
+      ],
+      "sample_posts": [
+        {
+          "handle": "SemiAnalysis_",
+          "platform": "X",
+          "text": "Great work by @AravSrinivas  and the team on the amazing Perplexity Slack AI coworker! We're now at over $6M in ARR on it 🚀  We love it, but we have one MAJOR piece of feedback: to unlock even more productivity and ARR, Perplexity needs to allow each Perplexity Teammate to have multiple true co-owne",
+          "url": "https://x.com/SemiAnalysis_/status/2132603479646761354",
+          "timestamp": "2026-12-15T06:27:46.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "SemiAnalysis_",
+          "platform": "X",
+          "text": "🚨🚨 ALERT🚨🚨 We heard feedback from major buyers of compute that there was room for improvement in keeping track of perf updates on InferenceX, and we’ve addressed it. Copy the following into your AI agent for a live newsfeed of major updates. Subscribe me to InferenceX news at Show more",
+          "url": "https://x.com/SemiAnalysis_/status/2132579348443955353",
+          "timestamp": "2026-12-15T04:51:52.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "FT",
+          "platform": "X",
+          "text": "Oracle announces early completion of OpenAI data centre",
+          "url": "https://x.com/FT/status/2132590446429794487",
+          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "interaction": 0
         }
       ]
     }
   ],
   "suggested_entry_points": [
     {
-      "cluster_id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "own_count": 1,
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
       "competitor_count": 3,
-      "competitor_engagement": 102,
+      "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
-        "pequityresearch",
-        "ctee.fans"
+        "pequityresearch"
       ],
       "sample_posts": [
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Jeff Pu of GF Securities on CPU orders:  > Meta is adding >1 million 2027E CPU orders, mainly Intel.   > Muse users accelerating to 35 million on December 8th, and retention improved to 32.1%.  > Modest trim to Microsoft 2027E CPU forecast.  > Top-4 CSP general server shipments Show more",
-          "url": "https://x.com/pequityresearch/status/2132354991583011040",
-          "timestamp": "2026-12-14T14:00:21.000+08:00",
-          "interaction": 51
+          "text": "UBS on AI accelerator pricing:  \"AWS began offering Vera Rubin in December (here) at a ~60% gen-on-gen capacity block premium over Blackwell Ultra, vs. the 25% premium Blackwell Ultra commanded over Blackwell at launch. Despite the higher absolute pricing, Vera Rubin offers ~36% Show more",
+          "url": "https://x.com/pequityresearch/status/2132626698894020996",
+          "timestamp": "2026-12-15T08:00:01.000+08:00",
+          "interaction": 0
         },
         {
-          "handle": "dnystedt",
+          "handle": "pequityresearch",
           "platform": "X",
-          "text": "TSMC has “expressed clear interest” in moving into the newest expansion to the Longtan Science Park, said NSTC Minister Wu Cheng-wen, media report. The 3rd expansion totals 104.65-hectares of land earmarked for the semiconductor industry and seen requiring 645MW of power once Show more",
-          "url": "https://x.com/dnystedt/status/2132362586956210557",
-          "timestamp": "2026-12-14T14:30:32.000+08:00",
-          "interaction": 39
+          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
+          "url": "https://x.com/pequityresearch/status/2132601364182134809",
+          "timestamp": "2026-12-15T06:19:21.000+08:00",
+          "interaction": 0
         },
         {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "台積電創辦人張忠謀日前接受外媒採訪時稱台灣有缺電問題，對此立法院教文會今（14）日也安排國科會、經濟部、台電專案報告。…… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02ubgstBaEJFkracMvUWdm6AVvcwHSoEjKsnutDdQae94yHVdRCLMqLHi2TSYBBU4pl?__cft__[0]=AZhhzectujYpiDdHa9-fl8SHnP7bWrnfupB_ootUd5xWnAG71Z56EUy_H6NK0rRw1avnL0ZpnIqtt27MPPz7PiYdAWELQhfkI5DtsSXHYijCrr4lOZNacvRLxR_DhOpOBy-RNi1IgM_X35YNNRzFKS_9DDkqpq4tj6fMD9y0BxBFQdjjyIrKCt8TodA",
-          "timestamp": "2026-12-14T08:56:09.693522+00:00",
-          "interaction": 12
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Bank of Nvidia, Google, Broadcom 🤣",
+          "url": "https://x.com/pequityresearch/status/2132600885725339761",
+          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "D",
+      "label": "CSP / 資料中心",
+      "own_count": 0,
+      "competitor_count": 7,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "FT",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "FT",
+          "platform": "X",
+          "text": "Oracle announces early completion of OpenAI data centre",
+          "url": "https://x.com/FT/status/2132590446429794487",
+          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"CapEx for this investment cycle will peak over fiscal '27 and fiscal '28. We'll continue to grow our business after that peak, with the strong free cash flows generated by the business itself, alongside a focus on strengthening our balance sheet.\"",
+          "url": "https://x.com/pequityresearch/status/2132602990129533434",
+          "timestamp": "2026-12-15T06:25:49.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"3 years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was payin",
+          "url": "https://x.com/pequityresearch/status/2132601364182134809",
+          "timestamp": "2026-12-15T06:19:21.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Bank of Nvidia, Google, Broadcom 🤣",
+          "url": "https://x.com/pequityresearch/status/2132600885725339761",
+          "timestamp": "2026-12-15T06:17:27.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "$ORCL: \"We continue to expect $90 to $95 billion of CapEx in fiscal '27, approximately $70 billion in net cash outlay for CapEx.\"",
+          "url": "https://x.com/pequityresearch/status/2132598922858160222",
+          "timestamp": "2026-12-15T06:09:39.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Oracle's RPO fell to $638 billion in Q2, from $664 billion in Q1. -$26 billion QoQ.   New China rules resulting in some bookings being taken off.   $ORCL",
+          "url": "https://x.com/pequityresearch/status/2132586730809098717",
+          "timestamp": "2026-12-15T05:21:12.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Oracle $ORCL has reported a beat:",
+          "url": "https://x.com/pequityresearch/status/2132584539218149658",
+          "timestamp": "2026-12-15T05:12:30.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "SemiAnalysis_",
+        "FT"
+      ],
+      "sample_posts": [
+        {
+          "handle": "SemiAnalysis_",
+          "platform": "X",
+          "text": "Great work by @AravSrinivas  and the team on the amazing Perplexity Slack AI coworker! We're now at over $6M in ARR on it 🚀  We love it, but we have one MAJOR piece of feedback: to unlock even more productivity and ARR, Perplexity needs to allow each Perplexity Teammate to have multiple true co-owne",
+          "url": "https://x.com/SemiAnalysis_/status/2132603479646761354",
+          "timestamp": "2026-12-15T06:27:46.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "SemiAnalysis_",
+          "platform": "X",
+          "text": "🚨🚨 ALERT🚨🚨 We heard feedback from major buyers of compute that there was room for improvement in keeping track of perf updates on InferenceX, and we’ve addressed it. Copy the following into your AI agent for a live newsfeed of major updates. Subscribe me to InferenceX news at Show more",
+          "url": "https://x.com/SemiAnalysis_/status/2132579348443955353",
+          "timestamp": "2026-12-15T04:51:52.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "FT",
+          "platform": "X",
+          "text": "Oracle announces early completion of OpenAI data centre",
+          "url": "https://x.com/FT/status/2132590446429794487",
+          "timestamp": "2026-12-15T05:35:58.000+08:00",
+          "interaction": 0
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-14T04:56:09.693522+00:00",
-    "end_utc": "2026-12-14T08:56:09.693522+00:00",
-    "start_tw": "Dec 14, 12:56",
-    "end_tw": "Dec 14, 16:56"
+    "start_utc": "2026-12-14T20:33:41.993758+00:00",
+    "end_utc": "2026-12-15T00:33:41.993758+00:00",
+    "start_tw": "Dec 15, 04:33",
+    "end_tw": "Dec 15, 08:33"
   }
 }
