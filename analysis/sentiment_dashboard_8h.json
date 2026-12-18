@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T12:05:54+08:00",
+  "generated_at": "2026-12-18T04:42:22.083752+00:00",
   "time_range": "8h",
   "window": {
-    "start_utc": "2026-12-18T04:05:54+08:00",
-    "end_utc": "2026-12-18T12:05:54+08:00",
-    "start_tw": "Dec 18, 04:05",
-    "end_tw": "Dec 18, 12:05"
+    "start_utc": "2026-12-17T20:42:22.083752+00:00",
+    "end_utc": "2026-12-18T04:42:22.083752+00:00",
+    "start_tw": "Dec 18, 04:42",
+    "end_tw": "Dec 18, 12:42"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 115,
+      "total_posts": 149,
       "sentiment_counts": {
-        "positive": 40,
-        "negative": 40,
-        "neutral": 35
+        "positive": 51,
+        "negative": 47,
+        "neutral": 51
       },
       "sentiment_share": {
-        "positive": 0.348,
-        "negative": 0.348,
-        "neutral": 0.304
+        "positive": 0.342,
+        "negative": 0.315,
+        "neutral": 0.342
       },
       "top_terms": [
         "更多",
@@ -27,31 +27,33 @@
         "看更",
         "查看更",
         "看更多",
+        "micron",
         "升息",
+        "demand",
         "輝達",
-        "台股",
-        "mrf",
-        "晶片"
+        "台股"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 16,
-        "label": "輝達",
-        "heat": 76.7,
-        "volume": 2,
-        "engagement": 158,
+        "topic_id": 7,
+        "label": "輝達 / anthropic",
+        "heat": 90.0,
+        "volume": 3,
+        "engagement": 179,
         "entities": [
           "輝達",
-          "伺服器",
-          "日東"
+          "高盛",
+          "阿波羅",
+          "黑石",
+          "伺服器"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 5,
         "label": "台股 / 逐洞賽",
-        "heat": 75.8,
+        "heat": 72.8,
         "volume": 4,
         "engagement": 51,
         "entities": [
@@ -64,9 +66,51 @@
         "is_catchall": false
       },
       {
+        "topic_id": 4,
+        "label": "nvidia / demand / huang / ceo",
+        "heat": 52.2,
+        "volume": 4,
+        "engagement": 5,
+        "entities": [
+          "鴻海",
+          "鴻佰",
+          "新竹",
+          "湖口",
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
         "topic_id": 6,
+        "label": "micron / memory / demand / revenue",
+        "heat": 50.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "hbm / mu / customer / sold",
+        "heat": 50.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 20,
+        "label": "scas / mu / customers / agreements",
+        "heat": 50.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
         "label": "ky",
-        "heat": 46.5,
+        "heat": 45.0,
         "volume": 3,
         "engagement": 41,
         "entities": [
@@ -79,9 +123,9 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
+        "topic_id": 15,
         "label": "中央銀行",
-        "heat": 45.2,
+        "heat": 43.9,
         "volume": 3,
         "engagement": 37,
         "entities": [
@@ -92,67 +136,22 @@
         "is_catchall": false
       },
       {
-        "topic_id": 7,
-        "label": "anthropic / 輝達",
-        "heat": 30.9,
+        "topic_id": 14,
+        "label": "dram / gb / hbm / robot",
+        "heat": 43.5,
         "volume": 2,
-        "engagement": 68,
+        "engagement": 101,
         "entities": [
-          "輝達",
-          "高盛",
-          "阿波羅",
-          "黑石",
-          "今年夏天"
+          "南亞科",
+          "華邦電"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "nvidia / huang / lu / mrf",
-        "heat": 28.6,
+        "topic_id": 23,
+        "label": "micron / reach / calendar / mu",
+        "heat": 42.6,
         "volume": 3,
-        "engagement": 5,
-        "entities": [
-          "鴻海",
-          "鴻佰",
-          "新竹",
-          "湖口",
-          "輝達"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 12,
-        "label": "micron / demand / memory / consumer",
-        "heat": 23.3,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 0,
-        "label": "trump / lu / mrf",
-        "heat": 23.3,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 17,
-        "label": "block / laundering / failed / lu",
-        "heat": 23.3,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 3,
-        "label": "micron / demand",
-        "heat": 19.7,
-        "volume": 2,
         "engagement": 32,
         "entities": [
           "美光"
@@ -160,18 +159,45 @@
         "is_catchall": false
       },
       {
-        "topic_id": 11,
-        "label": "gpt / frontier",
-        "heat": 18.5,
+        "topic_id": 17,
+        "label": "targeting / delivery / amazon / lu",
+        "heat": 23.3,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "laundering / block / failed / lu",
+        "heat": 23.3,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 22,
+        "label": "server / nvidia / dram / increased",
+        "heat": 23.3,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "gpt / vs / frontier",
+        "heat": 17.7,
         "volume": 2,
         "engagement": 28,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 13,
+        "topic_id": 16,
         "label": "德州 / 台積電 / terafab",
-        "heat": 18.5,
+        "heat": 17.7,
         "volume": 2,
         "engagement": 28,
         "entities": [
@@ -184,9 +210,9 @@
         "is_catchall": false
       },
       {
-        "topic_id": 9,
+        "topic_id": 8,
         "label": "資料中心 / anthropic",
-        "heat": 17.4,
+        "heat": 16.8,
         "volume": 2,
         "engagement": 23,
         "entities": [
@@ -199,9 +225,9 @@
         "is_catchall": false
       },
       {
-        "topic_id": 15,
-        "label": "美國商務部長盧特尼克 / howard / lutnick / huang",
-        "heat": 17.4,
+        "topic_id": 9,
+        "label": "lutnick / 美國商務部長盧特尼克 / howard / huang",
+        "heat": 16.8,
         "volume": 2,
         "engagement": 23,
         "entities": [
@@ -214,32 +240,18 @@
         "is_catchall": false
       },
       {
-        "topic_id": 14,
+        "topic_id": 2,
         "label": "貨幣緊縮 / 信用鬆綁",
-        "heat": 16.7,
+        "heat": 16.2,
         "volume": 2,
         "engagement": 20,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 21,
-        "label": "terafab",
-        "heat": 15.6,
-        "volume": 1,
-        "engagement": 90,
-        "entities": [
-          "台積電",
-          "德州",
-          "比鄰",
-          "馬斯克"
-        ],
-        "is_catchall": false
-      },
-      {
         "topic_id": 18,
         "label": "google / lu / mrf",
-        "heat": 15.2,
+        "heat": 14.8,
         "volume": 2,
         "engagement": 14,
         "entities": [
@@ -250,9 +262,9 @@
         "is_catchall": false
       },
       {
-        "topic_id": 20,
+        "topic_id": 24,
         "label": "旗下 / 輝達",
-        "heat": 15.0,
+        "heat": 14.5,
         "volume": 2,
         "engagement": 13,
         "entities": [
@@ -263,8 +275,17 @@
         "is_catchall": false
       },
       {
+        "topic_id": 27,
+        "label": "usage",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
         "topic_id": 19,
-        "label": "micron / memory / revenue / eps",
+        "label": "est / adj / yoy / micron",
         "heat": 10.0,
         "volume": 2,
         "engagement": 0,
@@ -272,7 +293,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 10,
+        "topic_id": 0,
         "label": "japan / lu / mrf",
         "heat": 10.0,
         "volume": 2,
@@ -281,8 +302,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "delivery / lu / mrf",
+        "topic_id": 26,
+        "label": "trump / allegedly / operating / lu",
         "heat": 10.0,
         "volume": 2,
         "engagement": 0,
@@ -290,7 +311,34 @@
         "is_catchall": false
       },
       {
-        "topic_id": 22,
+        "topic_id": 13,
+        "label": "packaging / nt / firm / custom",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 25,
+        "label": "remaining / approximately / fiscal / mu",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 21,
+        "label": "nand / dram / tight / demand",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 28,
         "label": "frontier",
         "heat": 10.0,
         "volume": 1,
@@ -303,16 +351,16 @@
       },
       {
         "topic_id": 1,
-        "label": "其他（未分群，65 篇）",
+        "label": "其他（未分群，79 篇）",
         "heat": 10.0,
-        "volume": 65,
-        "engagement": 9760,
+        "volume": 79,
+        "engagement": 9989,
         "entities": [
           "美國",
           "輝達",
           "台灣",
           "歐洲",
-          "英國"
+          "德州"
         ],
         "is_catchall": true
       }
@@ -381,43 +429,31 @@
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-18T04:05:54.000002+08:00",
-        "bucket_end": "2026-12-18T04:40:11.142859+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
+        "bucket_start": "2026-12-17T20:42:22.083754+00:00",
+        "bucket_end": "2026-12-17T21:16:39.226611+00:00",
+        "positive": 2,
+        "neutral": 3,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 16.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-18T04:40:11.142859+08:00",
-        "bucket_end": "2026-12-18T05:14:28.285716+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 2,
+        "post_count": 7,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 17,
-            "label": "block / laundering / failed / lu",
+            "topic_id": 10,
+            "label": "laundering / block / failed / lu",
             "count": 1
           },
           {
             "topic_id": 18,
             "label": "google / lu / mrf",
+            "count": 1
+          },
+          {
+            "topic_id": 19,
+            "label": "est / adj / yoy / micron",
             "count": 1
           }
         ],
@@ -437,35 +473,35 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -12.5,
+        "net_sentiment_smoothed": 13.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T05:14:28.285716+08:00",
-        "bucket_end": "2026-12-18T05:48:45.428573+08:00",
-        "positive": 3,
-        "neutral": 0,
-        "negative": 1,
+        "bucket_start": "2026-12-17T21:16:39.226611+00:00",
+        "bucket_end": "2026-12-17T21:50:56.369468+00:00",
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 50.0,
-        "post_count": 4,
+        "net_sentiment": 40.0,
+        "post_count": 10,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 11,
-            "label": "gpt / frontier",
-            "count": 1
+            "topic_id": 20,
+            "label": "scas / mu / customers / agreements",
+            "count": 2
           },
           {
-            "topic_id": 19,
-            "label": "micron / memory / revenue / eps",
-            "count": 1
+            "topic_id": 3,
+            "label": "hbm / mu / customer / sold",
+            "count": 2
           },
           {
-            "topic_id": 8,
-            "label": "delivery / lu / mrf",
+            "topic_id": 12,
+            "label": "gpt / vs / frontier",
             "count": 1
           }
         ],
@@ -485,25 +521,35 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -11.1,
+        "net_sentiment_smoothed": 7.9,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T05:48:45.428573+08:00",
-        "bucket_end": "2026-12-18T06:23:02.571430+08:00",
-        "positive": 0,
-        "neutral": 0,
+        "bucket_start": "2026-12-17T21:50:56.369468+00:00",
+        "bucket_end": "2026-12-17T22:25:13.512325+00:00",
+        "positive": 1,
+        "neutral": 5,
         "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": -100.0,
-        "post_count": 1,
+        "net_sentiment": 0.0,
+        "post_count": 7,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 17,
-            "label": "block / laundering / failed / lu",
+            "topic_id": 20,
+            "label": "scas / mu / customers / agreements",
+            "count": 2
+          },
+          {
+            "topic_id": 10,
+            "label": "laundering / block / failed / lu",
+            "count": 1
+          },
+          {
+            "topic_id": 3,
+            "label": "hbm / mu / customer / sold",
             "count": 1
           }
         ],
@@ -514,37 +560,44 @@
             "text": "The US justice department said Block 'wilfully failed' to maintain an effective anti-money laundering programme, failing to prevent transactions on Cash App that financed offences including child expl",
             "url": "https://x.com/FT/status/2133688708691824981",
             "interaction": 0
+          },
+          {
+            "handle": "HyperTechInvest",
+            "platform": "X",
+            "text": "image",
+            "url": "https://x.com/HyperTechInvest/status/2133688066074456385",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -31.1,
+        "net_sentiment_smoothed": -3.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T06:23:02.571430+08:00",
-        "bucket_end": "2026-12-18T06:57:19.714287+08:00",
+        "bucket_start": "2026-12-17T22:25:13.512325+00:00",
+        "bucket_end": "2026-12-17T22:59:30.655182+00:00",
         "positive": 9,
         "neutral": 15,
-        "negative": 11,
+        "negative": 12,
         "positive_engagement": 102,
         "neutral_engagement": 923,
         "negative_engagement": 490,
-        "net_sentiment": -5.7,
-        "post_count": 35,
+        "net_sentiment": -8.3,
+        "post_count": 36,
         "engagement": 1515,
         "top_topics": [
           {
-            "topic_id": 20,
+            "topic_id": 24,
             "label": "旗下 / 輝達",
             "count": 2
           },
           {
-            "topic_id": 9,
+            "topic_id": 8,
             "label": "資料中心 / anthropic",
             "count": 2
           },
           {
             "topic_id": 7,
-            "label": "anthropic / 輝達",
+            "label": "輝達 / anthropic",
             "count": 2
           }
         ],
@@ -564,25 +617,30 @@
             "interaction": 295
           }
         ],
-        "net_sentiment_smoothed": -17.8,
+        "net_sentiment_smoothed": 6.3,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-18T06:57:19.714287+08:00",
-        "bucket_end": "2026-12-18T07:31:36.857144+08:00",
+        "bucket_start": "2026-12-17T22:59:30.655182+00:00",
+        "bucket_end": "2026-12-17T23:33:47.798039+00:00",
         "positive": 0,
-        "neutral": 0,
+        "neutral": 1,
         "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": -100.0,
-        "post_count": 1,
+        "net_sentiment": -50.0,
+        "post_count": 2,
         "engagement": 0,
         "top_topics": [
           {
             "topic_id": 4,
-            "label": "nvidia / huang / lu / mrf",
+            "label": "nvidia / demand / huang / ceo",
+            "count": 1
+          },
+          {
+            "topic_id": 22,
+            "label": "server / nvidia / dram / increased",
             "count": 1
           }
         ],
@@ -593,32 +651,44 @@
             "text": "The US commerce secretary was hauled before senators to explain failures to stop Nvidia's chips from being diverted to US adversaries. mrf.lu/G2G4T",
             "url": "https://x.com/FT/status/2133704812562629081",
             "interaction": 0
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Server DRAM spot and contract pricing update:",
+            "url": "https://x.com/pequityresearch/status/2133698766641455128",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -27.8,
+        "net_sentiment_smoothed": 3.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T07:31:36.857144+08:00",
-        "bucket_end": "2026-12-18T08:05:54.000001+08:00",
+        "bucket_start": "2026-12-17T23:33:47.798039+00:00",
+        "bucket_end": "2026-12-18T00:08:04.940896+00:00",
         "positive": 2,
-        "neutral": 1,
+        "neutral": 2,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 66.7,
-        "post_count": 3,
+        "net_sentiment": 50.0,
+        "post_count": 4,
         "engagement": 0,
         "top_topics": [
           {
             "topic_id": 4,
-            "label": "nvidia / huang / lu / mrf",
+            "label": "nvidia / demand / huang / ceo",
             "count": 1
           },
           {
-            "topic_id": 12,
-            "label": "micron / demand / memory / consumer",
+            "topic_id": 27,
+            "label": "usage",
+            "count": 1
+          },
+          {
+            "topic_id": 6,
+            "label": "micron / memory / demand / revenue",
             "count": 1
           }
         ],
@@ -638,22 +708,33 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -27.8,
+        "net_sentiment_smoothed": -1.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T08:05:54.000001+08:00",
-        "bucket_end": "2026-12-18T08:40:11.142858+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-18T00:08:04.940896+00:00",
+        "bucket_end": "2026-12-18T00:42:22.083753+00:00",
+        "positive": 2,
         "neutral": 1,
-        "negative": 0,
+        "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 1,
+        "net_sentiment": 25.0,
+        "post_count": 4,
         "engagement": 0,
-        "top_topics": [],
+        "top_topics": [
+          {
+            "topic_id": 13,
+            "label": "packaging / nt / firm / custom",
+            "count": 1
+          },
+          {
+            "topic_id": 22,
+            "label": "server / nvidia / dram / increased",
+            "count": 1
+          }
+        ],
         "top_posts": [
           {
             "handle": "QQ_Timmy",
@@ -661,27 +742,44 @@
             "text": "image",
             "url": "https://x.com/QQ_Timmy/status/2133720507539403090",
             "interaction": 0
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "Chip packaging firm Sigurd Micro plans to spend NT$6.92 billion on capex in 2027, to upgrade and expand facilities, lower than NT$8.8 billion for 2026, media report, adding capacity expansion is focus",
+            "url": "https://x.com/dnystedt/status/2133721475026944057",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -30.7,
+        "net_sentiment_smoothed": -4.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T08:40:11.142858+08:00",
-        "bucket_end": "2026-12-18T09:14:28.285715+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 1,
+        "bucket_start": "2026-12-18T00:42:22.083753+00:00",
+        "bucket_end": "2026-12-18T01:16:39.226610+00:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": -100.0,
-        "post_count": 1,
+        "net_sentiment": -25.0,
+        "post_count": 4,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "trump / lu / mrf",
+            "topic_id": 13,
+            "label": "packaging / nt / firm / custom",
+            "count": 1
+          },
+          {
+            "topic_id": 4,
+            "label": "nvidia / demand / huang / ceo",
+            "count": 1
+          },
+          {
+            "topic_id": 22,
+            "label": "server / nvidia / dram / increased",
             "count": 1
           }
         ],
@@ -692,14 +790,21 @@
             "text": "Labour, Tory and crossbench peers have warned that the plan to replace the Lords with a ‘senate of the nations and regions’ is unworkable, while King Charles signalled concerns about the proposal in a",
             "url": "https://x.com/FT/status/2133730092400496795",
             "interaction": 0
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "MediaTek held a topping out ceremony for a new NT$9 billion R&D facility in Hsinchu, Taiwan for work on custom ASIC data center chips and key technologies 448G SerDes, 3.5D packaging, and CPO (co-pack",
+            "url": "https://x.com/dnystedt/status/2133728788186120302",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -10.7,
+        "net_sentiment_smoothed": 6.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T09:14:28.285715+08:00",
-        "bucket_end": "2026-12-18T09:48:45.428572+08:00",
+        "bucket_start": "2026-12-18T01:16:39.226610+00:00",
+        "bucket_end": "2026-12-18T01:50:56.369467+00:00",
         "positive": 2,
         "neutral": 4,
         "negative": 4,
@@ -711,8 +816,8 @@
         "engagement": 7002,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "trump / lu / mrf",
+            "topic_id": 26,
+            "label": "trump / allegedly / operating / lu",
             "count": 1
           }
         ],
@@ -732,29 +837,37 @@
             "interaction": 1839
           }
         ],
-        "net_sentiment_smoothed": -32.8,
+        "net_sentiment_smoothed": -12.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T09:48:45.428572+08:00",
-        "bucket_end": "2026-12-18T10:23:02.571429+08:00",
+        "bucket_start": "2026-12-18T01:50:56.369467+00:00",
+        "bucket_end": "2026-12-18T02:25:13.512324+00:00",
         "positive": 0,
-        "neutral": 0,
+        "neutral": 1,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 0,
+        "post_count": 1,
         "engagement": 0,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": -29.0,
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Yole Group: Optical Supply Chain  $COHR $LITE $AVGO $MTSI $NVDA $MRVL $META",
+            "url": "https://x.com/pequityresearch/status/2133744060812939430",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -14.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T10:23:02.571429+08:00",
-        "bucket_end": "2026-12-18T10:57:19.714286+08:00",
+        "bucket_start": "2026-12-18T02:25:13.512324+00:00",
+        "bucket_end": "2026-12-18T02:59:30.655181+00:00",
         "positive": 2,
         "neutral": 5,
         "negative": 9,
@@ -766,8 +879,8 @@
         "engagement": 411,
         "top_topics": [
           {
-            "topic_id": 12,
-            "label": "micron / demand / memory / consumer",
+            "topic_id": 6,
+            "label": "micron / memory / demand / revenue",
             "count": 1
           },
           {
@@ -776,8 +889,8 @@
             "count": 1
           },
           {
-            "topic_id": 16,
-            "label": "輝達",
+            "topic_id": 14,
+            "label": "dram / gb / hbm / robot",
             "count": 1
           }
         ],
@@ -797,20 +910,20 @@
             "interaction": 93
           }
         ],
-        "net_sentiment_smoothed": 4.4,
+        "net_sentiment_smoothed": 10.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T10:57:19.714286+08:00",
-        "bucket_end": "2026-12-18T11:31:36.857143+08:00",
+        "bucket_start": "2026-12-18T02:59:30.655181+00:00",
+        "bucket_end": "2026-12-18T03:33:47.798038+00:00",
         "positive": 18,
-        "neutral": 8,
-        "negative": 11,
+        "neutral": 9,
+        "negative": 12,
         "positive_engagement": 840,
         "neutral_engagement": 136,
         "negative_engagement": 206,
-        "net_sentiment": 18.9,
-        "post_count": 37,
+        "net_sentiment": 15.4,
+        "post_count": 39,
         "engagement": 1182,
         "top_topics": [
           {
@@ -819,12 +932,12 @@
             "count": 4
           },
           {
-            "topic_id": 2,
+            "topic_id": 15,
             "label": "中央銀行",
             "count": 3
           },
           {
-            "topic_id": 6,
+            "topic_id": 11,
             "label": "ky",
             "count": 3
           }
@@ -845,25 +958,30 @@
             "interaction": 178
           }
         ],
-        "net_sentiment_smoothed": 10.5,
+        "net_sentiment_smoothed": 34.3,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-18T11:31:36.857143+08:00",
-        "bucket_end": "2026-12-18T12:05:54+08:00",
-        "positive": 2,
-        "neutral": 1,
+        "bucket_start": "2026-12-18T03:33:47.798038+00:00",
+        "bucket_end": "2026-12-18T04:08:04.940895+00:00",
+        "positive": 4,
+        "neutral": 0,
         "negative": 0,
         "positive_engagement": 322,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 66.7,
-        "post_count": 3,
+        "net_sentiment": 100.0,
+        "post_count": 4,
         "engagement": 322,
         "top_topics": [
           {
-            "topic_id": 3,
-            "label": "micron / demand",
+            "topic_id": 6,
+            "label": "micron / memory / demand / revenue",
+            "count": 1
+          },
+          {
+            "topic_id": 23,
+            "label": "micron / reach / calendar / mu",
             "count": 1
           }
         ],
@@ -876,26 +994,301 @@
             "interaction": 322
           },
           {
-            "handle": "QQ_Timmy",
+            "handle": "TrendForce",
             "platform": "X",
-            "text": "image",
-            "url": "https://x.com/QQ_Timmy/status/2133767119347274174",
+            "text": "Micron Revenue Surges 366% YoY as Memory Demand Remains Strong  Micron reported revenue of $63.613 billion for fiscal 1Q27, up approximately 366% from $13.643 billion a year earlier, with GAAP net inc",
+            "url": "https://x.com/trendforce/status/2133775738968891690",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 13.9,
+        "net_sentiment_smoothed": 42.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-18T04:08:04.940895+00:00",
+        "bucket_end": "2026-12-18T04:42:22.083752+00:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 17,
+            "label": "targeting / delivery / amazon / lu",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "aleabitoreddit",
+            "platform": "X",
+            "text": "Anduril is now reportedly targeting a $105B+ valuation for a Q1 2027 fundraising round (source: BI).  Going up ~1,000x+ from $88m seed valuation in 2017 -> $105B-$120B is kinda nutty ngl.   Kinda feel",
+            "url": "https://x.com/aleabitoreddit/status/2133777518586921295",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 71.8,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 5,
-        "label": "台股 / 逐洞賽",
+        "topic_id": 6,
+        "label": "micron / memory / demand / revenue",
         "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
           },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "nvidia / demand / huang / ceo",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 3,
+        "label": "hbm / mu / customer / sold",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 20,
+        "label": "scas / mu / customers / agreements",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "台股 / 逐洞賽",
+        "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -947,13 +1340,45 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 12,
-        "label": "micron / demand / memory / consumer",
+        "topic_id": 23,
+        "label": "micron / reach / calendar / mu",
         "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -975,284 +1400,8 @@
             "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 100.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 4,
-        "label": "nvidia / huang / lu / mrf",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 0,
-        "label": "trump / lu / mrf",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 17,
-        "label": "block / laundering / failed / lu",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 2,
-        "label": "中央銀行",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 33.3,
-            "volume": 3
           },
           {
             "net_sentiment": 0.0,
@@ -1263,28 +1412,37 @@
     ],
     "coverage_focus_ranking": [
       {
+        "handle": "TrendForce",
+        "platform": "X",
+        "top_topic_id": 6,
+        "top_topic_label": "micron / memory / demand / revenue",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 0
+      },
+      {
         "handle": "QQ_Timmy",
         "platform": "X",
         "top_topic_id": 1,
-        "top_topic_label": "其他（未分群，65 篇）",
+        "top_topic_label": "其他（未分群，79 篇）",
         "focus_share": 1.0,
         "post_count": 2,
         "unclustered_posts": 2
       },
       {
-        "handle": "tphuang",
+        "handle": "HyperTechInvest",
         "platform": "X",
-        "top_topic_id": 1,
-        "top_topic_label": "其他（未分群，65 篇）",
+        "top_topic_id": 19,
+        "top_topic_label": "est / adj / yoy / micron",
         "focus_share": 1.0,
-        "post_count": 1,
+        "post_count": 2,
         "unclustered_posts": 1
       },
       {
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
         "top_topic_id": 1,
-        "top_topic_label": "其他（未分群，65 篇）",
+        "top_topic_label": "其他（未分群，79 篇）",
         "focus_share": 1.0,
         "post_count": 9,
         "unclustered_posts": 9
@@ -1293,25 +1451,34 @@
         "handle": "clubhousetechjob",
         "platform": "Facebook",
         "top_topic_id": 1,
-        "top_topic_label": "其他（未分群，65 篇）",
+        "top_topic_label": "其他（未分群，79 篇）",
         "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
+        "post_count": 5,
+        "unclustered_posts": 5
       },
       {
-        "handle": "TrendForce",
+        "handle": "tphuang",
         "platform": "X",
-        "top_topic_id": 19,
-        "top_topic_label": "micron / memory / revenue / eps",
-        "focus_share": 0.5,
-        "post_count": 2,
+        "top_topic_id": 27,
+        "top_topic_label": "usage",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "aleabitoreddit",
+        "platform": "X",
+        "top_topic_id": 17,
+        "top_topic_label": "targeting / delivery / amazon / lu",
+        "focus_share": 1.0,
+        "post_count": 1,
         "unclustered_posts": 0
       },
       {
         "handle": "tengyanAI",
         "platform": "X",
-        "top_topic_id": 12,
-        "top_topic_label": "micron / demand / memory / consumer",
+        "top_topic_id": 6,
+        "top_topic_label": "micron / memory / demand / revenue",
         "focus_share": 0.5,
         "post_count": 4,
         "unclustered_posts": 0
@@ -1320,19 +1487,37 @@
         "handle": "SemiAnalysis_",
         "platform": "X",
         "top_topic_id": 4,
-        "top_topic_label": "nvidia / huang / lu / mrf",
+        "top_topic_label": "nvidia / demand / huang / ceo",
         "focus_share": 0.5,
         "post_count": 3,
         "unclustered_posts": 1
       },
       {
+        "handle": "dnystedt",
+        "platform": "X",
+        "top_topic_id": 13,
+        "top_topic_label": "packaging / nt / firm / custom",
+        "focus_share": 0.5,
+        "post_count": 5,
+        "unclustered_posts": 1
+      },
+      {
         "handle": "FT",
         "platform": "X",
-        "top_topic_id": 0,
-        "top_topic_label": "trump / lu / mrf",
-        "focus_share": 0.25,
+        "top_topic_id": 10,
+        "top_topic_label": "laundering / block / failed / lu",
+        "focus_share": 0.273,
         "post_count": 13,
-        "unclustered_posts": 1
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 3,
+        "top_topic_label": "hbm / mu / customer / sold",
+        "focus_share": 0.267,
+        "post_count": 22,
+        "unclustered_posts": 7
       },
       {
         "handle": "ctee.fans",
@@ -1346,42 +1531,32 @@
       {
         "handle": "technewsinside",
         "platform": "Facebook",
-        "top_topic_id": 20,
-        "top_topic_label": "旗下 / 輝達",
-        "focus_share": 0.143,
+        "top_topic_id": 7,
+        "top_topic_label": "輝達 / anthropic",
+        "focus_share": 0.231,
         "post_count": 45,
-        "unclustered_posts": 31
+        "unclustered_posts": 32
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 16,
-        "label": "輝達",
-        "total_engagement": 158,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 158,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 21,
-        "label": "terafab",
-        "total_engagement": 90,
-        "post_count": 1,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 90,
-        "is_catchall": false
-      },
-      {
         "topic_id": 7,
-        "label": "anthropic / 輝達",
-        "total_engagement": 68,
+        "label": "輝達 / anthropic",
+        "total_engagement": 179,
+        "post_count": 3,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 179,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 14,
+        "label": "dram / gb / hbm / robot",
+        "total_engagement": 101,
         "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 68,
+        "top_account_engagement": 101,
         "is_catchall": false
       },
       {
@@ -1395,7 +1570,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 22,
+        "topic_id": 28,
         "label": "frontier",
         "total_engagement": 41,
         "post_count": 1,
@@ -1405,7 +1580,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 6,
+        "topic_id": 11,
         "label": "ky",
         "total_engagement": 41,
         "post_count": 3,
@@ -1415,7 +1590,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
+        "topic_id": 15,
         "label": "中央銀行",
         "total_engagement": 37,
         "post_count": 3,
@@ -1425,18 +1600,18 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "micron / demand",
+        "topic_id": 23,
+        "label": "micron / reach / calendar / mu",
         "total_engagement": 32,
-        "post_count": 2,
+        "post_count": 3,
         "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
         "top_account_engagement": 32,
         "is_catchall": false
       },
       {
-        "topic_id": 11,
-        "label": "gpt / frontier",
+        "topic_id": 12,
+        "label": "gpt / vs / frontier",
         "total_engagement": 28,
         "post_count": 2,
         "top_account": "technewsinside",
@@ -1445,7 +1620,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 13,
+        "topic_id": 16,
         "label": "德州 / 台積電 / terafab",
         "total_engagement": 28,
         "post_count": 2,
@@ -1455,7 +1630,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 9,
+        "topic_id": 8,
         "label": "資料中心 / anthropic",
         "total_engagement": 23,
         "post_count": 2,
@@ -1465,8 +1640,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 15,
-        "label": "美國商務部長盧特尼克 / howard / lutnick / huang",
+        "topic_id": 9,
+        "label": "lutnick / 美國商務部長盧特尼克 / howard / huang",
         "total_engagement": 23,
         "post_count": 2,
         "top_account": "ctee.fans",
@@ -1475,7 +1650,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 14,
+        "topic_id": 2,
         "label": "貨幣緊縮 / 信用鬆綁",
         "total_engagement": 20,
         "post_count": 2,
@@ -1495,7 +1670,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 20,
+        "topic_id": 24,
         "label": "旗下 / 輝達",
         "total_engagement": 13,
         "post_count": 2,
@@ -1506,36 +1681,46 @@
       },
       {
         "topic_id": 4,
-        "label": "nvidia / huang / lu / mrf",
+        "label": "nvidia / demand / huang / ceo",
         "total_engagement": 5,
-        "post_count": 3,
+        "post_count": 4,
         "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
         "top_account_engagement": 5,
         "is_catchall": false
       },
       {
+        "topic_id": 6,
+        "label": "micron / memory / demand / revenue",
+        "total_engagement": 0,
+        "post_count": 4,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 27,
+        "label": "usage",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "tphuang",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
         "topic_id": 19,
-        "label": "micron / memory / revenue / eps",
+        "label": "est / adj / yoy / micron",
         "total_engagement": 0,
         "post_count": 2,
-        "top_account": "TrendForce",
+        "top_account": "tengyanAI",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 12,
-        "label": "micron / demand / memory / consumer",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "TrendForce",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 10,
+        "topic_id": 0,
         "label": "japan / lu / mrf",
         "total_engagement": 0,
         "post_count": 2,
@@ -1545,18 +1730,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "trump / lu / mrf",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 8,
-        "label": "delivery / lu / mrf",
+        "topic_id": 26,
+        "label": "trump / allegedly / operating / lu",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "FT",
@@ -1566,7 +1741,7 @@
       },
       {
         "topic_id": 17,
-        "label": "block / laundering / failed / lu",
+        "label": "targeting / delivery / amazon / lu",
         "total_engagement": 0,
         "post_count": 3,
         "top_account": "FT",
@@ -1575,10 +1750,80 @@
         "is_catchall": false
       },
       {
+        "topic_id": 10,
+        "label": "laundering / block / failed / lu",
+        "total_engagement": 0,
+        "post_count": 3,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
+        "label": "packaging / nt / firm / custom",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 22,
+        "label": "server / nvidia / dram / increased",
+        "total_engagement": 0,
+        "post_count": 3,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "hbm / mu / customer / sold",
+        "total_engagement": 0,
+        "post_count": 4,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 20,
+        "label": "scas / mu / customers / agreements",
+        "total_engagement": 0,
+        "post_count": 4,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 25,
+        "label": "remaining / approximately / fiscal / mu",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 21,
+        "label": "nand / dram / tight / demand",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
         "topic_id": 1,
-        "label": "其他（未分群，65 篇）",
-        "total_engagement": 9760,
-        "post_count": 65,
+        "label": "其他（未分群，79 篇）",
+        "total_engagement": 9989,
+        "post_count": 79,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
         "top_account_engagement": 6773,
@@ -1588,16 +1833,16 @@
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 107,
+          "post_count": 121,
           "likes": 10110,
           "engagement": 10110,
-          "avg_engagement": 94.5
+          "avg_engagement": 83.6
         },
         "afternoon": {
-          "post_count": 2,
-          "likes": 322,
-          "engagement": 322,
-          "avg_engagement": 161.0
+          "post_count": 8,
+          "likes": 515,
+          "engagement": 515,
+          "avg_engagement": 64.4
         },
         "evening": {
           "post_count": 0,
@@ -1606,7 +1851,7 @@
           "avg_engagement": 0.0
         },
         "late_night": {
-          "post_count": 6,
+          "post_count": 20,
           "likes": 0,
           "engagement": 0,
           "avg_engagement": 0.0
