@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T01:18:57.851708+00:00",
+  "generated_at": "2026-12-18T02:41:51.299420+00:00",
   "time_range": "8h",
   "window": {
-    "start_utc": "2026-12-17T17:18:57.851708+00:00",
-    "end_utc": "2026-12-18T01:18:57.851708+00:00",
-    "start_tw": "Dec 18, 01:18",
-    "end_tw": "Dec 18, 09:18"
+    "start_utc": "2026-12-17T18:41:51.299420+00:00",
+    "end_utc": "2026-12-18T02:41:51.299420+00:00",
+    "start_tw": "Dec 18, 02:41",
+    "end_tw": "Dec 18, 10:41"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 39,
+      "total_posts": 54,
       "sentiment_counts": {
-        "neutral": 16,
-        "positive": 9,
-        "negative": 14
+        "neutral": 21,
+        "positive": 11,
+        "negative": 22
       },
       "sentiment_share": {
-        "neutral": 0.41,
-        "positive": 0.231,
-        "negative": 0.359
+        "neutral": 0.389,
+        "positive": 0.204,
+        "negative": 0.407
       },
       "top_terms": [
         "查看",
@@ -28,32 +28,30 @@
         "查看更",
         "看更多",
         "輝達",
+        "晶片",
         "料中",
         "資料中",
-        "料中心",
-        "資料中心"
+        "料中心"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 5,
-        "label": "輝達 / anthropic",
+        "topic_id": 1,
+        "label": "輝達",
         "heat": 90.0,
         "volume": 2,
-        "engagement": 113,
+        "engagement": 158,
         "entities": [
           "輝達",
-          "高盛",
-          "阿波羅",
-          "黑石",
-          "伺服器"
+          "伺服器",
+          "日東"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 3,
         "label": "德州 / 台積電 / terafab",
-        "heat": 62.0,
+        "heat": 61.6,
         "volume": 2,
         "engagement": 28,
         "entities": [
@@ -66,37 +64,9 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "資料中心 / anthropic",
-        "heat": 58.0,
-        "volume": 2,
-        "engagement": 23,
-        "entities": [
-          "中國",
-          "美國",
-          "騰訊",
-          "維吉尼亞州",
-          "藉此"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "旗下 / 輝達",
-        "heat": 50.0,
-        "volume": 2,
-        "engagement": 13,
-        "entities": [
-          "鴻海",
-          "鴻佰",
-          "輝達"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 4,
+        "topic_id": 7,
         "label": "terafab",
-        "heat": 31.6,
+        "heat": 14.2,
         "volume": 1,
         "engagement": 90,
         "entities": [
@@ -108,7 +78,58 @@
         "is_catchall": false
       },
       {
+        "topic_id": 8,
+        "label": "旗下 / 輝達",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 7,
+        "entities": [
+          "鴻海",
+          "鴻佰",
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
         "topic_id": 6,
+        "label": "資料中心",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 10,
+        "entities": [
+          "中國",
+          "美國",
+          "騰訊",
+          "維吉尼亞州",
+          "藉此"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "anthropic / 輝達",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 21,
+        "entities": [
+          "輝達",
+          "高盛",
+          "阿波羅",
+          "黑石"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "旗下",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 6,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
         "label": "anthropic",
         "heat": 10.0,
         "volume": 1,
@@ -119,17 +140,26 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，29 篇）",
+        "topic_id": 2,
+        "label": "資料中心 / anthropic",
         "heat": 10.0,
-        "volume": 29,
-        "engagement": 7652,
+        "volume": 1,
+        "engagement": 13,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，43 篇）",
+        "heat": 10.0,
+        "volume": 43,
+        "engagement": 8548,
         "entities": [
           "美國",
           "輝達",
-          "墨西哥",
-          "德州",
-          "台灣"
+          "三星",
+          "上市",
+          "墨西哥"
         ],
         "is_catchall": true
       }
@@ -141,7 +171,7 @@
       },
       {
         "entity": "輝達",
-        "count": 8
+        "count": 9
       },
       {
         "entity": "德州",
@@ -150,6 +180,14 @@
       {
         "entity": "台積電",
         "count": 5
+      },
+      {
+        "entity": "三星",
+        "count": 3
+      },
+      {
+        "entity": "上市",
+        "count": 3
       },
       {
         "entity": "墨西哥",
@@ -176,30 +214,22 @@
         "count": 2
       },
       {
+        "entity": "智慧",
+        "count": 2
+      },
+      {
         "entity": "貝努",
         "count": 1
       },
       {
         "entity": "磷酸",
         "count": 1
-      },
-      {
-        "entity": "太陽",
-        "count": 1
-      },
-      {
-        "entity": "黑名單",
-        "count": 1
-      },
-      {
-        "entity": "宜居",
-        "count": 1
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-17T17:18:57.851710+00:00",
-        "bucket_end": "2026-12-17T17:53:14.994567+00:00",
+        "bucket_start": "2026-12-17T18:41:51.299422+00:00",
+        "bucket_end": "2026-12-17T19:16:08.442279+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -215,8 +245,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T17:53:14.994567+00:00",
-        "bucket_end": "2026-12-17T18:27:32.137424+00:00",
+        "bucket_start": "2026-12-17T19:16:08.442279+00:00",
+        "bucket_end": "2026-12-17T19:50:25.585136+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -232,8 +262,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T18:27:32.137424+00:00",
-        "bucket_end": "2026-12-17T19:01:49.280281+00:00",
+        "bucket_start": "2026-12-17T19:50:25.585136+00:00",
+        "bucket_end": "2026-12-17T20:24:42.727993+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -249,8 +279,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T19:01:49.280281+00:00",
-        "bucket_end": "2026-12-17T19:36:06.423138+00:00",
+        "bucket_start": "2026-12-17T20:24:42.727993+00:00",
+        "bucket_end": "2026-12-17T20:58:59.870850+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -266,8 +296,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T19:36:06.423138+00:00",
-        "bucket_end": "2026-12-17T20:10:23.565995+00:00",
+        "bucket_start": "2026-12-17T20:58:59.870850+00:00",
+        "bucket_end": "2026-12-17T21:33:17.013707+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -283,42 +313,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T20:10:23.565995+00:00",
-        "bucket_end": "2026-12-17T20:44:40.708852+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-17T20:44:40.708852+00:00",
-        "bucket_end": "2026-12-17T21:18:57.851709+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-17T21:18:57.851709+00:00",
-        "bucket_end": "2026-12-17T21:53:14.994566+00:00",
+        "bucket_start": "2026-12-17T21:33:17.013707+00:00",
+        "bucket_end": "2026-12-17T22:07:34.156564+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -334,8 +330,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T21:53:14.994566+00:00",
-        "bucket_end": "2026-12-17T22:27:32.137423+00:00",
+        "bucket_start": "2026-12-17T22:07:34.156564+00:00",
+        "bucket_end": "2026-12-17T22:41:51.299421+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -351,8 +347,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T22:27:32.137423+00:00",
-        "bucket_end": "2026-12-17T23:01:49.280280+00:00",
+        "bucket_start": "2026-12-17T22:41:51.299421+00:00",
+        "bucket_end": "2026-12-17T23:16:08.442278+00:00",
         "positive": 7,
         "neutral": 14,
         "negative": 10,
@@ -364,19 +360,19 @@
         "engagement": 1515,
         "top_topics": [
           {
-            "topic_id": 1,
+            "topic_id": 3,
+            "label": "德州 / 台積電 / terafab",
+            "count": 2
+          },
+          {
+            "topic_id": 8,
             "label": "旗下 / 輝達",
-            "count": 2
+            "count": 1
           },
           {
-            "topic_id": 2,
-            "label": "資料中心 / anthropic",
-            "count": 2
-          },
-          {
-            "topic_id": 5,
-            "label": "輝達 / anthropic",
-            "count": 2
+            "topic_id": 6,
+            "label": "資料中心",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -399,8 +395,8 @@
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-17T23:01:49.280280+00:00",
-        "bucket_end": "2026-12-17T23:36:06.423137+00:00",
+        "bucket_start": "2026-12-17T23:16:08.442278+00:00",
+        "bucket_end": "2026-12-17T23:50:25.585135+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -416,8 +412,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-17T23:36:06.423137+00:00",
-        "bucket_end": "2026-12-18T00:10:23.565994+00:00",
+        "bucket_start": "2026-12-17T23:50:25.585135+00:00",
+        "bucket_end": "2026-12-18T00:24:42.727992+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -429,12 +425,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -1.9,
+        "net_sentiment_smoothed": -6.4,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T00:10:23.565994+00:00",
-        "bucket_end": "2026-12-18T00:44:40.708851+00:00",
+        "bucket_start": "2026-12-18T00:24:42.727992+00:00",
+        "bucket_end": "2026-12-18T00:58:59.870849+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -446,12 +442,44 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": -4.4,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-18T00:44:40.708851+00:00",
-        "bucket_end": "2026-12-18T01:18:57.851708+00:00",
+        "bucket_start": "2026-12-18T00:58:59.870849+00:00",
+        "bucket_end": "2026-12-18T01:33:17.013706+00:00",
+        "positive": 2,
+        "neutral": 3,
+        "negative": 4,
+        "positive_engagement": 1134,
+        "neutral_engagement": 1060,
+        "negative_engagement": 4808,
+        "net_sentiment": -22.2,
+        "post_count": 9,
+        "engagement": 7002,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "國安基金第10度進場護盤，連操盤手都快扛不住壓力。財政部次長阮清華在立法院公聽會上透露，自己平時血壓向來不超過120，這次護盤期間卻升至130，坦言有時候想趕快把股市拉上去，結果指數卻一路往下跌，血壓反而一路往上升。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid023RgGr572AKupqvpxiTaJ31Q5tPnsUwcUH7MJjgfqd3g5bBftu1LR5wsGNcw38RGrl?__cft__[0]=AZgMKrf6HjPeqEV9AM0fo1ZhrkVt1KliRBZhe66FyCaosUMWvx0XWQYdZYwCEpEBnpuPFE3ghwy7F-O7uFie6hEMHBwEk-bGM0gfZVxA8NbjYWFSIbCXcPVKzghBoywedJeyhkaF0J16SzCG6uf6vedSP-LhHyasxIlWp5NM9vnRkmFIZIhpYJc-QIo",
+            "interaction": 2743
+          },
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "美股科技股集體浮現下降楔形，像是戴爾、美超微、希捷、谷歌、卡特彼勒、慧與科技及應用材料等多檔美股，亦即股價高低點持續下移，但波動區間逐漸收斂，反映空方力量可能逐步衰減。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid032nDZe6h4TcFabGNThuSk6zCDKvJVK7YSCvF4YZbhZyLuwTSywzCGeGEnxw4jJQoHl?__cft__[0]=AZjYLMggY8Y2Z98C70cIlEkTvSMra8nbqfyv8JFmZ-aT-9esF94nnsdItNOskEwxk-00ydtKnCq04--nK95MhdV7KPRJSMhw-w3dFmhXU8arXQuQwNXn50wC_BmzRznhl44ykLBVr375nHkR3iiIwjhxfW36PWDKOrk_rogz9CImBAh_kAVxpYc8UuA",
+            "interaction": 1839
+          }
+        ],
+        "net_sentiment_smoothed": -4.4,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-18T01:33:17.013706+00:00",
+        "bucket_end": "2026-12-18T02:07:34.156563+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -463,23 +491,32 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": -5.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-18T02:07:34.156563+00:00",
+        "bucket_end": "2026-12-18T02:41:51.299420+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -7.4,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
         "topic_id": 1,
-        "label": "旗下 / 輝達",
+        "label": "輝達",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -510,7 +547,7 @@
           },
           {
             "net_sentiment": -100.0,
-            "volume": 2
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -519,122 +556,6 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 2,
-        "label": "資料中心 / anthropic",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 5,
-        "label": "輝達 / anthropic",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -50.0,
-            "volume": 2
           },
           {
             "net_sentiment": 0.0,
@@ -658,14 +579,6 @@
         "topic_id": 3,
         "label": "德州 / 台積電 / terafab",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -713,21 +626,21 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 6,
-        "label": "anthropic",
+        "topic_id": 8,
+        "label": "旗下 / 輝達",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -775,12 +688,20 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 4,
-        "label": "terafab",
+        "topic_id": 6,
+        "label": "資料中心",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -790,6 +711,60 @@
             "net_sentiment": 0.0,
             "volume": 0
           },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "anthropic / 輝達",
+        "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -837,6 +812,76 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "旗下",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       }
@@ -846,34 +891,43 @@
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，29 篇）",
+        "top_topic_label": "其他（未分群，43 篇）",
         "focus_share": 1.0,
         "post_count": 8,
         "unclustered_posts": 8
       },
       {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，43 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
         "handle": "technewsinside",
         "platform": "Facebook",
         "top_topic_id": 1,
-        "top_topic_label": "旗下 / 輝達",
-        "focus_share": 0.2,
-        "post_count": 31,
-        "unclustered_posts": 21
+        "top_topic_label": "輝達",
+        "focus_share": 0.182,
+        "post_count": 45,
+        "unclustered_posts": 34
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 5,
-        "label": "輝達 / anthropic",
-        "total_engagement": 113,
+        "topic_id": 1,
+        "label": "輝達",
+        "total_engagement": 158,
         "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 113,
+        "top_account_engagement": 158,
         "is_catchall": false
       },
       {
-        "topic_id": 4,
+        "topic_id": 7,
         "label": "terafab",
         "total_engagement": 90,
         "post_count": 1,
@@ -883,7 +937,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 6,
+        "topic_id": 9,
         "label": "anthropic",
         "total_engagement": 47,
         "post_count": 1,
@@ -903,30 +957,60 @@
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "資料中心 / anthropic",
-        "total_engagement": 23,
-        "post_count": 2,
+        "topic_id": 4,
+        "label": "anthropic / 輝達",
+        "total_engagement": 21,
+        "post_count": 1,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 23,
+        "top_account_engagement": 21,
         "is_catchall": false
       },
       {
-        "topic_id": 1,
-        "label": "旗下 / 輝達",
+        "topic_id": 2,
+        "label": "資料中心 / anthropic",
         "total_engagement": 13,
-        "post_count": 2,
+        "post_count": 1,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 13,
         "is_catchall": false
       },
       {
+        "topic_id": 6,
+        "label": "資料中心",
+        "total_engagement": 10,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 10,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "旗下 / 輝達",
+        "total_engagement": 7,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 7,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "旗下",
+        "total_engagement": 6,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 6,
+        "is_catchall": false
+      },
+      {
         "topic_id": 0,
-        "label": "其他（未分群，29 篇）",
-        "total_engagement": 7652,
-        "post_count": 29,
+        "label": "其他（未分群，43 篇）",
+        "total_engagement": 8548,
+        "post_count": 43,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
         "top_account_engagement": 6451,
@@ -936,10 +1020,10 @@
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 39,
-          "likes": 7966,
-          "engagement": 7966,
-          "avg_engagement": 204.3
+          "post_count": 54,
+          "likes": 8928,
+          "engagement": 8928,
+          "avg_engagement": 165.3
         },
         "afternoon": {
           "post_count": 0,
