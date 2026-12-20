@@ -1,101 +1,126 @@
 {
-  "generated_at": "2026-12-20T12:42:33+08:00",
+  "generated_at": "2026-12-20T16:30:42+08:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-20T08:42:33+08:00",
-    "end_utc": "2026-12-20T12:42:33+08:00",
-    "start_tw": "Dec 20, 08:42",
-    "end_tw": "Dec 20, 12:42"
+    "start_utc": "2026-12-20T12:30:42+08:00",
+    "end_utc": "2026-12-20T16:30:42+08:00",
+    "start_tw": "Dec 20, 12:30",
+    "end_tw": "Dec 20, 16:30"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 7,
+      "total_posts": 16,
       "sentiment_counts": {
         "positive": 6,
-        "neutral": 1
+        "negative": 6,
+        "neutral": 4
       },
       "sentiment_share": {
-        "positive": 0.857,
-        "neutral": 0.143
+        "positive": 0.375,
+        "negative": 0.375,
+        "neutral": 0.25
       },
       "top_terms": [
-        "expanding",
-        "omdia",
-        "raised",
-        "forecast",
-        "dram",
-        "percentage",
-        "revenue",
-        "morgan",
-        "stanley",
-        "korean"
+        "era",
+        "第三",
+        "三季",
+        "第三季",
+        "前三",
+        "季財",
+        "財務",
+        "務表",
+        "前三季",
+        "三季財"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 0,
-        "label": "expanding / dram / fy / stanley",
+        "topic_id": 2,
+        "label": "era",
         "heat": 50.0,
-        "volume": 7,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [
+          "毛損擴"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "iran",
+        "heat": 50.0,
+        "volume": 2,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，12 篇）",
+        "heat": 10.0,
+        "volume": 12,
+        "engagement": 0,
+        "entities": [
+          "國泰世華",
+          "國泰",
+          "世華銀行",
+          "加密"
+        ],
+        "is_catchall": true
       }
     ],
-    "named_entities": [],
+    "named_entities": [
+      {
+        "entity": "國泰世華",
+        "count": 1
+      },
+      {
+        "entity": "國泰",
+        "count": 1
+      },
+      {
+        "entity": "世華銀行",
+        "count": 1
+      },
+      {
+        "entity": "加密",
+        "count": 1
+      },
+      {
+        "entity": "毛損擴",
+        "count": 1
+      }
+    ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-20T08:42:32.999994+08:00",
-        "bucket_end": "2026-12-20T08:59:41.571423+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-20T12:30:41.999994+08:00",
+        "bucket_end": "2026-12-20T12:47:50.571423+08:00",
+        "positive": 1,
         "neutral": 0,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-20T08:59:41.571423+08:00",
-        "bucket_end": "2026-12-20T09:16:50.142852+08:00",
-        "positive": 0,
-        "neutral": 1,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
+        "net_sentiment": 100.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "expanding / dram / fy / stanley",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "pequityresearch",
             "platform": "X",
-            "text": "SemiAnalysis: Sandisk and Micron LTA Comparison  \"Micron and SanDisk together ended their recent quarters with $261B RPO (Remaining Purchase Obligations), up 35% q/q and up 655% just two quarters ago.",
-            "url": "https://x.com/pequityresearch/status/2134457085790208291",
+            "text": "3P expert call on training data for Tesla humanoid robots:  Tesla is on track to hit its 1M-hour 2026 training data goal for Optimus, shifting heavily away from real-robot teleoperation (now under 20%",
+            "url": "https://x.com/pequityresearch/status/2134509738083696801",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 25.0,
+        "net_sentiment_smoothed": 66.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T09:16:50.142852+08:00",
-        "bucket_end": "2026-12-20T09:33:58.714281+08:00",
+        "bucket_start": "2026-12-20T12:47:50.571423+08:00",
+        "bucket_end": "2026-12-20T13:04:59.142852+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -107,12 +132,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 25.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T09:33:58.714281+08:00",
-        "bucket_end": "2026-12-20T09:51:07.285710+08:00",
+        "bucket_start": "2026-12-20T13:04:59.142852+08:00",
+        "bucket_end": "2026-12-20T13:22:07.714281+08:00",
         "positive": 2,
         "neutral": 0,
         "negative": 0,
@@ -122,182 +147,105 @@
         "net_sentiment": 100.0,
         "post_count": 2,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "expanding / dram / fy / stanley",
-            "count": 2
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
-            "handle": "jukan05",
+            "handle": "FT",
             "platform": "X",
-            "text": "Omdia has reportedly raised its forecast for DRAM price growth in 2027 by 9.4 percentage points, from 31.5% to 40.9%.  Global DRAM revenue is projected to reach $1.1428 trillion in 2027, up 66.8% YoY ",
-            "url": "https://x.com/jukan05/status/2134463599791984808",
+            "text": "National Theatre should try on Wall Street’s methods as well as its money ft.trib.al/l55kXyW  | opinion",
+            "url": "https://x.com/FT/status/2134517095907946882",
             "interaction": 0
           },
           {
-            "handle": "pequityresearch",
+            "handle": "FT",
             "platform": "X",
-            "text": "Omdia has raised its forecast for DRAM price growth in 2027, with DRAM market growth expected to continue through 2030.  The average selling price of DRAM next year will be $2.36 per 1 Gigabit, up 40.",
-            "url": "https://x.com/pequityresearch/status/2134465653792739501",
+            "text": "Gratitude doesn’t have to be a platitude ft.trib.al/mukLPKB  | opinion",
+            "url": "https://x.com/FT/status/2134517094645456906",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-20T09:51:07.285710+08:00",
-        "bucket_end": "2026-12-20T10:08:15.857139+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 30.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T10:08:15.857139+08:00",
-        "bucket_end": "2026-12-20T10:25:24.428568+08:00",
+        "bucket_start": "2026-12-20T13:22:07.714281+08:00",
+        "bucket_end": "2026-12-20T13:39:16.285710+08:00",
         "positive": 0,
         "neutral": 0,
-        "negative": 0,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 40.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-20T10:25:24.428568+08:00",
-        "bucket_end": "2026-12-20T10:42:32.999997+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-20T10:42:32.999997+08:00",
-        "bucket_end": "2026-12-20T10:59:41.571426+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
+        "net_sentiment": -100.0,
+        "post_count": 2,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "expanding / dram / fy / stanley",
+            "topic_id": 1,
+            "label": "iran",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "pequityresearch",
+            "handle": "FT",
             "platform": "X",
-            "text": "Morgan Stanley on CoreWeave:  > We monitor approximately 1.8GW of announced shell capacity slated for delivery after year-end 2026; this expanding footprint helps insulate the company from delays at a",
-            "url": "https://x.com/pequityresearch/status/2134482589578588597",
+            "text": "How Iran fought back",
+            "url": "https://x.com/FT/status/2134522863700828500",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Year in a word: P(doom) ft.trib.al/IDcVh4G  | opinion",
+            "url": "https://x.com/FT/status/2134520523300216933",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 30.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T10:59:41.571426+08:00",
-        "bucket_end": "2026-12-20T11:16:50.142855+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 40.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-20T11:16:50.142855+08:00",
-        "bucket_end": "2026-12-20T11:33:58.714284+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 60.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-20T11:33:58.714284+08:00",
-        "bucket_end": "2026-12-20T11:51:07.285713+08:00",
+        "bucket_start": "2026-12-20T13:39:16.285710+08:00",
+        "bucket_end": "2026-12-20T13:56:24.857139+08:00",
         "positive": 1,
-        "neutral": 0,
+        "neutral": 1,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
+        "net_sentiment": 50.0,
+        "post_count": 2,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "expanding / dram / fy / stanley",
+            "topic_id": 1,
+            "label": "iran",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "pequityresearch",
+            "handle": "FT",
             "platform": "X",
-            "text": "According to Morgan Stanley, Asian original equipment manufacturers (OEMs) are beginning to incorporate effectively tested (eTT) and refurbished memory into their smartphones and PCs to cut expenses, ",
-            "url": "https://x.com/pequityresearch/status/2134494460897632421",
+            "text": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+            "url": "https://x.com/FT/status/2134525693740433750",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Sovereign wealth funds review UK property investments ahead of new tax",
+            "url": "https://x.com/FT/status/2134525685775450414",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 30.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T11:51:07.285713+08:00",
-        "bucket_end": "2026-12-20T12:08:15.857142+08:00",
+        "bucket_start": "2026-12-20T13:56:24.857139+08:00",
+        "bucket_end": "2026-12-20T14:13:33.428568+08:00",
         "positive": 1,
         "neutral": 0,
         "negative": 0,
@@ -309,8 +257,8 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "expanding / dram / fy / stanley",
+            "topic_id": 2,
+            "label": "era",
             "count": 1
           }
         ],
@@ -318,17 +266,17 @@
           {
             "handle": "jukan05",
             "platform": "X",
-            "text": "Korean media report that chipmakers that have been aggressively expanding their fabs in Japan with the help of government subsidies are now slowing the pace of expansion as local housing, transportati",
-            "url": "https://x.com/jukan05/status/2134500150655713448",
+            "text": "Model-level RSI is already here.  All that’s left now is RSI for the hardware those models run on.  And I’m not sure how much longer physical constraints can hold back hardware RSI.  Three years, tops",
+            "url": "https://x.com/jukan05/status/2134532509644079170",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 10.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T12:08:15.857142+08:00",
-        "bucket_end": "2026-12-20T12:25:24.428571+08:00",
+        "bucket_start": "2026-12-20T14:13:33.428568+08:00",
+        "bucket_end": "2026-12-20T14:30:41.999997+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -340,12 +288,132 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 50.0,
+        "net_sentiment_smoothed": 30.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-20T12:25:24.428571+08:00",
-        "bucket_end": "2026-12-20T12:42:33+08:00",
+        "bucket_start": "2026-12-20T14:30:41.999997+08:00",
+        "bucket_end": "2026-12-20T14:47:50.571426+08:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "《StatementDog》 — 588. America's Compute Rental Hub Dream youtube.com/watch?v=2xTG3Z… @statementdog  📌 Impact Across Neocloud Regions and Sizing the Cost ・CoreWeave is primarily U.S.-based, Nscale oper",
+            "url": "https://x.com/QQ_Timmy/status/2134539715206377638",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+            "url": "https://x.com/FT/status/2134537596776665333",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T14:47:50.571426+08:00",
+        "bucket_end": "2026-12-20T15:04:59.142855+08:00",
+        "positive": 0,
+        "neutral": 2,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "era",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "中磊（Sercomm, 5388.TW）〈2026年法說會〉｜2026/12/18  1、2026年營收創高與第三季、前三季財務表現 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2134542142739829228",
+            "interaction": 0
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "新復興（New Era Electronics, 4909.TWO）〈2026年說明會〉｜2026/12/18  1、2026年第三季與前三季財務表現 1）2026年前三季營收1.56億元，較去年同期2.41億元年減35.6%；營業毛損擴大至4,027萬元（去年同期毛損1,518萬元），營業淨損8,757萬元（去年同期營業淨損6,362萬元），本業虧損進一步擴大。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2134541552768950552",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T15:04:59.142855+08:00",
+        "bucket_end": "2026-12-20T15:22:07.714284+08:00",
+        "positive": 0,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "EE Times〈後量子時代提前到來：你的晶片準備好了嗎？〉｜2026/12/18  1、AI破解數學弱點引爆後量子加密（PQC）急迫性 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2134548104393232823",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T15:22:07.714284+08:00",
+        "bucket_end": "2026-12-20T15:39:16.285713+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": -100.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "〈國泰世華銀遭外部攻擊，宣布啟動安全應變機制〉  1、事件經過與存戶反映異常 1）2026年12月20日上午，Threads與PTT等社群平台陸續有多名國泰世華銀行存戶回報，在未操作網銀的情況下接連收到智能助理發送的身分驗證動態密碼（OTP）簡訊。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2134551880466632800",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T15:39:16.285713+08:00",
+        "bucket_end": "2026-12-20T15:56:24.857142+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -357,14 +425,56 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 33.3,
+        "net_sentiment_smoothed": -40.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T15:56:24.857142+08:00",
+        "bucket_end": "2026-12-20T16:13:33.428571+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -50.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-20T16:13:33.428571+08:00",
+        "bucket_end": "2026-12-20T16:30:42+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": -100.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Europe warned of threat to tax revenues from AI revolution",
+            "url": "https://x.com/FT/status/2134566411557056533",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -33.3,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 0,
-        "label": "expanding / dram / fy / stanley",
+        "topic_id": 2,
+        "label": "era",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -372,15 +482,7 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 2
           },
           {
             "net_sentiment": 0.0,
@@ -407,12 +509,82 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
+            "net_sentiment": 0.0,
             "volume": 1
           },
           {
-            "net_sentiment": 100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "iran",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -429,32 +601,70 @@
       {
         "handle": "jukan05",
         "platform": "X",
-        "top_topic_id": 0,
-        "top_topic_label": "expanding / dram / fy / stanley",
+        "top_topic_id": 2,
+        "top_topic_label": "era",
         "focus_share": 1.0,
-        "post_count": 2,
+        "post_count": 1,
         "unclustered_posts": 0
+      },
+      {
+        "handle": "QQ_Timmy",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "era",
+        "focus_share": 1.0,
+        "post_count": 5,
+        "unclustered_posts": 4
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": 1,
+        "top_topic_label": "iran",
+        "focus_share": 1.0,
+        "post_count": 9,
+        "unclustered_posts": 7
       },
       {
         "handle": "pequityresearch",
         "platform": "X",
         "top_topic_id": 0,
-        "top_topic_label": "expanding / dram / fy / stanley",
+        "top_topic_label": "其他（未分群，12 篇）",
         "focus_share": 1.0,
-        "post_count": 5,
-        "unclustered_posts": 0
+        "post_count": 1,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 0,
-        "label": "expanding / dram / fy / stanley",
+        "topic_id": 2,
+        "label": "era",
         "total_engagement": 0,
-        "post_count": 7,
+        "post_count": 2,
         "top_account": "jukan05",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "iran",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，12 篇）",
+        "total_engagement": 0,
+        "post_count": 12,
+        "top_account": "QQ_Timmy",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
