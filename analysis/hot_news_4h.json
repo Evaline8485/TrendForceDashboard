@@ -290,12 +290,12 @@
    "topic": "科技產業"
   }
  ],
- "generated_utc": "2026-12-21T01:50:00+00:00",
+ "generated_utc": "2026-12-21T02:12:35+00:00",
  "label": "Last 4 hours",
  "last_fetch_utc": "2026-12-21T01:50:00+00:00",
  "range": "4h",
  "rising_by_source": {
-  "rising_generated_at": "2026-12-20T16:30:42+08:00",
+  "rising_generated_at": "2026-12-21T01:42:16.261445+00:00",
   "rising_label": "Last 4 hours",
   "rising_range": "4h",
   "sources": [
@@ -325,6 +325,22 @@
       "url": "https://m.stock.naver.com/research/industry/47607"
      },
      {
+      "broker": "iM증권",
+      "broker_zh": "iM 證券",
+      "precision": "date",
+      "published_utc": "2026-12-21T01:05:40+00:00",
+      "title": "하드웨어 못지 않게 발전 중인 Physical AI",
+      "title_zh": "物理 AI 與硬體一樣發展",
+      "topics": [
+       {
+        "code": "Q",
+        "keyword": "Physical AI",
+        "label": "機器人 / Robotics"
+       }
+      ],
+      "url": "https://m.stock.naver.com/research/industry/47604"
+     },
+     {
       "broker": "유안타증권",
       "broker_zh": "元大證券",
       "precision": "date",
@@ -343,14 +359,36 @@
     ],
     "key": "naver_industry",
     "label": "Naver 研報｜產業",
-    "n_related": 2,
+    "n_related": 3,
     "url": "https://stock.naver.com/research/industry"
    },
    {
-    "articles": [],
+    "articles": [
+     {
+      "broker": "",
+      "broker_zh": "",
+      "precision": "exact",
+      "published_utc": "2026-12-21T00:10:56+00:00",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "title_zh": "美國參議院因輝達擔憂而透過出口管制立法",
+      "topics": [
+       {
+        "code": "N",
+        "keyword": "出口管制",
+        "label": "地緣政治 / 政策"
+       },
+       {
+        "code": "B",
+        "keyword": "Nvidia",
+        "label": "GPU / AI 加速器"
+       }
+      ],
+      "url": "https://asia.nikkei.com/economy/trade-war/us-senate-passes-export-control-legislation-amid-nvidia-concerns"
+     }
+    ],
     "key": "nikkei_tech",
     "label": "Nikkei Asia｜Tech",
-    "n_related": 0,
+    "n_related": 1,
     "url": "https://asia.nikkei.com/business/tech"
    },
    {
@@ -460,23 +498,53 @@
   ],
   "topics": [
    {
-    "code": "K",
-    "label": "AI 模型 / 應用",
-    "score": 90.0
+    "code": "F",
+    "label": "晶圓代工 / 先進製程",
+    "score": 85.6
    },
    {
-    "code": "O",
-    "label": "邊緣 AI / 新終端",
-    "score": 90.0
+    "code": "K",
+    "label": "AI 模型 / 應用",
+    "score": 42.1
+   },
+   {
+    "code": "N",
+    "label": "地緣政治 / 政策",
+    "score": 21.4
    },
    {
     "code": "D",
     "label": "CSP / 資料中心",
-    "score": 42.0
+    "score": 14.4
    },
    {
     "code": "A",
     "label": "記憶體 / HBM",
+    "score": 10.0
+   },
+   {
+    "code": "B",
+    "label": "GPU / AI 加速器",
+    "score": 10.0
+   },
+   {
+    "code": "C",
+    "label": "ASIC / 自研晶片",
+    "score": 10.0
+   },
+   {
+    "code": "J",
+    "label": "PCB / 載板 / 被動元件",
+    "score": 10.0
+   },
+   {
+    "code": "O",
+    "label": "邊緣 AI / 新終端",
+    "score": 10.0
+   },
+   {
+    "code": "Q",
+    "label": "機器人 / Robotics",
     "score": 10.0
    }
   ]
