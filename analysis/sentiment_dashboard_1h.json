@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T03:42:39.866000+00:00",
+  "generated_at": "2026-12-21T12:00:02+08:00",
   "time_range": "1h",
   "window": {
-    "start_utc": "2026-12-21T02:42:39.866000+00:00",
-    "end_utc": "2026-12-21T03:42:39.866000+00:00",
-    "start_tw": "Dec 21, 10:42",
-    "end_tw": "Dec 21, 11:42"
+    "start_utc": "2026-12-21T11:00:02+08:00",
+    "end_utc": "2026-12-21T12:00:02+08:00",
+    "start_tw": "Dec 21, 11:00",
+    "end_tw": "Dec 21, 12:00"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 27,
+      "total_posts": 35,
       "sentiment_counts": {
-        "negative": 9,
-        "neutral": 8,
-        "positive": 10
+        "neutral": 11,
+        "positive": 14,
+        "negative": 10
       },
       "sentiment_share": {
-        "negative": 0.333,
-        "neutral": 0.296,
-        "positive": 0.37
+        "neutral": 0.314,
+        "positive": 0.4,
+        "negative": 0.286
       },
       "top_terms": [
         "查看",
@@ -36,24 +36,18 @@
     },
     "temperature_bar": [
       {
-        "topic_id": 0,
-        "label": "美國 / 台灣 / 德州",
-        "heat": 90.0,
-        "volume": 25,
-        "engagement": 26051,
-        "entities": [
-          "美國",
-          "台灣",
-          "德州",
-          "華爾街",
-          "美國國會"
-        ],
+        "topic_id": 2,
+        "label": "shipments / puts",
+        "heat": 50.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 1,
+        "topic_id": 3,
         "label": "約新台幣",
-        "heat": 10.0,
+        "heat": 50.0,
         "volume": 2,
         "engagement": 1684,
         "entities": [
@@ -64,6 +58,30 @@
           "輝達"
         ],
         "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "vs",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，28 篇）",
+        "heat": 10.0,
+        "volume": 28,
+        "engagement": 26051,
+        "entities": [
+          "美國",
+          "台灣",
+          "德州",
+          "華爾街",
+          "美國國會"
+        ],
+        "is_catchall": true
       }
     ],
     "named_entities": [
@@ -130,95 +148,27 @@
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-21T02:42:39.866002+00:00",
-        "bucket_end": "2026-12-21T02:46:57.008859+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T02:46:57.008859+00:00",
-        "bucket_end": "2026-12-21T02:51:14.151716+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T02:51:14.151716+00:00",
-        "bucket_end": "2026-12-21T02:55:31.294573+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T02:55:31.294573+00:00",
-        "bucket_end": "2026-12-21T02:59:48.437430+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T02:59:48.437430+00:00",
-        "bucket_end": "2026-12-21T03:04:05.580287+00:00",
+        "bucket_start": "2026-12-21T11:00:02.000002+08:00",
+        "bucket_end": "2026-12-21T11:04:19.142859+08:00",
         "positive": 9,
         "neutral": 3,
-        "negative": 9,
+        "negative": 10,
         "positive_engagement": 13513,
         "neutral_engagement": 2743,
         "negative_engagement": 8479,
-        "net_sentiment": 0.0,
-        "post_count": 21,
+        "net_sentiment": -4.5,
+        "post_count": 22,
         "engagement": 24735,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "美國 / 台灣 / 德州",
-            "count": 19
+            "topic_id": 3,
+            "label": "約新台幣",
+            "count": 2
           },
           {
             "topic_id": 1,
-            "label": "約新台幣",
-            "count": 2
+            "label": "vs",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -237,12 +187,77 @@
             "interaction": 3518
           }
         ],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": 31.8,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-21T03:04:05.580287+00:00",
-        "bucket_end": "2026-12-21T03:08:22.723144+00:00",
+        "bucket_start": "2026-12-21T11:04:19.142859+08:00",
+        "bucket_end": "2026-12-21T11:08:36.285716+08:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "shipments / puts",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "TrendForce",
+            "platform": "X",
+            "text": "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source: buff.ly/LgeQrpe",
+            "url": "https://x.com/trendforce/status/2134847448270913837",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 23.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:08:36.285716+08:00",
+        "bucket_end": "2026-12-21T11:12:53.428573+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 19.1,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:12:53.428573+08:00",
+        "bucket_end": "2026-12-21T11:17:10.571430+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:17:10.571430+08:00",
+        "bucket_end": "2026-12-21T11:21:27.714287+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -258,8 +273,183 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T03:08:22.723144+00:00",
-        "bucket_end": "2026-12-21T03:12:39.866001+00:00",
+        "bucket_start": "2026-12-21T11:21:27.714287+08:00",
+        "bucket_end": "2026-12-21T11:25:44.857144+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 10.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:25:44.857144+08:00",
+        "bucket_end": "2026-12-21T11:30:02.000001+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 20.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:30:02.000001+08:00",
+        "bucket_end": "2026-12-21T11:34:19.142858+08:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+            "url": "https://x.com/SemiAnalysis_/status/2134854092824424456",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+            "url": "https://x.com/FT/status/2134854057210658899",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 22.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:34:19.142858+08:00",
+        "bucket_end": "2026-12-21T11:38:36.285715+08:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "shipments / puts",
+            "count": 1
+          },
+          {
+            "topic_id": 1,
+            "label": "vs",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "TrendForce",
+            "platform": "X",
+            "text": "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how ",
+            "url": "https://x.com/trendforce/status/2134855847708922259",
+            "interaction": 0
+          },
+          {
+            "handle": "tengyanAI",
+            "platform": "X",
+            "text": "Citadel turns bullish on AI..   looks like AI token usage follows almost exactly the same weekly pattern as corporate card spending.  only ~13% of weekly tokens are consumed on weekends, vs 29% if usa",
+            "url": "https://x.com/tengyanAI/status/2134855181187928208",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 22.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:38:36.285715+08:00",
+        "bucket_end": "2026-12-21T11:42:53.428572+08:00",
+        "positive": 1,
+        "neutral": 6,
+        "negative": 0,
+        "positive_engagement": 13,
+        "neutral_engagement": 2987,
+        "negative_engagement": 0,
+        "net_sentiment": 14.3,
+        "post_count": 7,
+        "engagement": 3000,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "clubhousetechjob",
+            "platform": "Facebook",
+            "text": "華碩尾牙普發兩萬+兩個月\n好讚喔…… \n查看更多",
+            "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid026LjfjWMSo73UQnJT2ntPpNEpFTyHhNpk9if1QGLc3UxpprRoY7giZ1WWzHjGouHJl?comment_id=1581747917118287",
+            "interaction": 1464
+          },
+          {
+            "handle": "clubhousetechjob",
+            "platform": "Facebook",
+            "text": "同樣在科技業，為什麼有人年薪80萬，有人年薪300萬？…… \n查看更多",
+            "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid02KEpsP1vjxz2ooC3fMcs2q8PHUNk9xGENczdhqBa9vsGt5R4VgoqW54kdWrZRwq84l?__cft__[0]=AZgwlKWoEs5LIZIKesGqzZZETJTAQ12iCtweSNdrjXEwUDP_6pYCUKaSp_qhK258Y1HPqiQiJ6PFG2650g13h7HLhn45OJ2t-ClvY7rsEp74iu5TiempPcxh9NZ5wa8-CzD0Arm8pl49-L-TzAQJ1etFhbpB0VamJe_lYTc2wgFwl_8J8CtoV1wx_64",
+            "interaction": 993
+          }
+        ],
+        "net_sentiment_smoothed": 22.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:42:53.428572+08:00",
+        "bucket_end": "2026-12-21T11:47:10.571429+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 12.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:47:10.571429+08:00",
+        "bucket_end": "2026-12-21T11:51:27.714286+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 2.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T11:51:27.714286+08:00",
+        "bucket_end": "2026-12-21T11:55:44.857143+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -275,110 +465,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T03:12:39.866001+00:00",
-        "bucket_end": "2026-12-21T03:16:57.008858+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:16:57.008858+00:00",
-        "bucket_end": "2026-12-21T03:21:14.151715+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:21:14.151715+00:00",
-        "bucket_end": "2026-12-21T03:25:31.294572+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:25:31.294572+00:00",
-        "bucket_end": "2026-12-21T03:29:48.437429+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:29:48.437429+00:00",
-        "bucket_end": "2026-12-21T03:34:05.580286+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:34:05.580286+00:00",
-        "bucket_end": "2026-12-21T03:38:22.723143+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T03:38:22.723143+00:00",
-        "bucket_end": "2026-12-21T03:42:39.866000+00:00",
+        "bucket_start": "2026-12-21T11:55:44.857143+08:00",
+        "bucket_end": "2026-12-21T12:00:02+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -396,28 +484,16 @@
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 0,
-        "label": "美國 / 台灣 / 德州",
+        "topic_id": 2,
+        "label": "shipments / puts",
         "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 19
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -434,6 +510,18 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -459,27 +547,89 @@
       },
       {
         "topic_id": 1,
+        "label": "vs",
+        "cells": [
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 3,
         "label": "約新台幣",
         "cells": [
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -522,37 +672,72 @@
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "clubhousetechjob",
-        "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "美國 / 台灣 / 德州",
+        "handle": "TrendForce",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "shipments / puts",
         "focus_share": 1.0,
-        "post_count": 6,
+        "post_count": 2,
         "unclustered_posts": 0
+      },
+      {
+        "handle": "SemiAnalysis_",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，28 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，28 篇）",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 2
       },
       {
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "美國 / 台灣 / 德州",
-        "focus_share": 0.905,
+        "top_topic_id": 3,
+        "top_topic_label": "約新台幣",
+        "focus_share": 1.0,
         "post_count": 21,
+        "unclustered_posts": 19
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，28 篇）",
+        "focus_share": 1.0,
+        "post_count": 6,
+        "unclustered_posts": 6
+      },
+      {
+        "handle": "tengyanAI",
+        "platform": "X",
+        "top_topic_id": 1,
+        "top_topic_label": "vs",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 0
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "shipments / puts",
+        "focus_share": 0.5,
+        "post_count": 2,
         "unclustered_posts": 0
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 0,
-        "label": "美國 / 台灣 / 德州",
-        "total_engagement": 26051,
-        "post_count": 25,
-        "top_account": "yutinghaosfinance",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 23051,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
+        "topic_id": 3,
         "label": "約新台幣",
         "total_engagement": 1684,
         "post_count": 2,
@@ -560,18 +745,48 @@
         "top_account_platform": "Facebook",
         "top_account_engagement": 1684,
         "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "shipments / puts",
+        "total_engagement": 0,
+        "post_count": 3,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "vs",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "tengyanAI",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，28 篇）",
+        "total_engagement": 26051,
+        "post_count": 28,
+        "top_account": "yutinghaosfinance",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 23051,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 27,
+          "post_count": 34,
           "likes": 27735,
           "engagement": 27735,
-          "avg_engagement": 1027.2
+          "avg_engagement": 815.7
         },
         "afternoon": {
-          "post_count": 0,
+          "post_count": 1,
           "likes": 0,
           "engagement": 0,
           "avg_engagement": 0.0
