@@ -1,63 +1,127 @@
 {
-  "generated_at": "2026-12-21T16:18:41+08:00",
+  "generated_at": "2026-12-21T09:00:55.401836+00:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-21T12:18:41+08:00",
-    "end_utc": "2026-12-21T16:18:41+08:00",
-    "start_tw": "Dec 21, 12:18",
-    "end_tw": "Dec 21, 16:18"
+    "start_utc": "2026-12-21T05:00:55.401836+00:00",
+    "end_utc": "2026-12-21T09:00:55.401836+00:00",
+    "start_tw": "Dec 21, 13:00",
+    "end_tw": "Dec 21, 17:00"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 25,
+      "total_posts": 71,
       "sentiment_counts": {
-        "positive": 11,
-        "negative": 7,
-        "neutral": 7
+        "positive": 23,
+        "negative": 22,
+        "neutral": 26
       },
       "sentiment_share": {
-        "positive": 0.44,
-        "negative": 0.28,
-        "neutral": 0.28
+        "positive": 0.324,
+        "negative": 0.31,
+        "neutral": 0.366
       },
       "top_terms": [
-        "capacity",
-        "wafer",
-        "mrf",
-        "samsung",
-        "memory",
-        "轉向",
-        "globalwafers",
-        "safety",
-        "prime",
-        "korean"
+        "更多",
+        "查看",
+        "看更",
+        "查看更",
+        "看更多",
+        "晶片",
+        "記憶",
+        "憶體",
+        "記憶體",
+        "capacity"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 0,
-        "label": "mrf / lu / prime",
+        "topic_id": 5,
+        "label": "摩根大通",
         "heat": 90.0,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
+        "volume": 2,
+        "engagement": 53,
+        "entities": [
+          "摩根",
+          "大通",
+          "加密",
+          "日月光"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "asml / nvidia",
+        "heat": 90.0,
+        "volume": 2,
+        "engagement": 29,
+        "entities": [
+          "台積電",
+          "曝光",
+          "張力"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "nvidia",
+        "heat": 81.7,
+        "volume": 2,
+        "engagement": 21,
+        "entities": [
+          "顧問",
+          "國安",
+          "海湖",
+          "白宮",
+          "張力拉"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "megaspeed",
+        "heat": 75.7,
+        "volume": 2,
+        "engagement": 17,
+        "entities": [
+          "新加坡"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "eps",
+        "heat": 62.1,
+        "volume": 2,
+        "engagement": 8,
+        "entities": [
+          "聯發科"
+        ],
         "is_catchall": false
       },
       {
         "topic_id": 2,
-        "label": "samsung / memory / wafer / capacity",
-        "heat": 10.0,
+        "label": "mrf / lu",
+        "heat": 50.0,
         "volume": 2,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "wafer / globalwafers / memory / capacity",
+        "topic_id": 8,
+        "label": "samsung / hbm / dram / memory",
         "heat": 10.0,
-        "volume": 2,
+        "volume": 1,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 13,
+        "label": "globalwafers / wafer",
+        "heat": 10.0,
+        "volume": 1,
         "engagement": 0,
         "entities": [
           "環球晶",
@@ -66,36 +130,120 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "safety",
+        "topic_id": 11,
+        "label": "samsung",
         "heat": 10.0,
-        "volume": 2,
+        "volume": 1,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 1,
-        "label": "其他（未分群，16 篇）",
+        "topic_id": 4,
+        "label": "memory / wafer / globalwafers / capacity",
         "heat": 10.0,
-        "volume": 16,
+        "volume": 1,
         "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "capacity",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "hbm",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 13,
+        "entities": [
+          "鮮明"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "dram",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 13,
+        "entities": [
+          "摩根士丹利",
+          "亞洲",
+          "庫存"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，52 篇）",
+        "heat": 10.0,
+        "volume": 52,
+        "engagement": 2184,
         "entities": [
           "美國",
-          "美國商務部",
-          "參議院銀行委員會"
+          "台灣",
+          "普發",
+          "國泰",
+          "威士忌"
         ],
         "is_catchall": true
       }
     ],
     "named_entities": [
       {
+        "entity": "美國",
+        "count": 3
+      },
+      {
         "entity": "環球晶",
+        "count": 3
+      },
+      {
+        "entity": "徐秀蘭",
         "count": 2
       },
       {
-        "entity": "美國",
-        "count": 1
+        "entity": "摩根",
+        "count": 2
+      },
+      {
+        "entity": "大通",
+        "count": 2
+      },
+      {
+        "entity": "聯發科",
+        "count": 2
+      },
+      {
+        "entity": "台灣",
+        "count": 2
+      },
+      {
+        "entity": "普發",
+        "count": 2
+      },
+      {
+        "entity": "國泰",
+        "count": 2
+      },
+      {
+        "entity": "威士忌",
+        "count": 2
+      },
+      {
+        "entity": "寶藏",
+        "count": 2
+      },
+      {
+        "entity": "謝謝",
+        "count": 2
       },
       {
         "entity": "美國商務部",
@@ -106,62 +254,71 @@
         "count": 1
       },
       {
-        "entity": "徐秀蘭",
+        "entity": "徐直軍",
         "count": 1
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-21T12:18:40.999994+08:00",
-        "bucket_end": "2026-12-21T12:35:49.571423+08:00",
+        "bucket_start": "2026-12-21T05:00:55.401830+00:00",
+        "bucket_end": "2026-12-21T05:18:03.973259+00:00",
         "positive": 0,
-        "neutral": 0,
+        "neutral": 1,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T12:35:49.571423+08:00",
-        "bucket_end": "2026-12-21T12:52:58.142852+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": -100.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "mrf / lu / prime",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "FT",
             "platform": "X",
-            "text": "The British prime minister said unauthorised briefings against the monarch over scrapping the House of Lords must ‘stop immediately’, as he attempts to heal a rare rift between Downing Street and Buck",
-            "url": "https://x.com/FT/status/2134874306324705628",
+            "text": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+            "url": "https://x.com/FT/status/2134879522725962235",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": 26.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T12:52:58.142852+08:00",
-        "bucket_end": "2026-12-21T13:10:06.714281+08:00",
+        "bucket_start": "2026-12-21T05:18:03.973259+00:00",
+        "bucket_end": "2026-12-21T05:35:12.544688+00:00",
+        "positive": 1,
+        "neutral": 2,
+        "negative": 2,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": -20.0,
+        "post_count": 5,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+            "url": "https://x.com/FT/status/2134884654658310352",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Will the New South continue to surge?",
+            "url": "https://x.com/FT/status/2134884642926829690",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 45.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T05:35:12.544688+00:00",
+        "bucket_end": "2026-12-21T05:52:21.116117+00:00",
         "positive": 1,
         "neutral": 0,
         "negative": 0,
@@ -171,69 +328,6 @@
         "net_sentiment": 100.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 3,
-            "label": "safety",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Former CEO of Intel, Pat Gelsinger, says AI labs asking to be regulated is \"bogus\" and are underinvesting in testing and safety:  Pat Gelsinger: \"Well, I see it from two very different dimensions ther",
-            "url": "https://x.com/pequityresearch/status/2134876518559993901",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T13:10:06.714281+08:00",
-        "bucket_end": "2026-12-21T13:27:15.285710+08:00",
-        "positive": 1,
-        "neutral": 2,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 4,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "The new age of every nation for itself",
-            "url": "https://x.com/FT/status/2134882927850709475",
-            "interaction": 0
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Being good at being prime minister is not enough",
-            "url": "https://x.com/FT/status/2134882920078688736",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-21T13:27:15.285710+08:00",
-        "bucket_end": "2026-12-21T13:44:23.857139+08:00",
-        "positive": 1,
-        "neutral": 1,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 3,
-        "engagement": 0,
         "top_topics": [],
         "top_posts": [
           {
@@ -242,21 +336,14 @@
             "text": "One-share-one-vote is a luxury EU airlines can’t easily afford ft.trib.al/Vb6Yr94  | opinion",
             "url": "https://x.com/FT/status/2134886896534749372",
             "interaction": 0
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
-            "url": "https://x.com/FT/status/2134884654658310352",
-            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 36.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T13:44:23.857139+08:00",
-        "bucket_end": "2026-12-21T14:01:32.428568+08:00",
+        "bucket_start": "2026-12-21T05:52:21.116117+00:00",
+        "bucket_end": "2026-12-21T06:09:29.687546+00:00",
         "positive": 3,
         "neutral": 0,
         "negative": 0,
@@ -268,13 +355,18 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "mrf / lu / prime",
+            "topic_id": 2,
+            "label": "mrf / lu",
             "count": 1
           },
           {
             "topic_id": 4,
-            "label": "wafer / globalwafers / memory / capacity",
+            "label": "memory / wafer / globalwafers / capacity",
+            "count": 1
+          },
+          {
+            "topic_id": 10,
+            "label": "capacity",
             "count": 1
           }
         ],
@@ -294,12 +386,12 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 56.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T14:01:32.428568+08:00",
-        "bucket_end": "2026-12-21T14:18:40.999997+08:00",
+        "bucket_start": "2026-12-21T06:09:29.687546+00:00",
+        "bucket_end": "2026-12-21T06:26:38.258975+00:00",
         "positive": 0,
         "neutral": 1,
         "negative": 0,
@@ -319,12 +411,12 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 66.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T14:18:40.999997+08:00",
-        "bucket_end": "2026-12-21T14:35:49.571426+08:00",
+        "bucket_start": "2026-12-21T06:26:38.258975+00:00",
+        "bucket_end": "2026-12-21T06:43:46.830404+00:00",
         "positive": 1,
         "neutral": 0,
         "negative": 0,
@@ -336,8 +428,8 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "samsung / memory / wafer / capacity",
+            "topic_id": 11,
+            "label": "samsung",
             "count": 1
           }
         ],
@@ -350,30 +442,30 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 60.0,
+        "net_sentiment_smoothed": 66.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T14:35:49.571426+08:00",
-        "bucket_end": "2026-12-21T14:52:58.142855+08:00",
-        "positive": 1,
+        "bucket_start": "2026-12-21T06:43:46.830404+00:00",
+        "bucket_end": "2026-12-21T07:00:55.401833+00:00",
+        "positive": 2,
         "neutral": 0,
         "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 2,
+        "net_sentiment": 33.3,
+        "post_count": 3,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "samsung / memory / wafer / capacity",
+            "topic_id": 8,
+            "label": "samsung / hbm / dram / memory",
             "count": 1
           },
           {
-            "topic_id": 0,
-            "label": "mrf / lu / prime",
+            "topic_id": 2,
+            "label": "mrf / lu",
             "count": 1
           }
         ],
@@ -393,37 +485,12 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 60.0,
+        "net_sentiment_smoothed": 46.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T14:52:58.142855+08:00",
-        "bucket_end": "2026-12-21T15:10:06.714284+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Free report from Goldman Sachs called: TOP of MIND - 2026: 3 THEMES IN CHARTS  Click the link in replies below to read 👇",
-            "url": "https://x.com/pequityresearch/status/2134906716919869656",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 60.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T15:10:06.714284+08:00",
-        "bucket_end": "2026-12-21T15:27:15.285713+08:00",
+        "bucket_start": "2026-12-21T07:00:55.401833+00:00",
+        "bucket_end": "2026-12-21T07:18:03.973262+00:00",
         "positive": 1,
         "neutral": 0,
         "negative": 0,
@@ -443,60 +510,45 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 30.0,
+        "net_sentiment_smoothed": 40.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T15:27:15.285713+08:00",
-        "bucket_end": "2026-12-21T15:44:23.857142+08:00",
+        "bucket_start": "2026-12-21T07:18:03.973262+00:00",
+        "bucket_end": "2026-12-21T07:35:12.544691+00:00",
         "positive": 0,
-        "neutral": 2,
+        "neutral": 0,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 2,
+        "post_count": 0,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 4,
-            "label": "wafer / globalwafers / memory / capacity",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "QQ_Timmy",
-            "platform": "X",
-            "text": "〈環球晶2027年各尺寸晶圓產能全數售罄並調漲售價〉  1、2027年產能售罄與需求動能 1）半導體矽晶圓廠環球晶（GlobalWafers, 6488.TWO）董事長徐秀蘭於2026年12月21日表示，市場需求較原先預期強勁，2027年包含12吋、8吋與6吋在內的各尺寸矽晶圓產能皆已全數賣完。 Show more",
-            "url": "https://x.com/QQ_Timmy/status/2134916858084007978",
-            "interaction": 0
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Imperial Brands receives fourth takeover offer",
-            "url": "https://x.com/FT/status/2134916895312584956",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 30.0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 20.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T15:44:23.857142+08:00",
-        "bucket_end": "2026-12-21T16:01:32.428571+08:00",
+        "bucket_start": "2026-12-21T07:35:12.544691+00:00",
+        "bucket_end": "2026-12-21T07:52:21.116120+00:00",
         "positive": 0,
-        "neutral": 1,
+        "neutral": 2,
         "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": -50.0,
-        "post_count": 2,
+        "net_sentiment": -33.3,
+        "post_count": 3,
         "engagement": 0,
-        "top_topics": [],
+        "top_topics": [
+          {
+            "topic_id": 13,
+            "label": "globalwafers / wafer",
+            "count": 1
+          }
+        ],
         "top_posts": [
           {
             "handle": "QQ_Timmy",
@@ -506,6 +558,37 @@
             "interaction": 0
           },
           {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "〈環球晶2027年各尺寸晶圓產能全數售罄並調漲售價〉  1、2027年產能售罄與需求動能 1）半導體矽晶圓廠環球晶（GlobalWafers, 6488.TWO）董事長徐秀蘭於2026年12月21日表示，市場需求較原先預期強勁，2027年包含12吋、8吋與6吋在內的各尺寸矽晶圓產能皆已全數賣完。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2134916858084007978",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 6.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T07:52:21.116120+00:00",
+        "bucket_end": "2026-12-21T08:09:29.687549+00:00",
+        "positive": 0,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 6,
+            "label": "megaspeed",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
             "handle": "pequityresearch",
             "platform": "X",
             "text": "Singapore's Minister for Home Affairs, Kasiviswanathan Shanmugam, says Singapore is reopening the Megaspeed file, with a new inspector getting full access to its records and staff:  Shanmugam: \"We dec",
@@ -513,20 +596,20 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 12.5,
+        "net_sentiment_smoothed": -13.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T16:01:32.428571+08:00",
-        "bucket_end": "2026-12-21T16:18:41+08:00",
+        "bucket_start": "2026-12-21T08:09:29.687549+00:00",
+        "bucket_end": "2026-12-21T08:26:38.258978+00:00",
         "positive": 1,
         "neutral": 0,
-        "negative": 1,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 2,
+        "net_sentiment": -33.3,
+        "post_count": 3,
         "engagement": 0,
         "top_topics": [],
         "top_posts": [
@@ -540,81 +623,84 @@
           {
             "handle": "FT",
             "platform": "X",
-            "text": "Kris Licht, chief executive of health and hygiene group Reckitt, talks to the FT’s Patrick Jenkins about why he never thinks of company decisions as hard — and how he is navigating global tensions ft.",
-            "url": "https://x.com/FT/status/2134924290004840537",
+            "text": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
+            "url": "https://x.com/FT/status/2134926516559434110",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -16.7,
+        "net_sentiment_smoothed": -15.1,
         "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T08:26:38.258978+00:00",
+        "bucket_end": "2026-12-21T08:43:46.830407+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -10.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T08:43:46.830407+00:00",
+        "bucket_end": "2026-12-21T09:00:55.401836+00:00",
+        "positive": 12,
+        "neutral": 18,
+        "negative": 16,
+        "positive_engagement": 212,
+        "neutral_engagement": 198,
+        "negative_engagement": 258,
+        "net_sentiment": -8.7,
+        "post_count": 46,
+        "engagement": 668,
+        "top_topics": [
+          {
+            "topic_id": 7,
+            "label": "nvidia",
+            "count": 2
+          },
+          {
+            "topic_id": 3,
+            "label": "eps",
+            "count": 2
+          },
+          {
+            "topic_id": 5,
+            "label": "摩根大通",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "#微軟\n 爆核彈級漏洞後遭 AI 工具火速掃描，連首相與資安單位都改口喊拔插頭，過去的防線禁忌瞬間翻轉。",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid02PGyN7Y5YPciNW5X15ep8Qdw4P2obgBsdW1ySNPCURVtiUktFgTfxy2JcJe2QAvpSl?__cft__[0]=AZh2nYsByE7fRWN812UvW75-E4hVXgCUNVBrt9I0AqAjDaE629FX7ta8VLKz8WbQxi8pTRyZOonnJ1Cq9E9NfERk1lhuQCSPmq4NY9R7RzMkgpjANLtgXLNuVPcbgAPFnvuL3y9gWnJ_0yn8XcOpWxjmzlqIz0m0xDdrwuWncVjuptcl1FxVJggLDAw",
+            "interaction": 48
+          },
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "#摩根大通\n 罕見下修 CoWoS 需求卻喊出 3,300 元目標價，同時把後段擴張主力交棒 \n#日月光\n 與 Amkor，降溫與升溫同框。",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid02Z9zqgwB1YeXQrXX2RRauj2x7qU3sHSjyrCJNVZsmJ1opNeNaUUN6qdVMqeKgGvCVl?__cft__[0]=AZjfjofBWcP8PtRu_M1knx6_aaeFGaEXfAzbMnst0Hc5ZLYJFiF06tGC38f6EF7-m62YC8bVC6a4WNp92U2LOt3GlZJmnBZUcA8wtSejmaojpx2qf6OMNjuXxDXKrGABc-sVAJ61BQ5hqGiy7APAee05MIlZdxkf5q-fJGP0ZnzOLVjvjyh78ATsc98",
+            "interaction": 46
+          }
+        ],
+        "net_sentiment_smoothed": -14.0,
+        "is_anomaly": true
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 0,
-        "label": "mrf / lu / prime",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
         "topic_id": 2,
-        "label": "samsung / memory / wafer / capacity",
+        "label": "mrf / lu",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -629,28 +715,28 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 100.0,
             "volume": 1
           },
           {
-            "net_sentiment": 100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -675,8 +761,8 @@
         ]
       },
       {
-        "topic_id": 4,
-        "label": "wafer / globalwafers / memory / capacity",
+        "topic_id": 6,
+        "label": "megaspeed",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -699,10 +785,6 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
           },
@@ -733,12 +815,78 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          }
+        ]
+      },
+      {
+        "topic_id": 7,
+        "label": "nvidia",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 2
           }
         ]
       },
       {
         "topic_id": 3,
-        "label": "safety",
+        "label": "eps",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -749,9 +897,121 @@
             "volume": 0
           },
           {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "摩根大通",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
             "net_sentiment": 100.0,
-            "volume": 1
-          },
+            "volume": 2
+          }
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "asml / nvidia",
+        "cells": [
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -795,6 +1055,18 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 2
           }
         ]
       }
@@ -803,8 +1075,8 @@
       {
         "handle": "jukan05",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "samsung / memory / wafer / capacity",
+        "top_topic_id": 8,
+        "top_topic_label": "samsung / hbm / dram / memory",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
@@ -812,89 +1084,215 @@
       {
         "handle": "QQ_Timmy",
         "platform": "X",
-        "top_topic_id": 4,
-        "top_topic_label": "wafer / globalwafers / memory / capacity",
+        "top_topic_id": 13,
+        "top_topic_label": "globalwafers / wafer",
         "focus_share": 1.0,
         "post_count": 3,
         "unclustered_posts": 2
       },
       {
-        "handle": "pequityresearch",
-        "platform": "X",
-        "top_topic_id": 3,
-        "top_topic_label": "safety",
-        "focus_share": 1.0,
-        "post_count": 4,
-        "unclustered_posts": 3
-      },
-      {
         "handle": "FT",
         "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "mrf / lu",
+        "focus_share": 1.0,
+        "post_count": 13,
+        "unclustered_posts": 11
+      },
+      {
+        "handle": "TrendForce.tw",
+        "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "mrf / lu / prime",
-        "focus_share": 0.75,
-        "post_count": 14,
-        "unclustered_posts": 10
+        "top_topic_label": "其他（未分群，52 篇）",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "ctee.fans",
+        "platform": "Facebook",
+        "top_topic_id": 3,
+        "top_topic_label": "eps",
+        "focus_share": 1.0,
+        "post_count": 23,
+        "unclustered_posts": 22
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，52 篇）",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 2
       },
       {
         "handle": "dnystedt",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "samsung / memory / wafer / capacity",
+        "top_topic_id": 11,
+        "top_topic_label": "samsung",
         "focus_share": 0.5,
         "post_count": 3,
         "unclustered_posts": 1
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 6,
+        "top_topic_label": "megaspeed",
+        "focus_share": 0.5,
+        "post_count": 3,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 7,
+        "top_topic_label": "nvidia",
+        "focus_share": 0.2,
+        "post_count": 21,
+        "unclustered_posts": 11
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 2,
-        "label": "samsung / memory / wafer / capacity",
-        "total_engagement": 0,
+        "topic_id": 5,
+        "label": "摩根大通",
+        "total_engagement": 53,
         "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 53,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "asml / nvidia",
+        "total_engagement": 29,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 29,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "nvidia",
+        "total_engagement": 21,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 21,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "megaspeed",
+        "total_engagement": 17,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 17,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "hbm",
+        "total_engagement": 13,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 13,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 9,
+        "label": "dram",
+        "total_engagement": 13,
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 13,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "eps",
+        "total_engagement": 8,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 8,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 8,
+        "label": "samsung / hbm / dram / memory",
+        "total_engagement": 0,
+        "post_count": 1,
         "top_account": "jukan05",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "wafer / globalwafers / memory / capacity",
+        "topic_id": 13,
+        "label": "globalwafers / wafer",
         "total_engagement": 0,
-        "post_count": 2,
+        "post_count": 1,
         "top_account": "QQ_Timmy",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "safety",
+        "topic_id": 2,
+        "label": "mrf / lu",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 11,
+        "label": "samsung",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "memory / wafer / globalwafers / capacity",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "capacity",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "pequityresearch",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "mrf / lu / prime",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "其他（未分群，16 篇）",
-        "total_engagement": 0,
-        "post_count": 16,
-        "top_account": "QQ_Timmy",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
+        "label": "其他（未分群，52 篇）",
+        "total_engagement": 2184,
+        "post_count": 52,
+        "top_account": "clubhousetechjob",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 1670,
         "is_catchall": true
       }
     ],
@@ -907,10 +1305,10 @@
           "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 25,
-          "likes": 0,
-          "engagement": 0,
-          "avg_engagement": 0.0
+          "post_count": 71,
+          "likes": 2338,
+          "engagement": 2338,
+          "avg_engagement": 32.9
         },
         "evening": {
           "post_count": 0,
