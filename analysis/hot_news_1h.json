@@ -3,7 +3,7 @@
  "events": [
   {
    "category": "政策/監管",
-   "heat": 20.6,
+   "heat": 16.9,
    "id": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
    "latest_precision": "exact",
    "latest_utc": "2026-12-21T03:38:01+00:00",
@@ -38,14 +38,14 @@
    "topic": "AI 晶片"
   }
  ],
- "generated_utc": "2026-12-21T03:42:46+00:00",
+ "generated_utc": "2026-12-21T04:26:54+00:00",
  "label": "Last hour",
- "last_fetch_utc": "2026-12-21T03:42:46+00:00",
+ "last_fetch_utc": "2026-12-21T04:26:54+00:00",
  "range": "1h",
  "rising_by_source": {
-  "rising_generated_at": "2026-12-21T01:42:16.261445+00:00",
-  "rising_label": "Last 4 hours",
-  "rising_range": "4h",
+  "rising_generated_at": "2026-12-21T03:42:39.866000+00:00",
+  "rising_label": "Last hour",
+  "rising_range": "1h",
   "sources": [
    {
     "articles": [],
@@ -158,24 +158,39 @@
   ],
   "topics": [
    {
-    "code": "F",
-    "label": "晶圓代工 / 先進製程",
-    "score": 85.6
+    "code": "E",
+    "label": "AI 伺服器供應鏈",
+    "score": 90.0
+   },
+   {
+    "code": "O",
+    "label": "邊緣 AI / 新終端",
+    "score": 90.0
    },
    {
     "code": "K",
     "label": "AI 模型 / 應用",
-    "score": 42.1
+    "score": 56.1
    },
    {
     "code": "N",
     "label": "地緣政治 / 政策",
-    "score": 21.4
+    "score": 55.7
    },
    {
-    "code": "D",
-    "label": "CSP / 資料中心",
-    "score": 14.4
+    "code": "B",
+    "label": "GPU / AI 加速器",
+    "score": 52.3
+   },
+   {
+    "code": "F",
+    "label": "晶圓代工 / 先進製程",
+    "score": 50.5
+   },
+   {
+    "code": "M",
+    "label": "台股市場",
+    "score": 50.2
    },
    {
     "code": "A",
@@ -183,28 +198,13 @@
     "score": 10.0
    },
    {
-    "code": "B",
-    "label": "GPU / AI 加速器",
+    "code": "D",
+    "label": "CSP / 資料中心",
     "score": 10.0
    },
    {
-    "code": "C",
-    "label": "ASIC / 自研晶片",
-    "score": 10.0
-   },
-   {
-    "code": "J",
-    "label": "PCB / 載板 / 被動元件",
-    "score": 10.0
-   },
-   {
-    "code": "O",
-    "label": "邊緣 AI / 新終端",
-    "score": 10.0
-   },
-   {
-    "code": "Q",
-    "label": "機器人 / Robotics",
+    "code": "L",
+    "label": "總經 / Fed",
     "score": 10.0
    }
   ]
@@ -215,7 +215,7 @@
    "key": "naver_company",
    "label": "Naver 研報｜個股",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://stock.naver.com/research/company",
    "used": 0
@@ -225,7 +225,7 @@
    "key": "naver_industry",
    "label": "Naver 研報｜產業",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://stock.naver.com/research/industry",
    "used": 0
@@ -235,7 +235,7 @@
    "key": "nikkei_tech",
    "label": "Nikkei Asia｜Tech",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://asia.nikkei.com/business/tech",
    "used": 0
@@ -245,7 +245,7 @@
    "key": "cnbc_tech",
    "label": "CNBC｜Technology",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.cnbc.com/technology/",
    "used": 1
@@ -255,7 +255,7 @@
    "key": "register_all",
    "label": "The Register｜綜合",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.theregister.com/",
    "used": 0
@@ -265,7 +265,7 @@
    "key": "register_storage",
    "label": "The Register｜Storage（記憶體）",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.theregister.com/on_prem/storage/",
    "used": 0
@@ -275,7 +275,7 @@
    "key": "register_systems",
    "label": "The Register｜Systems（系統）",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.theregister.com/on_prem/systems/",
    "used": 0
@@ -285,7 +285,7 @@
    "key": "toms_semis",
    "label": "Tom's Hardware｜Semiconductors（半導體）",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.tomshardware.com/tech-industry/manufacturing/semiconductors",
    "used": 0
@@ -295,7 +295,7 @@
    "key": "toms_news",
    "label": "Tom's Hardware｜News",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.tomshardware.com/news",
    "used": 0
@@ -305,7 +305,7 @@
    "key": "toms_industry",
    "label": "Tom's Hardware｜Tech Industry（綜合）",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.tomshardware.com/tech-industry",
    "used": 0
@@ -315,7 +315,7 @@
    "key": "ked_companies",
    "label": "KED Global｜Companies（韓經）",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.kedglobal.com/Companies/newsList/ked001000000",
    "used": 0
@@ -325,7 +325,7 @@
    "key": "ft_markets",
    "label": "FT｜Markets",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.ft.com/markets",
    "used": 0
@@ -335,7 +335,7 @@
    "key": "ft_technology",
    "label": "FT｜Technology",
    "last_error": null,
-   "last_ok_utc": "2026-12-21T03:42:46+00:00",
+   "last_ok_utc": "2026-12-21T04:26:54+00:00",
    "last_status": "ok",
    "url": "https://www.ft.com/technology",
    "used": 0
@@ -346,7 +346,7 @@
   "other": null,
   "topics": [
    {
-    "heat": 20.6,
+    "heat": 16.9,
     "n_articles": 1,
     "n_events": 1,
     "n_outlets": 1,
@@ -362,9 +362,9 @@
   ]
  },
  "window": {
-  "end_tw": "Dec 21, 11:42",
-  "end_utc": "2026-12-21T03:42:46+00:00",
-  "start_tw": "Dec 21, 10:42",
-  "start_utc": "2026-12-21T02:42:46+00:00"
+  "end_tw": "Dec 21, 12:26",
+  "end_utc": "2026-12-21T04:26:54+00:00",
+  "start_tw": "Dec 21, 11:26",
+  "start_utc": "2026-12-21T03:26:54+00:00"
  }
 }
