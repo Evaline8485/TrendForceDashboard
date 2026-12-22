@@ -1,103 +1,148 @@
 {
-  "generated_at": "2026-12-21T21:17:45.328000+08:00",
+  "generated_at": "2026-12-22T01:05:20.397252+00:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-21T17:17:45.328000+08:00",
-    "end_utc": "2026-12-21T21:17:45.328000+08:00",
-    "start_tw": "Dec 21, 17:17",
-    "end_tw": "Dec 21, 21:17"
+    "start_utc": "2026-12-21T21:05:20.397252+00:00",
+    "end_utc": "2026-12-22T01:05:20.397252+00:00",
+    "start_tw": "Dec 22, 05:05",
+    "end_tw": "Dec 22, 09:05"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 5,
+      "total_posts": 37,
       "sentiment_counts": {
-        "neutral": 1,
-        "positive": 3,
-        "negative": 1
+        "negative": 12,
+        "neutral": 16,
+        "positive": 9
       },
       "sentiment_share": {
-        "neutral": 0.2,
-        "positive": 0.6,
-        "negative": 0.2
+        "negative": 0.324,
+        "neutral": 0.432,
+        "positive": 0.243
       },
       "top_terms": [
-        "imports",
-        "dram",
-        "memory",
-        "targets",
-        "hbm",
-        "gain",
-        "huawei",
-        "ascend",
-        "shipments",
-        "surge"
+        "查看",
+        "看更",
+        "更多",
+        "查看更",
+        "看更多",
+        "供應",
+        "資安",
+        "布重",
+        "發布重",
+        "衛星"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 0,
-        "label": "hbm / imports / dram / memory",
+        "topic_id": 1,
+        "label": "booking",
         "heat": 50.0,
-        "volume": 5,
-        "engagement": 9,
-        "entities": [],
+        "volume": 2,
+        "engagement": 727,
+        "entities": [
+          "安危"
+        ],
         "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "發布重訊",
+        "heat": 50.0,
+        "volume": 3,
+        "engagement": 574,
+        "entities": [
+          "華碩",
+          "台灣",
+          "智慧",
+          "台智雲",
+          "和泰"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "其他（未分群，32 篇）",
+        "heat": 10.0,
+        "volume": 32,
+        "engagement": 8653,
+        "entities": [
+          "美國",
+          "台灣",
+          "中國",
+          "歐洲",
+          "衛星"
+        ],
+        "is_catchall": true
       }
     ],
-    "named_entities": [],
+    "named_entities": [
+      {
+        "entity": "美國",
+        "count": 6
+      },
+      {
+        "entity": "台灣",
+        "count": 4
+      },
+      {
+        "entity": "中國",
+        "count": 3
+      },
+      {
+        "entity": "歐洲",
+        "count": 2
+      },
+      {
+        "entity": "衛星",
+        "count": 2
+      },
+      {
+        "entity": "台積電",
+        "count": 2
+      },
+      {
+        "entity": "輝達",
+        "count": 2
+      },
+      {
+        "entity": "毛利",
+        "count": 1
+      },
+      {
+        "entity": "鴉片",
+        "count": 1
+      },
+      {
+        "entity": "愛德華",
+        "count": 1
+      },
+      {
+        "entity": "人瑞",
+        "count": 1
+      },
+      {
+        "entity": "埃塞爾",
+        "count": 1
+      },
+      {
+        "entity": "長壽",
+        "count": 1
+      },
+      {
+        "entity": "封鎖預",
+        "count": 1
+      },
+      {
+        "entity": "馬斯克",
+        "count": 1
+      }
+    ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-21T17:17:45.327994+08:00",
-        "bucket_end": "2026-12-21T17:34:53.899423+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 5,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 5,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "hbm / imports / dram / memory",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "👀 Could TSMC bring its foundry model to 3D memory? It’s reportedly exploring vertical stacking and capacitorless gain-cell memory that could help bridge the performance gap between SRAM and HBM.   🚀 T",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7540710291483996160/",
-            "interaction": 5
-          }
-        ],
-        "net_sentiment_smoothed": 33.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T17:34:53.899423+08:00",
-        "bucket_end": "2026-12-21T17:52:02.470852+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 25.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T17:52:02.470852+08:00",
-        "bucket_end": "2026-12-21T18:09:11.042281+08:00",
+        "bucket_start": "2026-12-21T21:05:20.397246+00:00",
+        "bucket_end": "2026-12-21T21:22:28.968675+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -113,8 +158,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T18:09:11.042281+08:00",
-        "bucket_end": "2026-12-21T18:26:19.613710+08:00",
+        "bucket_start": "2026-12-21T21:22:28.968675+00:00",
+        "bucket_end": "2026-12-21T21:39:37.540104+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -126,43 +171,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -20.0,
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T18:26:19.613710+08:00",
-        "bucket_end": "2026-12-21T18:43:28.185139+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": -100.0,
-        "post_count": 1,
-        "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "hbm / imports / dram / memory",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "💥The Senate-passed MATCH Act targets the TC and hybrid bonders China still imports. With CXMT's HBM3E yields reportedly still struggling, could China's homegrown HBM stall before it even scales?   👀 C",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7540725358350868480/",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": -20.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T18:43:28.185139+08:00",
-        "bucket_end": "2026-12-21T19:00:36.756568+08:00",
+        "bucket_start": "2026-12-21T21:39:37.540104+00:00",
+        "bucket_end": "2026-12-21T21:56:46.111533+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -174,12 +188,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -20.0,
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T19:00:36.756568+08:00",
-        "bucket_end": "2026-12-21T19:17:45.327997+08:00",
+        "bucket_start": "2026-12-21T21:56:46.111533+00:00",
+        "bucket_end": "2026-12-21T22:13:54.682962+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -191,12 +205,114 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -20.0,
+        "net_sentiment_smoothed": 0.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T19:17:45.327997+08:00",
-        "bucket_end": "2026-12-21T19:34:53.899426+08:00",
+        "bucket_start": "2026-12-21T22:13:54.682962+00:00",
+        "bucket_end": "2026-12-21T22:31:03.254391+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T22:31:03.254391+00:00",
+        "bucket_end": "2026-12-21T22:48:11.825820+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T22:48:11.825820+00:00",
+        "bucket_end": "2026-12-21T23:05:20.397249+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T23:05:20.397249+00:00",
+        "bucket_end": "2026-12-21T23:22:28.968678+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T23:22:28.968678+00:00",
+        "bucket_end": "2026-12-21T23:39:37.540107+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T23:39:37.540107+00:00",
+        "bucket_end": "2026-12-21T23:56:46.111536+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-21T23:56:46.111536+00:00",
+        "bucket_end": "2026-12-22T00:13:54.682965+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -212,8 +328,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T19:34:53.899426+08:00",
-        "bucket_end": "2026-12-21T19:52:02.470855+08:00",
+        "bucket_start": "2026-12-22T00:13:54.682965+00:00",
+        "bucket_end": "2026-12-22T00:31:03.254394+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -225,131 +341,184 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 17.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T19:52:02.470855+08:00",
-        "bucket_end": "2026-12-21T20:09:11.042284+08:00",
+        "bucket_start": "2026-12-22T00:31:03.254394+00:00",
+        "bucket_end": "2026-12-22T00:48:11.825823+00:00",
         "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 2,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 2,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "hbm / imports / dram / memory",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "HDD and DRAM lead times are moving in opposite directions this week.  HDD lead times have reached 52 weeks, more than three times the balanced level of 16 weeks. Hyperscalers have finalized their 2028",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7540748224752594944/",
-            "interaction": 2
-          }
-        ],
-        "net_sentiment_smoothed": 40.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T20:09:11.042284+08:00",
-        "bucket_end": "2026-12-21T20:26:19.613713+08:00",
-        "positive": 0,
         "neutral": 0,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
+        "net_sentiment": 100.0,
+        "post_count": 1,
         "engagement": 0,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 40.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T20:26:19.613713+08:00",
-        "bucket_end": "2026-12-21T20:43:28.185142+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "hbm / imports / dram / memory",
-            "count": 1
-          }
-        ],
         "top_posts": [
           {
             "handle": "TrendForce",
             "platform": "LinkedIn",
-            "text": "👀 China shipped gallium to the U.S. for the first time since June 2023, while its worldwide gallium exports surged 783% MoM. A sign of easing supply constraints for GaAs and GaN, or a one-off?   🤔 For",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7540755685853089792/",
+            "text": "⚠️ China is racing to build out its AI infrastructure, but how much of it is actually being used? Server utilization reportedly stands at just 36.8%, leaving over 60% of the country’s AI computing cap",
+            "url": "https://www.linkedin.com/feed/update/urn:li:share:7540939253560680448/",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 40.0,
+        "net_sentiment_smoothed": 22.1,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-21T20:43:28.185142+08:00",
-        "bucket_end": "2026-12-21T21:00:36.756571+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 25.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-21T21:00:36.756571+08:00",
-        "bucket_end": "2026-12-21T21:17:45.328000+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 33.3,
-        "is_anomaly": false
+        "bucket_start": "2026-12-22T00:48:11.825823+00:00",
+        "bucket_end": "2026-12-22T01:05:20.397252+00:00",
+        "positive": 8,
+        "neutral": 15,
+        "negative": 12,
+        "positive_engagement": 503,
+        "neutral_engagement": 6685,
+        "negative_engagement": 1844,
+        "net_sentiment": -11.4,
+        "post_count": 35,
+        "engagement": 9032,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "發布重訊",
+            "count": 3
+          },
+          {
+            "topic_id": 1,
+            "label": "booking",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02naZFhkgKttG8H2JwVxVzUhi1WZgKTMoKYMvw3NkFeRcvacq2b3P96x3G1SfKihJTl?__cft__[0]=AZjfkfxXuNvoZ_21tg_7XHw5AclZG1qMHNn4GGmfAV2btFLdXlRipYb4S1DNGWan0fehObBWyWgIjKENl6Qz1nkZ-5Pdp2XuCRst3FRal00WiHfdodLJF1s_FL_PhRow7RN7E80bGFky19J6ZTp8eYGIiVhwzrhfQfNZmSE6pNVC394Uz8pSouDSF0E",
+            "interaction": 5680
+          },
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "全球爆發資安危機，Booking.com驚傳個資外洩，護照、身分證及自拍照恐遭駭客取得。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid0BUt78UxYMZu3uH8XnLcqq5cmGuVe465oTsTKrZkRZtXhGLChgVzyekaq2PsSMHwDl?__cft__[0]=AZiLmwfruggw2Xs9FqEYz72IPyOtabi5CWLx-Sqdnw11pZLReJA-400Dk8PYZOib9tn3mTnps9lVppbYm0gVIgGWqbXYDu7L2h-5fyCvGkZjaMTT8jm6SiT0DQaiEMds6xHr6ZDQtySoH6X_MC5KhG1ceNzqB4C7fUggV7_UE1YvEbOvM-Ho8LhZoUw",
+            "interaction": 716
+          }
+        ],
+        "net_sentiment_smoothed": 29.5,
+        "is_anomaly": true
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 0,
-        "label": "hbm / imports / dram / memory",
+        "topic_id": 2,
+        "label": "發布重訊",
         "cells": [
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -33.3,
+            "volume": 3
+          }
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "booking",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -365,89 +534,109 @@
           },
           {
             "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 2
           }
         ]
       }
     ],
     "coverage_focus_ranking": [
       {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 1,
+        "top_topic_label": "booking",
+        "focus_share": 1.0,
+        "post_count": 16,
+        "unclustered_posts": 15
+      },
+      {
+        "handle": "ctee.fans",
+        "platform": "Facebook",
+        "top_topic_id": 3,
+        "top_topic_label": "其他（未分群，32 篇）",
+        "focus_share": 1.0,
+        "post_count": 7,
+        "unclustered_posts": 7
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": 3,
+        "top_topic_label": "其他（未分群，32 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
         "handle": "TrendForce",
         "platform": "LinkedIn",
-        "top_topic_id": 0,
-        "top_topic_label": "hbm / imports / dram / memory",
+        "top_topic_id": 3,
+        "top_topic_label": "其他（未分群，32 篇）",
         "focus_share": 1.0,
-        "post_count": 5,
-        "unclustered_posts": 0
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "yutinghaosfinance",
+        "platform": "Facebook",
+        "top_topic_id": 2,
+        "top_topic_label": "發布重訊",
+        "focus_share": 0.75,
+        "post_count": 12,
+        "unclustered_posts": 8
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 0,
-        "label": "hbm / imports / dram / memory",
-        "total_engagement": 9,
-        "post_count": 5,
-        "top_account": "TrendForce",
-        "top_account_platform": "LinkedIn",
-        "top_account_engagement": 9,
+        "topic_id": 1,
+        "label": "booking",
+        "total_engagement": 727,
+        "post_count": 2,
+        "top_account": "yutinghaosfinance",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 716,
         "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "發布重訊",
+        "total_engagement": 574,
+        "post_count": 3,
+        "top_account": "yutinghaosfinance",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 574,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "其他（未分群，32 篇）",
+        "total_engagement": 8653,
+        "post_count": 32,
+        "top_account": "yutinghaosfinance",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 7300,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
+          "post_count": 37,
+          "likes": 9954,
+          "engagement": 9954,
+          "avg_engagement": 269.0
+        },
+        "afternoon": {
           "post_count": 0,
           "likes": 0,
           "engagement": 0,
           "avg_engagement": 0.0
         },
-        "afternoon": {
-          "post_count": 1,
-          "likes": 5,
-          "engagement": 5,
-          "avg_engagement": 5.0
-        },
         "evening": {
-          "post_count": 4,
-          "likes": 4,
-          "engagement": 4,
-          "avg_engagement": 1.0
+          "post_count": 0,
+          "likes": 0,
+          "engagement": 0,
+          "avg_engagement": 0.0
         },
         "late_night": {
           "post_count": 0,
@@ -456,7 +645,7 @@
           "avg_engagement": 0.0
         }
       },
-      "peak_slot": "evening"
+      "peak_slot": "morning"
     },
     "competitor_mentions": null,
     "platform_share_bar": null,
