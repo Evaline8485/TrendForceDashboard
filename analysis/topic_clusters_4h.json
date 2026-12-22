@@ -1,16 +1,92 @@
 {
   "clusters": [
     {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 10,
+      "accounts": {
+        "QQ_Timmy": 1,
+        "tengyanAI": 1,
+        "statementdog": 5,
+        "dnystedt": 1,
+        "pequityresearch": 1,
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "QQ_Timmy": 0,
+        "tengyanAI": 0,
+        "statementdog": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0,
+        "technewsinside": 26
+      }
+    },
+    {
+      "id": "A",
+      "label": "記憶體 / HBM",
+      "size": 6,
+      "accounts": {
+        "TrendForce": 1,
+        "jukan05": 1,
+        "tengyanAI": 1,
+        "dnystedt": 1,
+        "pequityresearch": 1,
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "TrendForce": 0,
+        "jukan05": 0,
+        "tengyanAI": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0,
+        "technewsinside": 12
+      }
+    },
+    {
+      "id": "D",
+      "label": "CSP / 資料中心",
+      "size": 5,
+      "accounts": {
+        "QQ_Timmy": 1,
+        "tengyanAI": 1,
+        "dnystedt": 1,
+        "technewsinside": 2
+      },
+      "engagement_by_account": {
+        "QQ_Timmy": 0,
+        "tengyanAI": 0,
+        "dnystedt": 0,
+        "technewsinside": 52
+      }
+    },
+    {
       "id": "F",
       "label": "晶圓代工 / 先進製程",
-      "size": 3,
+      "size": 4,
       "accounts": {
+        "statementdog": 1,
         "technewsinside": 1,
         "ctee.fans": 2
       },
       "engagement_by_account": {
+        "statementdog": 0,
         "technewsinside": 8,
         "ctee.fans": 19
+      }
+    },
+    {
+      "id": "N",
+      "label": "地緣政治 / 政策",
+      "size": 4,
+      "accounts": {
+        "QQ_Timmy": 2,
+        "statementdog": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "QQ_Timmy": 0,
+        "statementdog": 0,
+        "ctee.fans": 8
       }
     },
     {
@@ -40,14 +116,42 @@
       }
     },
     {
-      "id": "D",
-      "label": "CSP / 資料中心",
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
       "size": 2,
       "accounts": {
-        "technewsinside": 2
+        "statementdog": 1,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "technewsinside": 52
+        "statementdog": 0,
+        "ctee.fans": 8
+      }
+    },
+    {
+      "id": "I",
+      "label": "電源 / 電力設備",
+      "size": 2,
+      "accounts": {
+        "dnystedt": 1,
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 0,
+        "technewsinside": 36
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 2,
+      "accounts": {
+        "statementdog": 1,
+        "dnystedt": 1
+      },
+      "engagement_by_account": {
+        "statementdog": 0,
+        "dnystedt": 0
       }
     },
     {
@@ -64,41 +168,8 @@
       }
     },
     {
-      "id": "A",
-      "label": "記憶體 / HBM",
-      "size": 1,
-      "accounts": {
-        "technewsinside": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 12
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
-      "size": 1,
-      "accounts": {
-        "technewsinside": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 26
-      }
-    },
-    {
       "id": "C",
       "label": "ASIC / 自研晶片",
-      "size": 1,
-      "accounts": {
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "ctee.fans": 8
-      }
-    },
-    {
-      "id": "E",
-      "label": "AI 伺服器供應鏈",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
@@ -130,25 +201,14 @@
       }
     },
     {
-      "id": "I",
-      "label": "電源 / 電力設備",
+      "id": "Q",
+      "label": "機器人 / Robotics",
       "size": 1,
       "accounts": {
-        "technewsinside": 1
+        "statementdog": 1
       },
       "engagement_by_account": {
-        "technewsinside": 36
-      }
-    },
-    {
-      "id": "N",
-      "label": "地緣政治 / 政策",
-      "size": 1,
-      "accounts": {
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "ctee.fans": 8
+        "statementdog": 0
       }
     },
     {
@@ -200,6 +260,169 @@
           "interaction": 3
         }
       ]
+    },
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 19,
+      "competitors_covering": [
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台積電領軍權值F4齊衝，台股21日再噴1,083點，四個交易日累計最大漲點飆逾4,700點，一舉收復39K及月線。千點行情加持，多頭劍指4萬大關，為年底最後七個交易日作帳行情再添柴火。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02aofcThxgdvhWKj8ZjtEYrj5spqpcNstk8EnLzDSnTWWaxo53ktfu42WzpZkTunkel?__cft__[0]=AZhmzPDkcn_SIvOfFMN0Cv5XO9jHRY3EOrkUQ8gtHbjhVEkEPi3yIZwI-tqqQARjbRKNt2tjVgG-d6pMUSwMtThPLLs5trcwrr4_8vyVQ2GtyEALQrpTS7zffK-Qfqf6SOFlAHaMPDth8MWGVb1jf5o4KG4yczhMdkIr8-kUAnOoPEvJ_KXGxxbHV5k",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 16
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "年底作帳行情蠢蠢欲動，三大法人21日齊買超、合計加碼近603億元，鎖定權值股大敲，買超17檔上市股都各達10億元以上，其中，權王台積電（2330）獲買超近195億元最多，市值二哥聯發科（2454）也加碼87多億元，助台股順利登上月線。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02vLB6i8vTzPrqqRNP5ERKpAs9jvD4khfug724AQ5abEjE99EpqPkAAfBrWxfYtmWMl?__cft__[0]=AZjrACWhcMK03SlgVbDapreE6Hny3wxqvaB2f-18uwzTsgn_t5-Zio6FHgKg2U6hr7pAB5m6kT7RxA6d5ejk_yy22FXQwzKK2Zxt-pBUqZ21ObbDhvdHU-80jv545bQltDgT836y_K6enNGDDpYf4L4V2acUBx_IymI3JikLquTRNczxFr9A2m9RI_c",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 3
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "N",
+      "label": "地緣政治 / 政策",
+      "own_count": 0,
+      "competitor_count": 4,
+      "competitor_engagement": 8,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "美國晶片出口管制再升級，台灣科技供應鏈面臨新一波訂單洗牌。業界指出，台廠已提前採取預防性措施，部分ASIC廠已調整陸客專案收款條件或暫緩出貨，AI伺服器出貨審查恐更趨嚴格，但美系科技大廠需求強勁，半導體既定擴產計畫可望維持，中國營收占比較高的業者則面臨新挑戰。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0AthWK3j5n5EZ97HpBrTa2ag3iZWp4yq8UN6DNSBourMpbgeUVf83aAdDXp4ah4M3l?__cft__[0]=AZgvzGRdHHAVfqHSLisxpYBYJIsjm1WTP3fLGYpdA02YlmmmXozvZIflqlwwiEXMeA6j3DN_vD3TDkV_pT_YXREgdbki8aozeWkInq9Kfq0V1sToeV7HCCM62w8NZQSRs3tDGnGi3I8WlrSINQHuyv1ISD8VhV68HkhsK7_Puj9IM8s6iPtx58G2FY8",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 8
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "彭博社（Bloomberg）〈Nvidia 醜聞曝光後，美國國會 331 比 0 通過全面 AI 晶片與設備出口管制法案〉  1、立法過關背景與美中報復風險 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過對中國更嚴格的 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135170240342552759",
+          "timestamp": "2026-12-22T08:27:09.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "路透社（Reuters）〈美國眾議院 331 比 0 通過廣泛晶片出口管制法案，送交川普定奪〉  1、表決結果與立法背景 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過廣泛的半導體出口管制法案，正式送交總統川普決定是否簽署；白宮尚未立即回應川普是否計畫簽署。 2）此前美國參議院已於 12 月 20 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135168911763210699",
+          "timestamp": "2026-12-22T08:21:52.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 1,
+      "competitor_count": 9,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "tengyanAI",
+        "statementdog",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "彭博社（Bloomberg）〈Nvidia 醜聞曝光後，美國國會 331 比 0 通過全面 AI 晶片與設備出口管制法案〉  1、立法過關背景與美中報復風險 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過對中國更嚴格的 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135170240342552759",
+          "timestamp": "2026-12-22T08:27:09.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "tengyanAI",
+          "platform": "X",
+          "text": "the difference between the 2 views here is how much do you believe in Jevon's  two things can be true at once: AI makes existing GPUs more productive and unlocks enormous new demand for compute.  AI also lowers the barriers to competing with NVIDIA.  makes it so interesting to ponder on who captures",
+          "url": "https://x.com/tengyanAI/status/2135178599464669567",
+          "timestamp": "2026-12-22T09:00:22.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA’s Rubin racks will need cleaner liquid-cooling parts, according to TienPin (6199 TT), whose subsidiary cleans them before AI servers ship. Demand already exceeds supply, and some industrial parks can’t take the wastewater from new cleaning lines.  The subsidiary, Naike, Show more",
+          "url": "https://x.com/statementdog/status/2135208713686327334",
+          "timestamp": "2026-12-22T11:00:02.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "Taiwan has had its own robotics rally over the past few days. Here's how some of the stocks with ties to NVIDIA, AMD or North American humanoid makers have moved.  Inspired by @illyquid.",
+          "url": "https://x.com/statementdog/status/2135183594423476668",
+          "timestamp": "2026-12-22T09:20:13.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA’s NVL72-equivalent rack output could rise by about 8,900 units in 2027. Foxconn (2317 TT) alone would add about 8,500, according to Morgan Stanley’s Dec. 10 annual forecasts.  I think Foxconn’s growth could overstate how fast demand for $NVDA racks is growing. Morgan Show more",
+          "url": "https://x.com/statementdog/status/2135178520066158820",
+          "timestamp": "2026-12-22T09:00:03.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA supplier Kinsus (3189 TT) just added about US$444 million to its capital budget, but I don’t expect it to ease the 2027 shortage of high-end ABF substrates for AI chips. Most Japanese equipment ordered now wouldn’t arrive until mid-2028 or later.  In November, Kinsus said Show more",
+          "url": "https://x.com/statementdog/status/2135169986226426251",
+          "timestamp": "2026-12-22T08:26:08.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia partner Kinsus approved NT$14.65 billion (US$444M) in additional capex, raising its total to NT$74.45B (US$2.25B) for the next 3-years mainly to expand ABF substrate capacity, media report, adding capex will average at least NT$20B a year. The new approval is aimed at Show more",
+          "url": "https://x.com/dnystedt/status/2135175355032121796",
+          "timestamp": "2026-12-22T08:47:28.000+08:00",
+          "interaction": 0
+        }
+      ]
     }
   ],
   "suggested_entry_points": [
@@ -239,12 +462,175 @@
           "interaction": 3
         }
       ]
+    },
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 3,
+      "competitor_engagement": 19,
+      "competitors_covering": [
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台積電領軍權值F4齊衝，台股21日再噴1,083點，四個交易日累計最大漲點飆逾4,700點，一舉收復39K及月線。千點行情加持，多頭劍指4萬大關，為年底最後七個交易日作帳行情再添柴火。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02aofcThxgdvhWKj8ZjtEYrj5spqpcNstk8EnLzDSnTWWaxo53ktfu42WzpZkTunkel?__cft__[0]=AZhmzPDkcn_SIvOfFMN0Cv5XO9jHRY3EOrkUQ8gtHbjhVEkEPi3yIZwI-tqqQARjbRKNt2tjVgG-d6pMUSwMtThPLLs5trcwrr4_8vyVQ2GtyEALQrpTS7zffK-Qfqf6SOFlAHaMPDth8MWGVb1jf5o4KG4yczhMdkIr8-kUAnOoPEvJ_KXGxxbHV5k",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 16
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "年底作帳行情蠢蠢欲動，三大法人21日齊買超、合計加碼近603億元，鎖定權值股大敲，買超17檔上市股都各達10億元以上，其中，權王台積電（2330）獲買超近195億元最多，市值二哥聯發科（2454）也加碼87多億元，助台股順利登上月線。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02vLB6i8vTzPrqqRNP5ERKpAs9jvD4khfug724AQ5abEjE99EpqPkAAfBrWxfYtmWMl?__cft__[0]=AZjrACWhcMK03SlgVbDapreE6Hny3wxqvaB2f-18uwzTsgn_t5-Zio6FHgKg2U6hr7pAB5m6kT7RxA6d5ejk_yy22FXQwzKK2Zxt-pBUqZ21ObbDhvdHU-80jv545bQltDgT836y_K6enNGDDpYf4L4V2acUBx_IymI3JikLquTRNczxFr9A2m9RI_c",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 3
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "N",
+      "label": "地緣政治 / 政策",
+      "own_count": 0,
+      "competitor_count": 4,
+      "competitor_engagement": 8,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "statementdog",
+        "ctee.fans"
+      ],
+      "sample_posts": [
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "美國晶片出口管制再升級，台灣科技供應鏈面臨新一波訂單洗牌。業界指出，台廠已提前採取預防性措施，部分ASIC廠已調整陸客專案收款條件或暫緩出貨，AI伺服器出貨審查恐更趨嚴格，但美系科技大廠需求強勁，半導體既定擴產計畫可望維持，中國營收占比較高的業者則面臨新挑戰。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0AthWK3j5n5EZ97HpBrTa2ag3iZWp4yq8UN6DNSBourMpbgeUVf83aAdDXp4ah4M3l?__cft__[0]=AZgvzGRdHHAVfqHSLisxpYBYJIsjm1WTP3fLGYpdA02YlmmmXozvZIflqlwwiEXMeA6j3DN_vD3TDkV_pT_YXREgdbki8aozeWkInq9Kfq0V1sToeV7HCCM62w8NZQSRs3tDGnGi3I8WlrSINQHuyv1ISD8VhV68HkhsK7_Puj9IM8s6iPtx58G2FY8",
+          "timestamp": "2026-12-22T00:58:17.458953+00:00",
+          "interaction": 8
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "彭博社（Bloomberg）〈Nvidia 醜聞曝光後，美國國會 331 比 0 通過全面 AI 晶片與設備出口管制法案〉  1、立法過關背景與美中報復風險 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過對中國更嚴格的 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135170240342552759",
+          "timestamp": "2026-12-22T08:27:09.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "路透社（Reuters）〈美國眾議院 331 比 0 通過廣泛晶片出口管制法案，送交川普定奪〉  1、表決結果與立法背景 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過廣泛的半導體出口管制法案，正式送交總統川普決定是否簽署；白宮尚未立即回應川普是否計畫簽署。 2）此前美國參議院已於 12 月 20 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135168911763210699",
+          "timestamp": "2026-12-22T08:21:52.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 1,
+      "competitor_count": 9,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "tengyanAI",
+        "statementdog",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "彭博社（Bloomberg）〈Nvidia 醜聞曝光後，美國國會 331 比 0 通過全面 AI 晶片與設備出口管制法案〉  1、立法過關背景與美中報復風險 1）美國眾議院於 12 月 21 日以 331 票贊成、0 票反對通過對中國更嚴格的 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135170240342552759",
+          "timestamp": "2026-12-22T08:27:09.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "tengyanAI",
+          "platform": "X",
+          "text": "the difference between the 2 views here is how much do you believe in Jevon's  two things can be true at once: AI makes existing GPUs more productive and unlocks enormous new demand for compute.  AI also lowers the barriers to competing with NVIDIA.  makes it so interesting to ponder on who captures",
+          "url": "https://x.com/tengyanAI/status/2135178599464669567",
+          "timestamp": "2026-12-22T09:00:22.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA’s Rubin racks will need cleaner liquid-cooling parts, according to TienPin (6199 TT), whose subsidiary cleans them before AI servers ship. Demand already exceeds supply, and some industrial parks can’t take the wastewater from new cleaning lines.  The subsidiary, Naike, Show more",
+          "url": "https://x.com/statementdog/status/2135208713686327334",
+          "timestamp": "2026-12-22T11:00:02.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "Taiwan has had its own robotics rally over the past few days. Here's how some of the stocks with ties to NVIDIA, AMD or North American humanoid makers have moved.  Inspired by @illyquid.",
+          "url": "https://x.com/statementdog/status/2135183594423476668",
+          "timestamp": "2026-12-22T09:20:13.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA’s NVL72-equivalent rack output could rise by about 8,900 units in 2027. Foxconn (2317 TT) alone would add about 8,500, according to Morgan Stanley’s Dec. 10 annual forecasts.  I think Foxconn’s growth could overstate how fast demand for $NVDA racks is growing. Morgan Show more",
+          "url": "https://x.com/statementdog/status/2135178520066158820",
+          "timestamp": "2026-12-22T09:00:03.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "NVIDIA supplier Kinsus (3189 TT) just added about US$444 million to its capital budget, but I don’t expect it to ease the 2027 shortage of high-end ABF substrates for AI chips. Most Japanese equipment ordered now wouldn’t arrive until mid-2028 or later.  In November, Kinsus said Show more",
+          "url": "https://x.com/statementdog/status/2135169986226426251",
+          "timestamp": "2026-12-22T08:26:08.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "statementdog",
+          "platform": "X",
+          "text": "TSMC could be asked to help identify who ends up with NVIDIA GPUs if the export control bill Congress passed on Dec. 21 becomes law. TSMC says it has limited visibility into that, so I expect AI server makers to carry more of the burden than TSMC.  TSMC makes NVIDIA’s Blackwell Show more",
+          "url": "https://x.com/statementdog/status/2135168806079348954",
+          "timestamp": "2026-12-22T08:21:27.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia partner Kinsus approved NT$14.65 billion (US$444M) in additional capex, raising its total to NT$74.45B (US$2.25B) for the next 3-years mainly to expand ABF substrate capacity, media report, adding capex will average at least NT$20B a year. The new approval is aimed at Show more",
+          "url": "https://x.com/dnystedt/status/2135175355032121796",
+          "timestamp": "2026-12-22T08:47:28.000+08:00",
+          "interaction": 0
+        }
+      ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-21T21:05:20.397252+00:00",
-    "end_utc": "2026-12-22T01:05:20.397252+00:00",
-    "start_tw": "Dec 22, 05:05",
-    "end_tw": "Dec 22, 09:05"
+    "start_utc": "2026-12-22T08:21:25+08:00",
+    "end_utc": "2026-12-22T12:21:25+08:00",
+    "start_tw": "Dec 22, 08:21",
+    "end_tw": "Dec 22, 12:21"
   }
 }
