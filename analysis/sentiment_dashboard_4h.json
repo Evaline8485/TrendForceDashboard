@@ -1,64 +1,387 @@
 {
-  "generated_at": "2026-12-24T07:47:12+08:00",
+  "generated_at": "2026-12-24T12:19:09+08:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-24T03:47:12+08:00",
-    "end_utc": "2026-12-24T07:47:12+08:00",
-    "start_tw": "Dec 24, 03:47",
-    "end_tw": "Dec 24, 07:47"
+    "start_utc": "2026-12-24T08:19:09+08:00",
+    "end_utc": "2026-12-24T12:19:09+08:00",
+    "start_tw": "Dec 24, 08:19",
+    "end_tw": "Dec 24, 12:19"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 11,
+      "total_posts": 36,
       "sentiment_counts": {
-        "neutral": 4,
-        "positive": 6,
-        "negative": 1
+        "positive": 17,
+        "negative": 8,
+        "neutral": 11
       },
       "sentiment_share": {
-        "neutral": 0.364,
-        "positive": 0.545,
-        "negative": 0.091
+        "positive": 0.472,
+        "negative": 0.222,
+        "neutral": 0.306
       },
       "top_terms": [
-        "mrf",
-        "firm",
-        "trump",
+        "samsung",
+        "nvidia",
+        "customers",
+        "adding",
         "spacex",
-        "largest",
-        "venture",
-        "invested",
-        "dollars",
-        "investors",
-        "backed"
+        "substrate",
+        "prices",
+        "broadcom",
+        "passed",
+        "electronics"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 1,
-        "label": "spacex / trump / firm / gt",
+        "topic_id": 2,
+        "label": "nvidia / adding / server / spacex",
         "heat": 90.0,
-        "volume": 8,
-        "engagement": 1,
+        "volume": 5,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "hynix / sk / ltas / samsung",
+        "heat": 50.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [
+          "美國",
+          "韓國"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "glass / samsung / broadcom / passed",
+        "heat": 30.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "samsung / operating / forecast / profit",
+        "heat": 30.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "lu / mrf / asia",
+        "heat": 30.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "capacity / demand / substrate",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "mrf / lu / thursday",
+        "label": "其他（未分群，21 篇）",
         "heat": 10.0,
-        "volume": 3,
+        "volume": 21,
         "engagement": 0,
-        "entities": [],
-        "is_catchall": false
+        "entities": [
+          "美國",
+          "東麗",
+          "台灣",
+          "中國",
+          "彭博"
+        ],
+        "is_catchall": true
       }
     ],
-    "named_entities": [],
+    "named_entities": [
+      {
+        "entity": "美國",
+        "count": 8
+      },
+      {
+        "entity": "東麗",
+        "count": 5
+      },
+      {
+        "entity": "台灣",
+        "count": 2
+      },
+      {
+        "entity": "中國",
+        "count": 2
+      },
+      {
+        "entity": "彭博",
+        "count": 1
+      },
+      {
+        "entity": "韓國",
+        "count": 1
+      },
+      {
+        "entity": "美銀證券",
+        "count": 1
+      },
+      {
+        "entity": "美銀",
+        "count": 1
+      },
+      {
+        "entity": "長尾",
+        "count": 1
+      },
+      {
+        "entity": "釜山",
+        "count": 1
+      },
+      {
+        "entity": "美國財政部",
+        "count": 1
+      },
+      {
+        "entity": "信驊",
+        "count": 1
+      }
+    ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-24T03:47:11.999994+08:00",
-        "bucket_end": "2026-12-24T04:04:20.571423+08:00",
+        "bucket_start": "2026-12-24T08:19:08.999994+08:00",
+        "bucket_end": "2026-12-24T08:36:17.571423+08:00",
+        "positive": 2,
+        "neutral": 2,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 4,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "image",
+            "url": "https://x.com/SemiAnalysis_/status/2135893070508114145",
+            "interaction": 0
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "早安！12/24 外電綜合整理  - 5274信驊：美系降目標 美系最新預估1Q27營收中位數指引在年增135%，符合之前預估，但毛利率約67-68%，低於之前預估。券商略調降27-28年營收展望。也調降26-28年EPS至$196.6/$347.6/$538，以明年54xPE評價，同步降目標。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2135896913782382811",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 21.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T08:36:17.571423+08:00",
+        "bucket_end": "2026-12-24T08:53:26.142852+08:00",
+        "positive": 3,
+        "neutral": 1,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 40.0,
+        "post_count": 5,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 1,
+            "label": "hynix / sk / ltas / samsung",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "Korean media report, citing a job posting, that SK hynix has begun developing technology that uses AI agents to automate chip design and verification.",
+            "url": "https://x.com/jukan05/status/2135901327725334705",
+            "interaction": 0
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "〈美中同意將釜山協議延長六個月至 2027 年 7 月 10 日〉  1、聯合聲明的發布者與背景 1）美國財政部長 Scott Bessent 與美國貿易代表 Jamieson Greer 發布聯合聲明。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2135897912286851383",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 16.2,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T08:53:26.142852+08:00",
+        "bucket_end": "2026-12-24T09:10:34.714281+08:00",
+        "positive": 1,
+        "neutral": 1,
+        "negative": 2,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": -25.0,
+        "post_count": 4,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "nvidia / adding / server / spacex",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x.  Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at AP",
+            "url": "https://x.com/SemiAnalysis_/status/2135903620822401129",
+            "interaction": 0
+          },
+          {
+            "handle": "dnystedt",
+            "platform": "X",
+            "text": "Nvidia invested at least US$70 billion in 2026, mainly in companies tied to the AI boom, CNBC reported, adding it also took part in 148 funding rounds, up from 97 in 2025. Nvidia made US$58.1B in equi",
+            "url": "https://x.com/dnystedt/status/2135903770743861518",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 13.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T09:10:34.714281+08:00",
+        "bucket_end": "2026-12-24T09:27:43.285710+08:00",
+        "positive": 0,
+        "neutral": 2,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "China’s year of the robot",
+            "url": "https://x.com/FT/status/2135908950172110967",
+            "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Tokyo’s dying nightlife",
+            "url": "https://x.com/FT/status/2135907609815175429",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 3.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T09:27:43.285710+08:00",
+        "bucket_end": "2026-12-24T09:44:51.857139+08:00",
+        "positive": 1,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 6,
+            "label": "lu / mrf / asia",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Elon Musk’s group has acknowledged for the first time that it restricted the war-torn country’s use of its Starshield system, accusing Kyiv of breaching the terms of its contract by using it for drone",
+            "url": "https://x.com/FT/status/2135911485247230299",
+            "interaction": 0
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Citi: SpaceX  According to the bank's estimates, after SpaceX retires its high-cost compute and replaces it with low-cost capacity, it is expected to deliver a net improvement equivalent to 14 percent",
+            "url": "https://x.com/pequityresearch/status/2135910580477104524",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": -25.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T09:44:51.857139+08:00",
+        "bucket_end": "2026-12-24T10:02:00.428568+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -6.7,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T10:02:00.428568+08:00",
+        "bucket_end": "2026-12-24T10:19:08.999997+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": -100.0,
+        "post_count": 1,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "CEO of Hugging Face, Clément Delangue, says overregulating AI is a danger the U.S. should avoid \"as much as possible\":  Clément: \"Well, it's always a trade-off, right? I'm French, as you can hear from",
+            "url": "https://x.com/pequityresearch/status/2135920180131774813",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T10:19:08.999997+08:00",
+        "bucket_end": "2026-12-24T10:36:17.571426+08:00",
         "positive": 2,
         "neutral": 1,
         "negative": 0,
@@ -70,163 +393,41 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 1,
-            "label": "spacex / trump / firm / gt",
-            "count": 3
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "tphuang",
-            "platform": "X",
-            "text": "Order backlog for publicly listed Chinese SMEs as of 2026Q3 (AMEC is for 2026H1 & Piotech is for 2025).  Naura, AMEC, ACM Research Shanghai, Piotech, Hwatsing, LeadMicro, Jingsheng, Jingce are the one",
-            "url": "https://x.com/tphuang/status/2135826728282964359",
-            "interaction": 0
+            "topic_id": 3,
+            "label": "samsung / operating / forecast / profit",
+            "count": 1
           },
           {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-            "url": "https://x.com/FT/status/2135827282572788065",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 55.6,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-24T04:04:20.571423+08:00",
-        "bucket_end": "2026-12-24T04:21:29.142852+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 1,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 1,
-        "top_topics": [
-          {
-            "topic_id": 1,
-            "label": "spacex / trump / firm / gt",
+            "topic_id": 6,
+            "label": "lu / mrf / asia",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "subhash-km-6b5443123",
-            "platform": "LinkedIn",
-            "text": "ARTIFICIAL casting director went god mode 😄",
-            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541596646401273856/",
-            "interaction": 1
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "That’s 4.4% below consensus... (based on FnGuide data)",
+            "url": "https://x.com/jukan05/status/2135926319779311984",
+            "interaction": 0
+          },
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "LOCAL MEDIA IN SOUTH KOREA REPORT THAT SAMSUNG ELECTRONICS HAS SET ITS INTERNAL OPERATING PROFIT FORECAST FOR 2027 AT AROUND KRW 580 TRILLION ($434.5 BILLION) AND PRESENTED IT TO SENIOR EXECUTIVES.",
+            "url": "https://x.com/jukan05/status/2135924451888058836",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 41.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T04:21:29.142852+08:00",
-        "bucket_end": "2026-12-24T04:38:37.714281+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 13.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T04:38:37.714281+08:00",
-        "bucket_end": "2026-12-24T04:55:46.285710+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
         "net_sentiment_smoothed": 20.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T04:55:46.285710+08:00",
-        "bucket_end": "2026-12-24T05:12:54.857139+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-24T10:36:17.571426+08:00",
+        "bucket_end": "2026-12-24T10:53:26.142855+08:00",
+        "positive": 2,
         "neutral": 0,
         "negative": 1,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": -100.0,
-        "post_count": 1,
-        "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 0,
-            "label": "mrf / lu / thursday",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Aston Villa executives complain that football's financial rules are holding the club back.  mrf.lu/GTfTW",
-            "url": "https://x.com/FT/status/2135841947147223114",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 6.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T05:12:54.857139+08:00",
-        "bucket_end": "2026-12-24T05:30:03.428568+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
-        "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 1,
-            "label": "spacex / trump / firm / gt",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Breaking news: The US and China have agreed to extend their trade truce by six months, continuing the détente between the world’s two largest economies following a meeting between Donald Trump and Xi ",
-            "url": "https://x.com/FT/status/2135846178612801904",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 6.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T05:30:03.428568+08:00",
-        "bucket_end": "2026-12-24T05:47:11.999997+08:00",
-        "positive": 1,
-        "neutral": 2,
-        "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
@@ -235,38 +436,70 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "mrf / lu / thursday",
-            "count": 2
+            "topic_id": 5,
+            "label": "capacity / demand / substrate",
+            "count": 1
           },
           {
-            "topic_id": 1,
-            "label": "spacex / trump / firm / gt",
+            "topic_id": 3,
+            "label": "samsung / operating / forecast / profit",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "FT",
+            "handle": "TrendForce",
             "platform": "X",
-            "text": "Investors backed by the UAE’s national security adviser have donated their stake in a cryptocurrency firm partly owned by Donald Trump and his sons to a charitable trust.  mrf.lu/GT8ND",
-            "url": "https://x.com/FT/status/2135852967341273247",
+            "text": "Ibiden expects its IC substrate capacity to double by 2030, while demand is projected to reach 3.5 times its current level. However, its four new plants are not expected to begin production until afte",
+            "url": "https://x.com/trendforce/status/2135929537913557162",
             "interaction": 0
           },
           {
-            "handle": "FT",
+            "handle": "QQ_Timmy",
             "platform": "X",
-            "text": "Just published: front page of the Financial Times, UK edition, Thursday December 24 mrf.lu/GTfKF",
-            "url": "https://x.com/FT/status/2135852095500583218",
+            "text": "美銀證券（BofA Securities）〈資安產業：投資人最關注的議題與重啟研究覆蓋後的回饋〉｜2026/12/23  1、產業論點：需求面確定，爭議在評價與分配 1）AI 推升資安支出的方向已是市場共識，美銀將資安列為 2027 年投資主題。 2）被低估的增量來自長尾企業：AI Show more",
+            "url": "https://x.com/QQ_Timmy/status/2135929674064896138",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 6.7,
-        "is_anomaly": true
+        "net_sentiment_smoothed": 20.0,
+        "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T05:47:11.999997+08:00",
-        "bucket_end": "2026-12-24T06:04:20.571426+08:00",
+        "bucket_start": "2026-12-24T10:53:26.142855+08:00",
+        "bucket_end": "2026-12-24T11:10:34.714284+08:00",
+        "positive": 2,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 100.0,
+        "post_count": 2,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "statementdog",
+            "platform": "X",
+            "text": "If SpaceX can start reflying Starship quickly, I think the limit on V3 Starlink growth could shift from launches to satellite parts around 2028. One maker of satellite circuit boards already worries a",
+            "url": "https://x.com/statementdog/status/2135935946675900916",
+            "interaction": 0
+          },
+          {
+            "handle": "statementdog",
+            "platform": "X",
+            "text": "If the chip export bill becomes law, I'd expect it to help foundry UMC's 2028 prices more than its 2027 shipments. UMC is nearly full, and its 2027 price talks were already at a late stage in October,",
+            "url": "https://x.com/statementdog/status/2135934940575654236",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 40.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T11:10:34.714284+08:00",
+        "bucket_end": "2026-12-24T11:27:43.285713+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -282,8 +515,8 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T06:04:20.571426+08:00",
-        "bucket_end": "2026-12-24T06:21:29.142855+08:00",
+        "bucket_start": "2026-12-24T11:27:43.285713+08:00",
+        "bucket_end": "2026-12-24T11:44:51.857142+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -295,184 +528,101 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 6.7,
+        "net_sentiment_smoothed": 24.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T06:21:29.142855+08:00",
-        "bucket_end": "2026-12-24T06:38:37.714284+08:00",
-        "positive": 0,
+        "bucket_start": "2026-12-24T11:44:51.857142+08:00",
+        "bucket_end": "2026-12-24T12:02:00.428571+08:00",
+        "positive": 2,
         "neutral": 0,
-        "negative": 0,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T06:38:37.714284+08:00",
-        "bucket_end": "2026-12-24T06:55:46.285713+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T06:55:46.285713+08:00",
-        "bucket_end": "2026-12-24T07:12:54.857142+08:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T07:12:54.857142+08:00",
-        "bucket_end": "2026-12-24T07:30:03.428571+08:00",
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 100.0,
-        "post_count": 1,
+        "post_count": 4,
         "engagement": 0,
         "top_topics": [
           {
+            "topic_id": 2,
+            "label": "nvidia / adding / server / spacex",
+            "count": 1
+          },
+          {
             "topic_id": 1,
-            "label": "spacex / trump / firm / gt",
+            "label": "hynix / sk / ltas / samsung",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "FT",
+            "handle": "TrendForce",
             "platform": "X",
-            "text": "One of the largest venture capital firms in the world invested millions of dollars in AI companies that offer 'nudify' apps and sex chatbots. How do they work — and what's behind these sketchy platfor",
-            "url": "https://x.com/FT/status/2135880255797694470",
+            "text": "👀 Beyond #SpaceX, what are #NVIDIA’s biggest customers up to? From massive GPU commitments to ambitious custom silicon roadmaps, Big Tech is playing both sides of the AI chip race.",
+            "url": "https://x.com/trendforce/status/2135948581454635474",
+            "interaction": 0
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "彭博（Bloomberg）〈美國提議出台規則，禁止部分電網組件進口〉  1、提案內容 1）美國能源部提議制定規則，禁止進口部分由外國製造的變壓器及其他關鍵電網組件，以落實川普總統先前簽署的緊急命令。 2）能源部週三發布聲明，指出目的在建立評估流程，判斷在美國境外生產、可能威脅國家安全的組件。 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2135948904646709409",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 25.0,
+        "net_sentiment_smoothed": 5.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T07:30:03.428571+08:00",
-        "bucket_end": "2026-12-24T07:47:12+08:00",
-        "positive": 0,
-        "neutral": 0,
+        "bucket_start": "2026-12-24T12:02:00.428571+08:00",
+        "bucket_end": "2026-12-24T12:19:09+08:00",
+        "positive": 1,
+        "neutral": 4,
         "negative": 0,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
+        "net_sentiment": 20.0,
+        "post_count": 5,
         "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 33.3,
+        "top_topics": [
+          {
+            "topic_id": 4,
+            "label": "glass / samsung / broadcom / passed",
+            "count": 2
+          },
+          {
+            "topic_id": 2,
+            "label": "nvidia / adding / server / spacex",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS  Korean media report that a glass substrate developed by Sa",
+            "url": "https://x.com/jukan05/status/2135950015873081560",
+            "interaction": 0
+          },
+          {
+            "handle": "QQ_Timmy",
+            "platform": "X",
+            "text": "〈新建 Broadcom 多頭部位：營收正進入超高速成長期〉  1、部位變動 1）Burry 在 12 月 23 日的投資組合更新中表示，已透過普通股與長天期買權（call LEAPs）建立 Broadcom（ $AVGO）多頭部位，規模不小，但尚未建滿。 2）同時建立較小的 Barratt Redrow（BTRW LN）普通股部位；Barratt Redrow 由 Show more",
+            "url": "https://x.com/QQ_Timmy/status/2135951788155257281",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 6.7,
         "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 1,
-        "label": "spacex / trump / firm / gt",
+        "topic_id": 2,
+        "label": "nvidia / adding / server / spacex",
         "cells": [
-          {
-            "net_sentiment": 66.7,
-            "volume": 3
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 0,
-        "label": "mrf / lu / thursday",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -483,14 +633,6 @@
           },
           {
             "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 2
           },
           {
@@ -520,71 +662,492 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          }
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "hynix / sk / ltas / samsung",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "glass / samsung / broadcom / passed",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 2
+          }
+        ]
+      },
+      {
+        "topic_id": 3,
+        "label": "samsung / operating / forecast / profit",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 6,
+        "label": "lu / mrf / asia",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 5,
+        "label": "capacity / demand / substrate",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       }
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "tphuang",
+        "handle": "SemiAnalysis_",
         "platform": "X",
-        "top_topic_id": 1,
-        "top_topic_label": "spacex / trump / firm / gt",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，21 篇）",
         "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 0
+        "post_count": 2,
+        "unclustered_posts": 2
       },
       {
-        "handle": "subhash-km-6b5443123",
-        "platform": "LinkedIn",
+        "handle": "QQ_Timmy",
+        "platform": "X",
         "top_topic_id": 1,
-        "top_topic_label": "spacex / trump / firm / gt",
+        "top_topic_label": "hynix / sk / ltas / samsung",
         "focus_share": 1.0,
-        "post_count": 1,
+        "post_count": 8,
+        "unclustered_posts": 7
+      },
+      {
+        "handle": "statementdog",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，21 篇）",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "dnystedt",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "nvidia / adding / server / spacex",
+        "focus_share": 0.667,
+        "post_count": 5,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "TrendForce",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "nvidia / adding / server / spacex",
+        "focus_share": 0.5,
+        "post_count": 2,
         "unclustered_posts": 0
       },
       {
         "handle": "FT",
         "platform": "X",
-        "top_topic_id": 1,
-        "top_topic_label": "spacex / trump / firm / gt",
-        "focus_share": 0.667,
-        "post_count": 9,
-        "unclustered_posts": 0
+        "top_topic_id": 2,
+        "top_topic_label": "nvidia / adding / server / spacex",
+        "focus_share": 0.5,
+        "post_count": 7,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "pequityresearch",
+        "platform": "X",
+        "top_topic_id": 4,
+        "top_topic_label": "glass / samsung / broadcom / passed",
+        "focus_share": 0.5,
+        "post_count": 6,
+        "unclustered_posts": 4
+      },
+      {
+        "handle": "jukan05",
+        "platform": "X",
+        "top_topic_id": 4,
+        "top_topic_label": "glass / samsung / broadcom / passed",
+        "focus_share": 0.333,
+        "post_count": 4,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 1,
-        "label": "spacex / trump / firm / gt",
-        "total_engagement": 1,
-        "post_count": 8,
-        "top_account": "subhash-km-6b5443123",
-        "top_account_platform": "LinkedIn",
-        "top_account_engagement": 1,
+        "topic_id": 2,
+        "label": "nvidia / adding / server / spacex",
+        "total_engagement": 0,
+        "post_count": 5,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "mrf / lu / thursday",
+        "topic_id": 5,
+        "label": "capacity / demand / substrate",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "glass / samsung / broadcom / passed",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "samsung / operating / forecast / profit",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "hynix / sk / ltas / samsung",
         "total_engagement": 0,
         "post_count": 3,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "lu / mrf / asia",
+        "total_engagement": 0,
+        "post_count": 2,
         "top_account": "FT",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
+      },
+      {
+        "topic_id": 0,
+        "label": "其他（未分群，21 篇）",
+        "total_engagement": 0,
+        "post_count": 21,
+        "top_account": "SemiAnalysis_",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 2,
+          "post_count": 28,
           "likes": 0,
           "engagement": 0,
           "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 0,
+          "post_count": 8,
           "likes": 0,
           "engagement": 0,
           "avg_engagement": 0.0
@@ -596,13 +1159,13 @@
           "avg_engagement": 0.0
         },
         "late_night": {
-          "post_count": 9,
-          "likes": 1,
-          "engagement": 1,
-          "avg_engagement": 0.1
+          "post_count": 0,
+          "likes": 0,
+          "engagement": 0,
+          "avg_engagement": 0.0
         }
       },
-      "peak_slot": "late_night"
+      "peak_slot": "morning"
     },
     "competitor_mentions": null,
     "platform_share_bar": null,
