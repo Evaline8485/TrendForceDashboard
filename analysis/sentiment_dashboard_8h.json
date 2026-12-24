@@ -10,69 +10,69 @@
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 21,
+      "total_posts": 23,
       "sentiment_counts": {
-        "positive": 11,
+        "positive": 12,
         "neutral": 5,
-        "negative": 5
+        "negative": 6
       },
       "sentiment_share": {
-        "positive": 0.524,
-        "neutral": 0.238,
-        "negative": 0.238
+        "positive": 0.522,
+        "neutral": 0.217,
+        "negative": 0.261
       },
       "top_terms": [
         "mrf",
-        "firm",
         "trump",
+        "firm",
+        "export",
         "server",
         "neocloud",
         "年第",
         "第三",
         "三季",
-        "年第三",
-        "第三季"
+        "年第三"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 2,
-        "label": "spacex / venture / dollars / invested",
-        "heat": 90.0,
-        "volume": 11,
-        "engagement": 4,
-        "entities": [
-          "美國",
-          "台積電"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "trump / donald / backed / uae",
-        "heat": 10.0,
-        "volume": 3,
-        "engagement": 0,
+        "topic_id": 0,
+        "label": "export / trump",
+        "heat": 50.0,
+        "volume": 2,
+        "engagement": 6,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 0,
+        "topic_id": 3,
         "label": "mrf / lu / thursday",
-        "heat": 10.0,
+        "heat": 50.0,
         "volume": 4,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "markets / global / mrf / lu",
+        "topic_id": 2,
+        "label": "investors / uae / backed / firm",
         "heat": 10.0,
-        "volume": 3,
+        "volume": 2,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "其他（未分群，15 篇）",
+        "heat": 10.0,
+        "volume": 15,
+        "engagement": 5,
+        "entities": [
+          "美國",
+          "台積電"
+        ],
+        "is_catchall": true
       }
     ],
     "named_entities": [
@@ -91,42 +91,37 @@
         "bucket_end": "2026-12-24T00:21:29.142859+08:00",
         "positive": 3,
         "neutral": 1,
-        "negative": 1,
+        "negative": 2,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 40.0,
-        "post_count": 5,
-        "engagement": 0,
+        "negative_engagement": 6,
+        "net_sentiment": 16.7,
+        "post_count": 6,
+        "engagement": 6,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 3
-          },
-          {
-            "topic_id": 3,
-            "label": "markets / global / mrf / lu",
+            "topic_id": 0,
+            "label": "export / trump",
             "count": 2
           }
         ],
         "top_posts": [
+          {
+            "handle": "subhash-km-6b5443123",
+            "platform": "LinkedIn",
+            "text": "President Trump says Congress’s chip export control bill would, if signed into law, “likely cause a large-scale trade war, and worse,”",
+            "url": "https://www.linkedin.com/feed/update/urn:li:share:7541535833758068736/",
+            "interaction": 6
+          },
           {
             "handle": "TrendForce",
             "platform": "X",
             "text": "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY. With the compute rental loophole closed, what’s next for neocloud order visibility?💡#TrendForce breaks down ",
             "url": "https://x.com/trendforce/status/2135767803864948819",
             "interaction": 0
-          },
-          {
-            "handle": "QQ_Timmy",
-            "platform": "X",
-            "text": "帆宣（Marketech International, 6196.TW）〈2026 年第三季法說會：1 至 11 月營收年增 56%、前三季 EPS 18.52 元，雙創歷史新高〉  1、營收創新高 1）2026 年 1 至 11 月累計營收 725.61 億元，年增 55.99%，已超越 2025 年全年的 515.67 Show more",
-            "url": "https://x.com/QQ_Timmy/status/2135766136704950506",
-            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 13.3,
+        "net_sentiment_smoothed": 5.6,
         "is_anomaly": true
       },
       {
@@ -141,13 +136,7 @@
         "net_sentiment": -100.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "FT",
@@ -157,7 +146,7 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 10.0,
+        "net_sentiment_smoothed": 4.2,
         "is_anomaly": false
       },
       {
@@ -175,11 +164,6 @@
         "top_topics": [
           {
             "topic_id": 3,
-            "label": "markets / global / mrf / lu",
-            "count": 1
-          },
-          {
-            "topic_id": 0,
             "label": "mrf / lu / thursday",
             "count": 1
           }
@@ -200,7 +184,7 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 8.0,
+        "net_sentiment_smoothed": 3.3,
         "is_anomaly": false
       },
       {
@@ -232,13 +216,7 @@
         "net_sentiment": 0.0,
         "post_count": 2,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 2
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "tphuang",
@@ -270,13 +248,7 @@
         "net_sentiment": -100.0,
         "post_count": 1,
         "engagement": 4,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "TrendForce.tw",
@@ -286,7 +258,7 @@
             "interaction": 4
           }
         ],
-        "net_sentiment_smoothed": -6.7,
+        "net_sentiment_smoothed": -5.0,
         "is_anomaly": false
       },
       {
@@ -303,50 +275,45 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -6.7,
+        "net_sentiment_smoothed": -5.0,
         "is_anomaly": false
       },
       {
         "bucket_start": "2026-12-24T03:47:12.000001+08:00",
         "bucket_end": "2026-12-24T04:21:29.142858+08:00",
-        "positive": 2,
+        "positive": 3,
         "neutral": 1,
         "negative": 0,
-        "positive_engagement": 0,
+        "positive_engagement": 1,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 66.7,
-        "post_count": 3,
-        "engagement": 0,
+        "net_sentiment": 75.0,
+        "post_count": 4,
+        "engagement": 1,
         "top_topics": [
           {
             "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 2
-          },
-          {
-            "topic_id": 1,
-            "label": "trump / donald / backed / uae",
+            "label": "investors / uae / backed / firm",
             "count": 1
           }
         ],
         "top_posts": [
+          {
+            "handle": "subhash-km-6b5443123",
+            "platform": "LinkedIn",
+            "text": "ARTIFICIAL casting director went god mode 😄",
+            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541596646401273856/",
+            "interaction": 1
+          },
           {
             "handle": "tphuang",
             "platform": "X",
             "text": "Order backlog for publicly listed Chinese SMEs as of 2026Q3 (AMEC is for 2026H1 & Piotech is for 2025).  Naura, AMEC, ACM Research Shanghai, Piotech, Hwatsing, LeadMicro, Jingsheng, Jingce are the one",
             "url": "https://x.com/tphuang/status/2135826728282964359",
             "interaction": 0
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-            "url": "https://x.com/FT/status/2135827282572788065",
-            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -6.7,
+        "net_sentiment_smoothed": -5.0,
         "is_anomaly": false
       },
       {
@@ -363,7 +330,7 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 21.7,
         "is_anomaly": false
       },
       {
@@ -380,12 +347,7 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 1,
-            "label": "trump / donald / backed / uae",
-            "count": 1
-          },
-          {
-            "topic_id": 0,
+            "topic_id": 3,
             "label": "mrf / lu / thursday",
             "count": 1
           }
@@ -406,7 +368,7 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 20.0,
+        "net_sentiment_smoothed": 21.7,
         "is_anomaly": false
       },
       {
@@ -423,13 +385,13 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
+            "topic_id": 3,
             "label": "mrf / lu / thursday",
             "count": 2
           },
           {
-            "topic_id": 1,
-            "label": "trump / donald / backed / uae",
+            "topic_id": 2,
+            "label": "investors / uae / backed / firm",
             "count": 1
           }
         ],
@@ -498,13 +460,7 @@
         "net_sentiment": 100.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "spacex / venture / dollars / invested",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "FT",
@@ -520,69 +476,7 @@
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 2,
-        "label": "spacex / venture / dollars / invested",
-        "cells": [
-          {
-            "net_sentiment": 100.0,
-            "volume": 3
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 50.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          }
-        ]
-      },
-      {
-        "topic_id": 0,
+        "topic_id": 3,
         "label": "mrf / lu / thursday",
         "cells": [
           {
@@ -644,12 +538,12 @@
         ]
       },
       {
-        "topic_id": 1,
-        "label": "trump / donald / backed / uae",
+        "topic_id": 0,
+        "label": "export / trump",
         "cells": [
           {
             "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 2
           },
           {
             "net_sentiment": 0.0,
@@ -676,20 +570,20 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -706,12 +600,32 @@
         ]
       },
       {
-        "topic_id": 3,
-        "label": "markets / global / mrf / lu",
+        "topic_id": 2,
+        "label": "investors / uae / backed / firm",
         "cells": [
           {
-            "net_sentiment": -50.0,
-            "volume": 2
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -730,28 +644,8 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -772,72 +666,81 @@
       {
         "handle": "TrendForce",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "spacex / venture / dollars / invested",
+        "top_topic_id": 0,
+        "top_topic_label": "export / trump",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
+      },
+      {
+        "handle": "subhash-km-6b5443123",
+        "platform": "LinkedIn",
+        "top_topic_id": 0,
+        "top_topic_label": "export / trump",
+        "focus_share": 1.0,
+        "post_count": 2,
+        "unclustered_posts": 1
       },
       {
         "handle": "QQ_Timmy",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "spacex / venture / dollars / invested",
+        "top_topic_id": 1,
+        "top_topic_label": "其他（未分群，15 篇）",
         "focus_share": 1.0,
         "post_count": 2,
-        "unclustered_posts": 0
+        "unclustered_posts": 2
       },
       {
         "handle": "tphuang",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "spacex / venture / dollars / invested",
+        "top_topic_id": 1,
+        "top_topic_label": "其他（未分群，15 篇）",
         "focus_share": 1.0,
         "post_count": 2,
-        "unclustered_posts": 0
+        "unclustered_posts": 2
       },
       {
         "handle": "TrendForce.tw",
         "platform": "Facebook",
-        "top_topic_id": 2,
-        "top_topic_label": "spacex / venture / dollars / invested",
+        "top_topic_id": 1,
+        "top_topic_label": "其他（未分群，15 篇）",
         "focus_share": 1.0,
         "post_count": 1,
-        "unclustered_posts": 0
+        "unclustered_posts": 1
       },
       {
         "handle": "FT",
         "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "spacex / venture / dollars / invested",
-        "focus_share": 0.333,
+        "top_topic_id": 3,
+        "top_topic_label": "mrf / lu / thursday",
+        "focus_share": 0.667,
         "post_count": 15,
-        "unclustered_posts": 0
+        "unclustered_posts": 9
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 2,
-        "label": "spacex / venture / dollars / invested",
-        "total_engagement": 4,
-        "post_count": 11,
-        "top_account": "TrendForce.tw",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 4,
+        "topic_id": 0,
+        "label": "export / trump",
+        "total_engagement": 6,
+        "post_count": 2,
+        "top_account": "subhash-km-6b5443123",
+        "top_account_platform": "LinkedIn",
+        "top_account_engagement": 6,
         "is_catchall": false
       },
       {
-        "topic_id": 1,
-        "label": "trump / donald / backed / uae",
+        "topic_id": 2,
+        "label": "investors / uae / backed / firm",
         "total_engagement": 0,
-        "post_count": 3,
+        "post_count": 2,
         "top_account": "FT",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 0,
+        "topic_id": 3,
         "label": "mrf / lu / thursday",
         "total_engagement": 0,
         "post_count": 4,
@@ -847,14 +750,14 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "markets / global / mrf / lu",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
+        "topic_id": 1,
+        "label": "其他（未分群，15 篇）",
+        "total_engagement": 5,
+        "post_count": 15,
+        "top_account": "TrendForce.tw",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 4,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
@@ -878,10 +781,10 @@
           "avg_engagement": 0.0
         },
         "late_night": {
-          "post_count": 16,
-          "likes": 4,
-          "engagement": 4,
-          "avg_engagement": 0.2
+          "post_count": 18,
+          "likes": 11,
+          "engagement": 11,
+          "avg_engagement": 0.6
         }
       },
       "peak_slot": "late_night"
