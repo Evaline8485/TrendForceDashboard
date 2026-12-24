@@ -6,9 +6,9 @@
       "size": 11,
       "accounts": {
         "jukan05": 3,
-        "QQ_Timmy": 1,
-        "dnystedt": 2,
-        "pequityresearch": 5
+        "QQ_Timmy": 2,
+        "dnystedt": 3,
+        "pequityresearch": 3
       },
       "engagement_by_account": {
         "jukan05": 0,
@@ -20,11 +20,11 @@
     {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 7,
+      "size": 8,
       "accounts": {
         "TrendForce": 1,
         "FT": 2,
-        "dnystedt": 2,
+        "dnystedt": 3,
         "pequityresearch": 2
       },
       "engagement_by_account": {
@@ -37,10 +37,10 @@
     {
       "id": "C",
       "label": "ASIC / 自研晶片",
-      "size": 4,
+      "size": 5,
       "accounts": {
         "jukan05": 1,
-        "QQ_Timmy": 1,
+        "QQ_Timmy": 2,
         "pequityresearch": 2
       },
       "engagement_by_account": {
@@ -50,16 +50,27 @@
       }
     },
     {
-      "id": "E",
-      "label": "AI 伺服器供應鏈",
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
       "size": 3,
       "accounts": {
-        "dnystedt": 2,
+        "QQ_Timmy": 2,
         "pequityresearch": 1
       },
       "engagement_by_account": {
-        "dnystedt": 0,
+        "QQ_Timmy": 0,
         "pequityresearch": 0
+      }
+    },
+    {
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 2,
+      "accounts": {
+        "dnystedt": 2
+      },
+      "engagement_by_account": {
+        "dnystedt": 0
       }
     },
     {
@@ -98,6 +109,19 @@
       },
       "engagement_by_account": {
         "SemiAnalysis_": 0,
+        "pequityresearch": 0
+      }
+    },
+    {
+      "id": "Q",
+      "label": "機器人 / Robotics",
+      "size": 2,
+      "accounts": {
+        "QQ_Timmy": 1,
+        "pequityresearch": 1
+      },
+      "engagement_by_account": {
+        "QQ_Timmy": 0,
         "pequityresearch": 0
       }
     },
@@ -176,9 +200,25 @@
         {
           "handle": "QQ_Timmy",
           "platform": "X",
+          "text": "TheElec（디일렉）〈獨家：Broadcom 首度認可三星電機半導體玻璃基板的可靠性〉  1、首度通過大客戶評估 1）三星電機（Samsung Electro-Mechanics, 009150.KS）開發的半導體玻璃基板，已通過 Broadcom（ $AVGO）的初期可靠性評估，於 12 月 24 日獲得確認。 2）評估是在已封裝實際 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+          "timestamp": "2026-12-24T16:00:01.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
           "text": "韓國經濟論壇報（Economy Tribune）〈獨家：SK 海力士以 AI 代理自動化半導體設計與驗證，在韓美兩地延攬核心人才〉  1、美國研究法人推動 AI 系統單晶片設計自動化 1）SK 海力士（SK hynix, 000660.KS）旗下美國儲存解決方案研究法人 SKHMS America 自 10 月初起，招募負責 AI Show more",
           "url": "https://x.com/QQ_Timmy/status/2135946845507506686",
           "timestamp": "2026-12-24T11:53:06.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix approved US$10 billion in 2027 for an AI and semiconductor investment fund, media report, citing a regulatory filing. The fund will be externally managed and has not yet been set up. SK Hynix held ₩114.5 trillion won (US$85.7 billion) in cash as of end-September.",
+          "url": "https://x.com/dnystedt/status/2135991493131448510",
+          "timestamp": "2026-12-24T14:50:31.000+08:00",
           "interaction": 0
         },
         {
@@ -196,22 +236,6 @@
           "url": "https://x.com/dnystedt/status/2135901130613993477",
           "timestamp": "2026-12-24T08:51:27.000+08:00",
           "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Glass substrate developed by Samsung Electro-Mechanics has passed Broadcom's initial reliability evaluation!  The Glass Board, which passed the evaluation this time, is a product that replaces the copper-based laminated plate (CCL)-based organic core of the flip chip ball grid Show more",
-          "url": "https://x.com/pequityresearch/status/2135952575996248417",
-          "timestamp": "2026-12-24T12:15:52.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
-          "url": "https://x.com/pequityresearch/status/2135944806572732549",
-          "timestamp": "2026-12-24T11:45:00.000+08:00",
-          "interaction": 0
         }
       ]
     },
@@ -219,7 +243,7 @@
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 1,
-      "competitor_count": 6,
+      "competitor_count": 7,
       "competitor_engagement": 0,
       "competitors_covering": [
         "FT",
@@ -246,6 +270,14 @@
         {
           "handle": "dnystedt",
           "platform": "X",
+          "text": "Megaspeed, an Nvidia customer and alleged part of the chip diversion scandal, is set to be charged Monday (Dec. 28) under Singapore’s Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, CNA reports, citing documents it reviewed and an interview with Senior Minister ",
+          "url": "https://x.com/dnystedt/status/2135991267876368521",
+          "timestamp": "2026-12-24T14:49:37.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
           "text": "Nvidia invested at least US$70 billion in 2026, mainly in companies tied to the AI boom, CNBC reported, adding it also took part in 148 funding rounds, up from 97 in 2025. Nvidia made US$58.1B in equity purchases in the 9-months thru Oct. 25, up from just under US$5 billion same time a year ago. Som",
           "url": "https://x.com/dnystedt/status/2135903770743861518",
           "timestamp": "2026-12-24T09:01:56.000+08:00",
@@ -262,17 +294,17 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
-          "url": "https://x.com/pequityresearch/status/2135944806572732549",
-          "timestamp": "2026-12-24T11:45:00.000+08:00",
+          "text": "Barclays on Nvidia's rack pricing:  \"GB NVL72 ASPs are now around $4M per rack vs. prior $3M due entirely to memory price increases. The supply chain expects VR NVL72 at around $7M-$8M per rack.\"  $NVDA",
+          "url": "https://x.com/pequityresearch/status/2135964183866810527",
+          "timestamp": "2026-12-24T13:02:00.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Creative Strategies estimates AI accelerators using HBM will target 43% more memory per package in 2028 than in 2027, from 254GB to 363GB.  $MU $DRAM $EWY $SKHY $NVDA $AMD $GOOGL",
-          "url": "https://x.com/pequityresearch/status/2135865281662910576",
-          "timestamp": "2026-12-24T06:29:00.000+08:00",
+          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
+          "url": "https://x.com/pequityresearch/status/2135944806572732549",
+          "timestamp": "2026-12-24T11:45:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -281,7 +313,7 @@
       "cluster_id": "C",
       "label": "ASIC / 自研晶片",
       "own_count": 0,
-      "competitor_count": 4,
+      "competitor_count": 5,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -295,6 +327,14 @@
           "text": "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS  Korean media report that a glass substrate developed by Samsung Electro-Mechanics for semiconductor packaging has passed U.S. chipmaker Show more",
           "url": "https://x.com/jukan05/status/2135950015873081560",
           "timestamp": "2026-12-24T12:05:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "TheElec（디일렉）〈獨家：Broadcom 首度認可三星電機半導體玻璃基板的可靠性〉  1、首度通過大客戶評估 1）三星電機（Samsung Electro-Mechanics, 009150.KS）開發的半導體玻璃基板，已通過 Broadcom（ $AVGO）的初期可靠性評估，於 12 月 24 日獲得確認。 2）評估是在已封裝實際 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+          "timestamp": "2026-12-24T16:00:01.000+08:00",
           "interaction": 0
         },
         {
@@ -324,38 +364,38 @@
       ]
     },
     {
-      "cluster_id": "E",
-      "label": "AI 伺服器供應鏈",
+      "cluster_id": "O",
+      "label": "邊緣 AI / 新終端",
       "own_count": 0,
       "competitor_count": 3,
       "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
+        "QQ_Timmy",
         "pequityresearch"
       ],
       "sample_posts": [
         {
-          "handle": "dnystedt",
+          "handle": "QQ_Timmy",
           "platform": "X",
-          "text": "US officials investigating Nvidia AI chip diversion have looked into AI servers sold by Taiwan’s Gigabyte and Asustek, media report, adding Gigabyte said checks by the US are not the same as a criminal investigation, and Asustek declined to comment. Gigabyte has suspended shipments to Southeast Asia",
-          "url": "https://x.com/dnystedt/status/2135902568622768438",
-          "timestamp": "2026-12-24T08:57:10.000+08:00",
+          "text": "〈交通部核定 Tesla 智慧輔助駕駛系統國內道路測試計畫〉  1、立委說明 1）立委葛如鈞表示，交通部今日正式核定智慧輔助駕駛系統（部分廠牌俗稱 FSD）國內道路測試計畫，是臺灣的重大里程碑。 2）Tesla（ $TSLA）智慧輔助駕駛系統（Tesla Assisted Driving，TAD）將在國內道路完成 5,600 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136015470184607950",
+          "timestamp": "2026-12-24T16:25:47.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "dnystedt",
+          "handle": "QQ_Timmy",
           "platform": "X",
-          "text": "Samsung Electronics has set a 2027 operating-profit target of ₩580 trillion won (US$434.4 billion), ETNews reports, speculating AI server DRAM, HBM4 mass production, and long-term supply agreements as the reason. The company’s chip division held its global strategy meeting Wednesday.",
-          "url": "https://x.com/dnystedt/status/2135901130613993477",
-          "timestamp": "2026-12-24T08:51:27.000+08:00",
+          "text": "〈Tesla Optimus 北美調研：2027 年量產節奏與生產瓶頸〉  1、量產進度 1）2027 年 Tesla（ $TSLA）Optimus 預計產量為 15 萬至 20 萬台。 2）若智慧化、生產節拍、AI5 晶片及提升良率等後續都達到設計目標，可上修到 25 萬至 30 萬台以上。  2、生產節奏 1）2026 年 12 月最後一週嘗試把週產能拉到 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135990279610257764",
+          "timestamp": "2026-12-24T14:45:42.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "TrendForce: 2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances  TrendForce has lowered its forecast for global AI server shipment growth to 28–29% YoY in 2027 and to approximately 8% in 2028. Further escalation Show more",
-          "url": "https://x.com/pequityresearch/status/2135850437286957197",
-          "timestamp": "2026-12-24T05:30:01.000+08:00",
+          "text": "Update on Tesla Optimus?   > 2027 Production Targets: 150k–200k units baseline; upside to 250k–300k+ units if autonomy, takt time, AI5 chip readiness, and thermal/range targets are met.  > Late Dec 2026: Ramp attempt to 2,000–2,500 units/week in the final week, followed by stress Show more",
+          "url": "https://x.com/pequityresearch/status/2135979786954563618",
+          "timestamp": "2026-12-24T14:04:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -402,9 +442,25 @@
         {
           "handle": "QQ_Timmy",
           "platform": "X",
+          "text": "TheElec（디일렉）〈獨家：Broadcom 首度認可三星電機半導體玻璃基板的可靠性〉  1、首度通過大客戶評估 1）三星電機（Samsung Electro-Mechanics, 009150.KS）開發的半導體玻璃基板，已通過 Broadcom（ $AVGO）的初期可靠性評估，於 12 月 24 日獲得確認。 2）評估是在已封裝實際 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+          "timestamp": "2026-12-24T16:00:01.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
           "text": "韓國經濟論壇報（Economy Tribune）〈獨家：SK 海力士以 AI 代理自動化半導體設計與驗證，在韓美兩地延攬核心人才〉  1、美國研究法人推動 AI 系統單晶片設計自動化 1）SK 海力士（SK hynix, 000660.KS）旗下美國儲存解決方案研究法人 SKHMS America 自 10 月初起，招募負責 AI Show more",
           "url": "https://x.com/QQ_Timmy/status/2135946845507506686",
           "timestamp": "2026-12-24T11:53:06.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "SK Hynix approved US$10 billion in 2027 for an AI and semiconductor investment fund, media report, citing a regulatory filing. The fund will be externally managed and has not yet been set up. SK Hynix held ₩114.5 trillion won (US$85.7 billion) in cash as of end-September.",
+          "url": "https://x.com/dnystedt/status/2135991493131448510",
+          "timestamp": "2026-12-24T14:50:31.000+08:00",
           "interaction": 0
         },
         {
@@ -422,22 +478,6 @@
           "url": "https://x.com/dnystedt/status/2135901130613993477",
           "timestamp": "2026-12-24T08:51:27.000+08:00",
           "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Glass substrate developed by Samsung Electro-Mechanics has passed Broadcom's initial reliability evaluation!  The Glass Board, which passed the evaluation this time, is a product that replaces the copper-based laminated plate (CCL)-based organic core of the flip chip ball grid Show more",
-          "url": "https://x.com/pequityresearch/status/2135952575996248417",
-          "timestamp": "2026-12-24T12:15:52.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
-          "url": "https://x.com/pequityresearch/status/2135944806572732549",
-          "timestamp": "2026-12-24T11:45:00.000+08:00",
-          "interaction": 0
         }
       ]
     },
@@ -445,7 +485,7 @@
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 1,
-      "competitor_count": 6,
+      "competitor_count": 7,
       "competitor_engagement": 0,
       "competitors_covering": [
         "FT",
@@ -472,6 +512,14 @@
         {
           "handle": "dnystedt",
           "platform": "X",
+          "text": "Megaspeed, an Nvidia customer and alleged part of the chip diversion scandal, is set to be charged Monday (Dec. 28) under Singapore’s Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, CNA reports, citing documents it reviewed and an interview with Senior Minister ",
+          "url": "https://x.com/dnystedt/status/2135991267876368521",
+          "timestamp": "2026-12-24T14:49:37.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
           "text": "Nvidia invested at least US$70 billion in 2026, mainly in companies tied to the AI boom, CNBC reported, adding it also took part in 148 funding rounds, up from 97 in 2025. Nvidia made US$58.1B in equity purchases in the 9-months thru Oct. 25, up from just under US$5 billion same time a year ago. Som",
           "url": "https://x.com/dnystedt/status/2135903770743861518",
           "timestamp": "2026-12-24T09:01:56.000+08:00",
@@ -488,17 +536,17 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
-          "url": "https://x.com/pequityresearch/status/2135944806572732549",
-          "timestamp": "2026-12-24T11:45:00.000+08:00",
+          "text": "Barclays on Nvidia's rack pricing:  \"GB NVL72 ASPs are now around $4M per rack vs. prior $3M due entirely to memory price increases. The supply chain expects VR NVL72 at around $7M-$8M per rack.\"  $NVDA",
+          "url": "https://x.com/pequityresearch/status/2135964183866810527",
+          "timestamp": "2026-12-24T13:02:00.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Creative Strategies estimates AI accelerators using HBM will target 43% more memory per package in 2028 than in 2027, from 254GB to 363GB.  $MU $DRAM $EWY $SKHY $NVDA $AMD $GOOGL",
-          "url": "https://x.com/pequityresearch/status/2135865281662910576",
-          "timestamp": "2026-12-24T06:29:00.000+08:00",
+          "text": "Yuanta Securities: \"According to our channel check, Chinese customers also account for a small share of domestic players’ LTAs, with no requests to reduce contracted volumes. However, if export restrictions on China and delays in GPU/HBM procurement persist, the weakness in spot prices could extend ",
+          "url": "https://x.com/pequityresearch/status/2135944806572732549",
+          "timestamp": "2026-12-24T11:45:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -507,7 +555,7 @@
       "cluster_id": "C",
       "label": "ASIC / 自研晶片",
       "own_count": 0,
-      "competitor_count": 4,
+      "competitor_count": 5,
       "competitor_engagement": 0,
       "competitors_covering": [
         "jukan05",
@@ -521,6 +569,14 @@
           "text": "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS  Korean media report that a glass substrate developed by Samsung Electro-Mechanics for semiconductor packaging has passed U.S. chipmaker Show more",
           "url": "https://x.com/jukan05/status/2135950015873081560",
           "timestamp": "2026-12-24T12:05:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "TheElec（디일렉）〈獨家：Broadcom 首度認可三星電機半導體玻璃基板的可靠性〉  1、首度通過大客戶評估 1）三星電機（Samsung Electro-Mechanics, 009150.KS）開發的半導體玻璃基板，已通過 Broadcom（ $AVGO）的初期可靠性評估，於 12 月 24 日獲得確認。 2）評估是在已封裝實際 AI Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+          "timestamp": "2026-12-24T16:00:01.000+08:00",
           "interaction": 0
         },
         {
@@ -550,47 +606,47 @@
       ]
     },
     {
-      "cluster_id": "E",
-      "label": "AI 伺服器供應鏈",
+      "cluster_id": "O",
+      "label": "邊緣 AI / 新終端",
       "own_count": 0,
       "competitor_count": 3,
       "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
+        "QQ_Timmy",
         "pequityresearch"
       ],
       "sample_posts": [
         {
-          "handle": "dnystedt",
+          "handle": "QQ_Timmy",
           "platform": "X",
-          "text": "US officials investigating Nvidia AI chip diversion have looked into AI servers sold by Taiwan’s Gigabyte and Asustek, media report, adding Gigabyte said checks by the US are not the same as a criminal investigation, and Asustek declined to comment. Gigabyte has suspended shipments to Southeast Asia",
-          "url": "https://x.com/dnystedt/status/2135902568622768438",
-          "timestamp": "2026-12-24T08:57:10.000+08:00",
+          "text": "〈交通部核定 Tesla 智慧輔助駕駛系統國內道路測試計畫〉  1、立委說明 1）立委葛如鈞表示，交通部今日正式核定智慧輔助駕駛系統（部分廠牌俗稱 FSD）國內道路測試計畫，是臺灣的重大里程碑。 2）Tesla（ $TSLA）智慧輔助駕駛系統（Tesla Assisted Driving，TAD）將在國內道路完成 5,600 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2136015470184607950",
+          "timestamp": "2026-12-24T16:25:47.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "dnystedt",
+          "handle": "QQ_Timmy",
           "platform": "X",
-          "text": "Samsung Electronics has set a 2027 operating-profit target of ₩580 trillion won (US$434.4 billion), ETNews reports, speculating AI server DRAM, HBM4 mass production, and long-term supply agreements as the reason. The company’s chip division held its global strategy meeting Wednesday.",
-          "url": "https://x.com/dnystedt/status/2135901130613993477",
-          "timestamp": "2026-12-24T08:51:27.000+08:00",
+          "text": "〈Tesla Optimus 北美調研：2027 年量產節奏與生產瓶頸〉  1、量產進度 1）2027 年 Tesla（ $TSLA）Optimus 預計產量為 15 萬至 20 萬台。 2）若智慧化、生產節拍、AI5 晶片及提升良率等後續都達到設計目標，可上修到 25 萬至 30 萬台以上。  2、生產節奏 1）2026 年 12 月最後一週嘗試把週產能拉到 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2135990279610257764",
+          "timestamp": "2026-12-24T14:45:42.000+08:00",
           "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "TrendForce: 2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances  TrendForce has lowered its forecast for global AI server shipment growth to 28–29% YoY in 2027 and to approximately 8% in 2028. Further escalation Show more",
-          "url": "https://x.com/pequityresearch/status/2135850437286957197",
-          "timestamp": "2026-12-24T05:30:01.000+08:00",
+          "text": "Update on Tesla Optimus?   > 2027 Production Targets: 150k–200k units baseline; upside to 250k–300k+ units if autonomy, takt time, AI5 chip readiness, and thermal/range targets are met.  > Late Dec 2026: Ramp attempt to 2,000–2,500 units/week in the final week, followed by stress Show more",
+          "url": "https://x.com/pequityresearch/status/2135979786954563618",
+          "timestamp": "2026-12-24T14:04:00.000+08:00",
           "interaction": 0
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-24T04:19:09+08:00",
-    "end_utc": "2026-12-24T12:19:09+08:00",
-    "start_tw": "Dec 24, 04:19",
-    "end_tw": "Dec 24, 12:19"
+    "start_utc": "2026-12-24T08:25:47+08:00",
+    "end_utc": "2026-12-24T16:25:47+08:00",
+    "start_tw": "Dec 24, 08:25",
+    "end_tw": "Dec 24, 16:25"
   }
 }
