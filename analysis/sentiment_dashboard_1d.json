@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-24T16:25:47+08:00",
+  "generated_at": "2026-12-24T08:58:07.430799+00:00",
   "time_range": "1d",
   "window": {
-    "start_utc": "2026-12-23T16:25:47+08:00",
-    "end_utc": "2026-12-24T16:25:47+08:00",
-    "start_tw": "Dec 23, 16:25",
-    "end_tw": "Dec 24, 16:25"
+    "start_utc": "2026-12-23T08:58:07.430799+00:00",
+    "end_utc": "2026-12-24T08:58:07.430799+00:00",
+    "start_tw": "Dec 23, 16:58",
+    "end_tw": "Dec 24, 16:58"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 206,
+      "total_posts": 236,
       "sentiment_counts": {
-        "positive": 80,
-        "negative": 64,
-        "neutral": 62
+        "positive": 101,
+        "negative": 63,
+        "neutral": 72
       },
       "sentiment_share": {
-        "positive": 0.388,
-        "negative": 0.311,
-        "neutral": 0.301
+        "positive": 0.428,
+        "negative": 0.267,
+        "neutral": 0.305
       },
       "top_terms": [
         "查看",
@@ -27,17 +27,32 @@
         "更多",
         "查看更",
         "看更多",
+        "晶片",
         "mrf",
         "nvidia",
         "global",
-        "server",
-        "export"
+        "server"
       ]
     },
     "temperature_bar": [
       {
-        "topic_id": 4,
-        "label": "lu / mrf / thursday / acknowledged",
+        "topic_id": 20,
+        "label": "台積電 / tsm",
+        "heat": 63.3,
+        "volume": 3,
+        "engagement": 69,
+        "entities": [
+          "台積電",
+          "摩根",
+          "大通",
+          "輝達",
+          "美國"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "mrf / lu / thursday / acknowledged",
         "heat": 50.0,
         "volume": 8,
         "engagement": 0,
@@ -45,34 +60,37 @@
         "is_catchall": false
       },
       {
-        "topic_id": 12,
-        "label": "台積電",
-        "heat": 50.0,
+        "topic_id": 35,
+        "label": "掌握接近 / 這些晶片都產自台灣 / 的市場 / 他公開盛讚台積電董事長魏哲家",
+        "heat": 46.5,
         "volume": 2,
-        "engagement": 200,
+        "engagement": 66,
         "entities": [
           "台積電",
-          "南漂",
-          "長春",
-          "李長榮",
-          "拉開"
+          "魏哲家",
+          "亞利",
+          "桑那州",
+          "美國總統川普"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "nvidia / nvda / scandal / mrf",
-        "heat": 36.7,
-        "volume": 7,
-        "engagement": 0,
+        "topic_id": 15,
+        "label": "輝達 / 晶片 / spacex",
+        "heat": 39.3,
+        "volume": 4,
+        "engagement": 36,
         "entities": [
-          "黃仁勳",
-          "美國"
+          "輝達",
+          "中國",
+          "哥倫比亞",
+          "紐約",
+          "美中"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 6,
+        "topic_id": 14,
         "label": "hynix / sk / ltas / memory",
         "heat": 36.7,
         "volume": 7,
@@ -84,16 +102,32 @@
         "is_catchall": false
       },
       {
-        "topic_id": 21,
-        "label": "server / forecast / shipment / pcb",
-        "heat": 23.3,
+        "topic_id": 13,
+        "label": "hbm / dram / mm / 三星",
+        "heat": 35.4,
         "volume": 6,
-        "engagement": 0,
-        "entities": [],
+        "engagement": 6,
+        "entities": [
+          "美光",
+          "上市",
+          "三星"
+        ],
         "is_catchall": false
       },
       {
-        "topic_id": 10,
+        "topic_id": 25,
+        "label": "nvidia / boom / nvda / spacex",
+        "heat": 23.3,
+        "volume": 6,
+        "engagement": 0,
+        "entities": [
+          "黃仁勳",
+          "美國"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 23,
         "label": "global / recession / arm / lex",
         "heat": 23.3,
         "volume": 6,
@@ -102,90 +136,91 @@
         "is_catchall": false
       },
       {
-        "topic_id": 17,
-        "label": "gelsinger / duv / 英特爾",
+        "topic_id": 34,
+        "label": "nvidia / server / investigation / southeast",
         "heat": 18.0,
         "volume": 3,
-        "engagement": 40,
-        "entities": [
-          "英特爾",
-          "越拉越",
-          "長江"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 9,
-        "label": "nand / gb / spot / shortage",
-        "heat": 15.9,
-        "volume": 3,
-        "engagement": 21,
-        "entities": [
-          "花旗"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "spacex / citi / replaces / percentage",
-        "heat": 14.1,
-        "volume": 3,
-        "engagement": 13,
+        "engagement": 16,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 13,
-        "label": "hbm / mm / tgv / server",
-        "heat": 13.3,
-        "volume": 4,
-        "engagement": 10,
+        "topic_id": 5,
+        "label": "半導體 / sk海力士",
+        "heat": 18.0,
+        "volume": 3,
+        "engagement": 23,
         "entities": [
-          "美光",
-          "上市",
-          "三星",
           "SK海力士",
-          "美參院"
+          "三星",
+          "瞄準"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 29,
-        "label": "ic / notes / capacity / targets",
-        "heat": 12.8,
+        "topic_id": 4,
+        "label": "asml / duv / optics / machine",
+        "heat": 18.0,
         "volume": 3,
-        "engagement": 8,
+        "engagement": 17,
         "entities": [
-          "美國",
-          "張力立"
+          "中國",
+          "美國國會",
+          "曝光",
+          "摩爾",
+          "美國"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 11,
-        "label": "congress / export / cleared / trump",
-        "heat": 12.4,
-        "volume": 5,
+        "label": "congress / export / trump / biggest",
+        "heat": 15.2,
+        "volume": 4,
         "engagement": 6,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 19,
+        "label": "dollars / openai / cash / venture",
+        "heat": 14.6,
+        "volume": 5,
+        "engagement": 4,
+        "entities": [
+          "納帕谷",
+          "莊園",
+          "福斯"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 36,
+        "label": "notes / capacity / targets / sell",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": 7,
-        "label": "asic / units / growing / custom",
-        "heat": 12.1,
-        "volume": 3,
-        "engagement": 6,
+        "label": "server / forecast / shipment / pcb",
+        "heat": 10.0,
+        "volume": 5,
+        "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 30,
-        "label": "tgv / foundry / mass / nvidia",
+        "topic_id": 18,
+        "label": "foundry / tgv / mass / talks",
         "heat": 10.0,
-        "volume": 2,
-        "engagement": 3,
-        "entities": [],
+        "volume": 3,
+        "engagement": 0,
+        "entities": [
+          "台積電"
+        ],
         "is_catchall": false
       },
       {
@@ -198,16 +233,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 37,
-        "label": "dollars / cash / venture / invested",
-        "heat": 10.0,
-        "volume": 4,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 20,
+        "topic_id": 17,
         "label": "ceo / usage / sees / investors",
         "heat": 10.0,
         "volume": 3,
@@ -216,8 +242,21 @@
         "is_catchall": false
       },
       {
-        "topic_id": 23,
-        "label": "robot / tech / construction / projects",
+        "topic_id": 6,
+        "label": "morgan / projects / puts / tsmc",
+        "heat": 10.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [
+          "摩根",
+          "大通",
+          "布蘭特"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 31,
+        "label": "electronics / samsung / operating / profit",
         "heat": 10.0,
         "volume": 3,
         "engagement": 0,
@@ -225,16 +264,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 32,
-        "label": "samsung / operating / profit / forecast",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 33,
+        "topic_id": 9,
         "label": "tesla / optimus / units / tsla",
         "heat": 10.0,
         "volume": 3,
@@ -248,117 +278,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 26,
-        "label": "securities / checks / overseas / users",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [
-          "美銀證券",
-          "美銀",
-          "長尾"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 25,
-        "label": "foundry / talks / passed / shipments",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [
-          "台積電"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 36,
-        "label": "tsmc / morgan / arizona / accounts",
-        "heat": 10.0,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [
-          "摩根",
-          "大通",
-          "布蘭特"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 14,
-        "label": "battery / phase / fabs / byd",
-        "heat": 10.0,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 34,
-        "label": "cyber / attacks / tools / math",
-        "heat": 10.0,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 18,
-        "label": "rack / nvidia / nvl / citi",
-        "heat": 10.0,
-        "volume": 4,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 38,
-        "label": "amd / customers / providers / dram",
-        "heat": 10.0,
-        "volume": 4,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 19,
-        "label": "investors / trump / crypto / donald",
-        "heat": 10.0,
-        "volume": 5,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 31,
-        "label": "brands / imperial",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 39,
-        "label": "christmas / truce / ukraine / trump",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 24,
-        "label": "ukraine / satellite / spacex / export",
-        "heat": 10.0,
-        "volume": 3,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 22,
-        "label": "reset / eu / ban / ties",
+        "topic_id": 29,
+        "label": "phase / battery / byd / easier",
         "heat": 10.0,
         "volume": 3,
         "engagement": 0,
@@ -367,25 +288,16 @@
       },
       {
         "topic_id": 27,
-        "label": "aston / villa / holding / rise",
+        "label": "cyber / attacks / math / tools",
         "heat": 10.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 1,
-        "label": "britain / haigh / louise / powerful",
-        "heat": 10.0,
-        "volume": 2,
+        "volume": 3,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": 8,
-        "label": "nt / server / nvidia / aspeed",
+        "label": "rack / nvidia / nvl / citi",
         "heat": 10.0,
         "volume": 4,
         "engagement": 0,
@@ -393,8 +305,17 @@
         "is_catchall": false
       },
       {
-        "topic_id": 35,
-        "label": "expert / precision / orders / initial",
+        "topic_id": 21,
+        "label": "investors / trump / crypto / backed",
+        "heat": 10.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 26,
+        "label": "imperial / brands",
         "heat": 10.0,
         "volume": 2,
         "engagement": 0,
@@ -402,52 +323,148 @@
         "is_catchall": false
       },
       {
-        "topic_id": 15,
-        "label": "revenue / barclays / percentage / math",
+        "topic_id": 30,
+        "label": "christmas / truce / ukraine / trump",
         "heat": 10.0,
         "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 22,
+        "label": "britain / haigh / louise / powerful",
+        "heat": 10.0,
+        "volume": 3,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": 16,
-        "label": "輝達 / anthropic",
+        "label": "eu / reset / ties",
+        "heat": 10.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "spacex / satellite / ukraine / keeping",
+        "heat": 10.0,
+        "volume": 4,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 1,
+        "label": "nvidia / boss / pwc / jensen",
+        "heat": 10.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 24,
+        "label": "villa / holding / aston / rise",
         "heat": 10.0,
         "volume": 2,
-        "engagement": 30,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 33,
+        "label": "markets / banks / prices / forecast",
+        "heat": 10.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 39,
+        "label": "revenue / aspeed / server / nvidia",
+        "heat": 10.0,
+        "volume": 3,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 32,
+        "label": "expert / orders / precision / initial",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 37,
+        "label": "網路攻擊 / 警告 / 截至",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 13,
         "entities": [
+          "柯達",
+          "加拿大"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 38,
+        "label": "豐田 / 日產",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 12,
+        "entities": [
+          "豐田",
+          "本田"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 12,
+        "label": "台股",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 26,
+        "entities": [
+          "美國",
+          "中華資安",
+          "凌網",
           "輝達",
-          "向太空",
-          "張力拉",
-          "國安"
+          "關卡"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 28,
-        "label": "英特爾 / amd",
+        "label": "重要日子先記下來 / 普發一萬元確切時程出爐 / 依身分證尾數分流 / 全民網站預登記",
         "heat": 10.0,
         "volume": 2,
-        "engagement": 27,
+        "engagement": 19,
         "entities": [
-          "英特爾",
-          "中國"
+          "普發"
         ],
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，72 篇）",
+        "label": "其他（未分群，99 篇）",
         "heat": 10.0,
-        "volume": 72,
-        "engagement": 4668,
+        "volume": 99,
+        "engagement": 12471,
         "entities": [
           "美國",
           "台灣",
-          "東麗",
           "中國",
-          "伺服器"
+          "輝達",
+          "川普"
         ],
         "is_catchall": true
       }
@@ -455,93 +472,93 @@
     "named_entities": [
       {
         "entity": "美國",
-        "count": 14
+        "count": 27
       },
       {
         "entity": "台灣",
-        "count": 8
+        "count": 20
       },
       {
         "entity": "中國",
+        "count": 14
+      },
+      {
+        "entity": "台積電",
+        "count": 14
+      },
+      {
+        "entity": "輝達",
+        "count": 12
+      },
+      {
+        "entity": "川普",
         "count": 6
+      },
+      {
+        "entity": "魏哲家",
+        "count": 6
+      },
+      {
+        "entity": "智慧",
+        "count": 5
       },
       {
         "entity": "東麗",
         "count": 5
       },
       {
-        "entity": "智慧",
+        "entity": "普發",
         "count": 4
       },
       {
-        "entity": "美銀",
-        "count": 3
+        "entity": "美國國會",
+        "count": 4
       },
       {
-        "entity": "台積電",
-        "count": 3
+        "entity": "國安",
+        "count": 4
       },
       {
         "entity": "美光",
         "count": 3
       },
       {
-        "entity": "輝達",
-        "count": 3
-      },
-      {
-        "entity": "英特爾",
-        "count": 3
-      },
-      {
-        "entity": "國安",
-        "count": 3
-      },
-      {
-        "entity": "交通部",
-        "count": 2
-      },
-      {
         "entity": "伺服器",
-        "count": 2
+        "count": 3
       },
       {
         "entity": "摩根",
-        "count": 2
-      },
-      {
-        "entity": "大通",
-        "count": 2
+        "count": 3
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-23T16:25:47.000006+08:00",
-        "bucket_end": "2026-12-23T18:08:38.428577+08:00",
-        "positive": 16,
-        "neutral": 17,
-        "negative": 30,
-        "positive_engagement": 2831,
-        "neutral_engagement": 559,
-        "negative_engagement": 1605,
-        "net_sentiment": -22.2,
-        "post_count": 63,
-        "engagement": 4995,
+        "bucket_start": "2026-12-23T08:58:07.430805+00:00",
+        "bucket_end": "2026-12-23T10:40:58.859376+00:00",
+        "positive": 8,
+        "neutral": 3,
+        "negative": 7,
+        "positive_engagement": 2756,
+        "neutral_engagement": 159,
+        "negative_engagement": 1286,
+        "net_sentiment": 5.6,
+        "post_count": 18,
+        "engagement": 4201,
         "top_topics": [
           {
-            "topic_id": 21,
+            "topic_id": 7,
             "label": "server / forecast / shipment / pcb",
-            "count": 3
-          },
-          {
-            "topic_id": 17,
-            "label": "gelsinger / duv / 英特爾",
-            "count": 3
-          },
-          {
-            "topic_id": 9,
-            "label": "nand / gb / spot / shortage",
             "count": 2
+          },
+          {
+            "topic_id": 14,
+            "label": "hynix / sk / ltas / memory",
+            "count": 1
+          },
+          {
+            "topic_id": 6,
+            "label": "morgan / projects / puts / tsmc",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -560,84 +577,36 @@
             "interaction": 794
           }
         ],
-        "net_sentiment_smoothed": 6.1,
-        "is_anomaly": true
-      },
-      {
-        "bucket_start": "2026-12-23T18:08:38.428577+08:00",
-        "bucket_end": "2026-12-23T19:51:29.857148+08:00",
-        "positive": 4,
-        "neutral": 3,
-        "negative": 2,
-        "positive_engagement": 0,
-        "neutral_engagement": 10,
-        "negative_engagement": 0,
-        "net_sentiment": 22.2,
-        "post_count": 9,
-        "engagement": 10,
-        "top_topics": [
-          {
-            "topic_id": 34,
-            "label": "cyber / attacks / tools / math",
-            "count": 2
-          },
-          {
-            "topic_id": 37,
-            "label": "dollars / cash / venture / invested",
-            "count": 1
-          },
-          {
-            "topic_id": 36,
-            "label": "tsmc / morgan / arizona / accounts",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "josepozophotonics",
-            "platform": "LinkedIn",
-            "text": "THE MACHINE IN THE HEADLINES IS AN OPTICAL INSTRUMENT ASML's statement this week was read as a trade story. We read it as a photonics story. On Tuesday, 22 December, ASML said it still intends to rais",
-            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541461505196843008/",
-            "interaction": 10
-          },
-          {
-            "handle": "dylan522p",
-            "platform": "X",
-            "text": "Meanwhile Midjourney has cash flowed ungodly dollars, continues to have a loyal devoted fan base, and will keep cash flowing for the medium term. SF really doesn't understand profitable businesses.",
-            "url": "https://x.com/dylan522p/status/2135702666038677836",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 4.5,
+        "net_sentiment_smoothed": 0.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-23T19:51:29.857148+08:00",
-        "bucket_end": "2026-12-23T21:34:21.285719+08:00",
-        "positive": 5,
-        "neutral": 3,
+        "bucket_start": "2026-12-23T10:40:58.859376+00:00",
+        "bucket_end": "2026-12-23T12:23:50.287947+00:00",
+        "positive": 8,
+        "neutral": 4,
         "negative": 3,
         "positive_engagement": 16,
-        "neutral_engagement": 0,
+        "neutral_engagement": 10,
         "negative_engagement": 0,
-        "net_sentiment": 18.2,
-        "post_count": 11,
-        "engagement": 16,
+        "net_sentiment": 33.3,
+        "post_count": 15,
+        "engagement": 26,
         "top_topics": [
           {
-            "topic_id": 3,
-            "label": "broadcom / samsung / packaging / mechanics",
-            "count": 1
+            "topic_id": 27,
+            "label": "cyber / attacks / math / tools",
+            "count": 2
           },
           {
-            "topic_id": 13,
-            "label": "hbm / mm / tgv / server",
-            "count": 1
+            "topic_id": 29,
+            "label": "phase / battery / byd / easier",
+            "count": 2
           },
           {
-            "topic_id": 2,
-            "label": "nvidia / nvda / scandal / mrf",
-            "count": 1
+            "topic_id": 1,
+            "label": "nvidia / boss / pwc / jensen",
+            "count": 2
           }
         ],
         "top_posts": [
@@ -649,43 +618,43 @@
             "interaction": 16
           },
           {
-            "handle": "TrendForce",
-            "platform": "X",
-            "text": "#Samsung is reportedly working with #Broadcom on panel-level packaging for next-gen AI chips and eyeing a second production line. With TSMC’s CoPoS mass production expected as early as 2H28, can Samsu",
-            "url": "https://x.com/trendforce/status/2135707145773482009",
-            "interaction": 0
+            "handle": "josepozophotonics",
+            "platform": "LinkedIn",
+            "text": "THE MACHINE IN THE HEADLINES IS AN OPTICAL INSTRUMENT ASML's statement this week was read as a trade story. We read it as a photonics story. On Tuesday, 22 December, ASML said it still intends to rais",
+            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541461505196843008/",
+            "interaction": 10
           }
         ],
-        "net_sentiment_smoothed": 5.6,
+        "net_sentiment_smoothed": 5.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-23T21:34:21.285719+08:00",
-        "bucket_end": "2026-12-23T23:17:12.714290+08:00",
-        "positive": 6,
-        "neutral": 10,
-        "negative": 6,
+        "bucket_start": "2026-12-23T12:23:50.287947+00:00",
+        "bucket_end": "2026-12-23T14:06:41.716518+00:00",
+        "positive": 1,
+        "neutral": 5,
+        "negative": 5,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 22,
+        "net_sentiment": -36.4,
+        "post_count": 11,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 10,
-            "label": "global / recession / arm / lex",
-            "count": 2
+            "topic_id": 18,
+            "label": "foundry / tgv / mass / talks",
+            "count": 1
           },
           {
-            "topic_id": 11,
-            "label": "congress / export / cleared / trump",
-            "count": 2
+            "topic_id": 26,
+            "label": "imperial / brands",
+            "count": 1
           },
           {
-            "topic_id": 22,
-            "label": "reset / eu / ban / ties",
-            "count": 2
+            "topic_id": 16,
+            "label": "eu / reset / ties",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -697,42 +666,90 @@
             "interaction": 0
           },
           {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "bruh",
+            "url": "https://x.com/SemiAnalysis_/status/2135725301636247870",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 9.5,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-23T14:06:41.716518+00:00",
+        "bucket_end": "2026-12-23T15:49:33.145089+00:00",
+        "positive": 7,
+        "neutral": 6,
+        "negative": 4,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 17.6,
+        "post_count": 17,
+        "engagement": 0,
+        "top_topics": [
+          {
+            "topic_id": 23,
+            "label": "global / recession / arm / lex",
+            "count": 2
+          },
+          {
+            "topic_id": 11,
+            "label": "congress / export / trump / biggest",
+            "count": 2
+          },
+          {
+            "topic_id": 13,
+            "label": "hbm / dram / mm / 三星",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
             "handle": "dylan522p",
             "platform": "X",
             "text": "I've got the deepest track record of calling out sanctions violations + loopholes But the cult and Congress has gone a step too far China may retaliate on rare earths, gallium, magnets, PCB, connector",
             "url": "https://x.com/dylan522p/status/2135745473017168172",
             "interaction": 0
+          },
+          {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "Congress Is Sleepwalking Into War With China The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+            "url": "https://x.com/SemiAnalysis_/status/2135739198753669180",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 13.4,
+        "net_sentiment_smoothed": 0.4,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-23T23:17:12.714290+08:00",
-        "bucket_end": "2026-12-24T01:00:04.142861+08:00",
-        "positive": 5,
-        "neutral": 1,
-        "negative": 4,
+        "bucket_start": "2026-12-23T15:49:33.145089+00:00",
+        "bucket_end": "2026-12-23T17:32:24.573660+00:00",
+        "positive": 6,
+        "neutral": 2,
+        "negative": 3,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 6,
-        "net_sentiment": 10.0,
-        "post_count": 10,
+        "net_sentiment": 27.3,
+        "post_count": 11,
         "engagement": 6,
         "top_topics": [
           {
-            "topic_id": 15,
-            "label": "revenue / barclays / percentage / math",
+            "topic_id": 33,
+            "label": "markets / banks / prices / forecast",
             "count": 2
           },
           {
-            "topic_id": 21,
+            "topic_id": 7,
             "label": "server / forecast / shipment / pcb",
             "count": 1
           },
           {
-            "topic_id": 25,
-            "label": "foundry / talks / passed / shipments",
+            "topic_id": 18,
+            "label": "foundry / tgv / mass / talks",
             "count": 1
           }
         ],
@@ -752,83 +769,35 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 17.6,
+        "net_sentiment_smoothed": 3.7,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T01:00:04.142861+08:00",
-        "bucket_end": "2026-12-24T02:42:55.571432+08:00",
-        "positive": 3,
+        "bucket_start": "2026-12-23T17:32:24.573660+00:00",
+        "bucket_end": "2026-12-23T19:15:16.002231+00:00",
+        "positive": 1,
         "neutral": 1,
-        "negative": 2,
+        "negative": 3,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 16.7,
-        "post_count": 6,
-        "engagement": 0,
+        "negative_engagement": 4,
+        "net_sentiment": -40.0,
+        "post_count": 5,
+        "engagement": 4,
         "top_topics": [
-          {
-            "topic_id": 10,
-            "label": "global / recession / arm / lex",
-            "count": 2
-          },
-          {
-            "topic_id": 4,
-            "label": "lu / mrf / thursday / acknowledged",
-            "count": 1
-          },
           {
             "topic_id": 6,
-            "label": "hynix / sk / ltas / memory",
+            "label": "morgan / projects / puts / tsmc",
             "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "tphuang",
-            "platform": "X",
-            "text": "Allwinner is a major edge computing chip supplier (including Edge AI). It's now transitioning to 6nm platform development, looking to supply edge AI product to robotics, smart home, smart web, auto el",
-            "url": "https://x.com/tphuang/status/2135805432006430732",
-            "interaction": 0
           },
           {
-            "handle": "FT",
-            "platform": "X",
-            "text": "US new home sales fall to four-year low",
-            "url": "https://x.com/FT/status/2135800568052392154",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 18.4,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T02:42:55.571432+08:00",
-        "bucket_end": "2026-12-24T04:25:47.000003+08:00",
-        "positive": 4,
-        "neutral": 2,
-        "negative": 1,
-        "positive_engagement": 1,
-        "neutral_engagement": 0,
-        "negative_engagement": 4,
-        "net_sentiment": 42.9,
-        "post_count": 7,
-        "engagement": 5,
-        "top_topics": [
+            "topic_id": 31,
+            "label": "electronics / samsung / operating / profit",
+            "count": 1
+          },
           {
             "topic_id": 23,
-            "label": "robot / tech / construction / projects",
-            "count": 1
-          },
-          {
-            "topic_id": 19,
-            "label": "investors / trump / crypto / donald",
-            "count": 1
-          },
-          {
-            "topic_id": 37,
-            "label": "dollars / cash / venture / invested",
+            "label": "global / recession / arm / lex",
             "count": 1
           }
         ],
@@ -841,42 +810,90 @@
             "interaction": 4
           },
           {
+            "handle": "SemiAnalysis_",
+            "platform": "X",
+            "text": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs.  When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers ",
+            "url": "https://x.com/SemiAnalysis_/status/2135810408103448638",
+            "interaction": 0
+          }
+        ],
+        "net_sentiment_smoothed": 19.6,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-23T19:15:16.002231+00:00",
+        "bucket_end": "2026-12-23T20:58:07.430802+00:00",
+        "positive": 5,
+        "neutral": 2,
+        "negative": 1,
+        "positive_engagement": 1,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 8,
+        "engagement": 1,
+        "top_topics": [
+          {
+            "topic_id": 24,
+            "label": "villa / holding / aston / rise",
+            "count": 1
+          },
+          {
+            "topic_id": 21,
+            "label": "investors / trump / crypto / backed",
+            "count": 1
+          },
+          {
+            "topic_id": 19,
+            "label": "dollars / openai / cash / venture",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
             "handle": "subhash-km-6b5443123",
             "platform": "LinkedIn",
             "text": "ARTIFICIAL casting director went god mode 😄",
             "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541596646401273856/",
             "interaction": 1
+          },
+          {
+            "handle": "tphuang",
+            "platform": "X",
+            "text": "Order backlog for publicly listed Chinese SMEs as of 2026Q3 (AMEC is for 2026H1 & Piotech is for 2025).  Naura, AMEC, ACM Research Shanghai, Piotech, Hwatsing, LeadMicro, Jingsheng, Jingce are the one",
+            "url": "https://x.com/tphuang/status/2135826728282964359",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 35.5,
+        "net_sentiment_smoothed": 26.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T04:25:47.000003+08:00",
-        "bucket_end": "2026-12-24T06:08:38.428574+08:00",
+        "bucket_start": "2026-12-23T20:58:07.430802+00:00",
+        "bucket_end": "2026-12-23T22:40:58.859373+00:00",
         "positive": 4,
-        "neutral": 3,
-        "negative": 2,
+        "neutral": 2,
+        "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 22.2,
-        "post_count": 9,
+        "net_sentiment": 42.9,
+        "post_count": 7,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 19,
-            "label": "investors / trump / crypto / donald",
-            "count": 2
+            "topic_id": 2,
+            "label": "mrf / lu / thursday / acknowledged",
+            "count": 3
           },
           {
-            "topic_id": 4,
-            "label": "lu / mrf / thursday / acknowledged",
-            "count": 2
+            "topic_id": 21,
+            "label": "investors / trump / crypto / backed",
+            "count": 1
           },
           {
-            "topic_id": 23,
-            "label": "robot / tech / construction / projects",
+            "topic_id": 13,
+            "label": "hbm / dram / mm / 三星",
             "count": 1
           }
         ],
@@ -896,83 +913,83 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 35.7,
+        "net_sentiment_smoothed": 24.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T06:08:38.428574+08:00",
-        "bucket_end": "2026-12-24T07:51:29.857145+08:00",
-        "positive": 6,
-        "neutral": 1,
-        "negative": 0,
+        "bucket_start": "2026-12-23T22:40:58.859373+00:00",
+        "bucket_end": "2026-12-24T00:23:50.287944+00:00",
+        "positive": 5,
+        "neutral": 2,
+        "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 85.7,
-        "post_count": 7,
+        "net_sentiment": 50.0,
+        "post_count": 8,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 38,
-            "label": "amd / customers / providers / dram",
-            "count": 2
-          },
-          {
-            "topic_id": 18,
+            "topic_id": 8,
             "label": "rack / nvidia / nvl / citi",
             "count": 1
           },
           {
-            "topic_id": 24,
-            "label": "ukraine / satellite / spacex / export",
+            "topic_id": 10,
+            "label": "spacex / satellite / ukraine / keeping",
+            "count": 1
+          },
+          {
+            "topic_id": 19,
+            "label": "dollars / openai / cash / venture",
             "count": 1
           }
         ],
         "top_posts": [
           {
-            "handle": "tengyanAI",
+            "handle": "SemiAnalysis_",
             "platform": "X",
-            "text": "when citrini trumpets a win on X, clearly the trade is nearly done.  someone needs to track this.",
-            "url": "https://x.com/tengyanAI/status/2135879187819024793",
+            "text": "image",
+            "url": "https://x.com/SemiAnalysis_/status/2135893070508114145",
             "interaction": 0
           },
           {
             "handle": "tengyanAI",
             "platform": "X",
-            "text": "i like Vik's post here a lot because if you think about it, the lessons actually generalise well on AI adoption across most industries  the moat today for existing providers is accumulated trust, prov",
-            "url": "https://x.com/tengyanAI/status/2135876941798600933",
+            "text": "i like this argument. i'd add that a big part of memory's discount to other cyclicals is that we're trying to value a cyclical business that's heavily tied to a technological paradigm shift.  which no",
+            "url": "https://x.com/tengyanAI/status/2135890895589491007",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 41.3,
+        "net_sentiment_smoothed": 38.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T07:51:29.857145+08:00",
-        "bucket_end": "2026-12-24T09:34:21.285716+08:00",
+        "bucket_start": "2026-12-24T00:23:50.287944+00:00",
+        "bucket_end": "2026-12-24T02:06:41.716515+00:00",
         "positive": 7,
-        "neutral": 6,
-        "negative": 5,
+        "neutral": 5,
+        "negative": 4,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 11.1,
-        "post_count": 18,
+        "net_sentiment": 18.8,
+        "post_count": 16,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 6,
+            "topic_id": 14,
             "label": "hynix / sk / ltas / memory",
             "count": 2
           },
           {
-            "topic_id": 8,
-            "label": "nt / server / nvidia / aspeed",
-            "count": 2
+            "topic_id": 17,
+            "label": "ceo / usage / sees / investors",
+            "count": 1
           },
           {
-            "topic_id": 20,
-            "label": "ceo / usage / sees / investors",
+            "topic_id": 2,
+            "label": "mrf / lu / thursday / acknowledged",
             "count": 1
           }
         ],
@@ -985,42 +1002,42 @@
             "interaction": 0
           },
           {
-            "handle": "SemiAnalysis_",
+            "handle": "jukan05",
             "platform": "X",
-            "text": "image",
-            "url": "https://x.com/SemiAnalysis_/status/2135893070508114145",
+            "text": "Korean media report, citing a job posting, that SK hynix has begun developing technology that uses AI agents to automate chip design and verification.",
+            "url": "https://x.com/jukan05/status/2135901327725334705",
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 38.1,
+        "net_sentiment_smoothed": 36.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T09:34:21.285716+08:00",
-        "bucket_end": "2026-12-24T11:17:12.714287+08:00",
+        "bucket_start": "2026-12-24T02:06:41.716515+00:00",
+        "bucket_end": "2026-12-24T03:49:33.145086+00:00",
         "positive": 6,
         "neutral": 1,
-        "negative": 2,
+        "negative": 3,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 44.4,
-        "post_count": 9,
+        "net_sentiment": 30.0,
+        "post_count": 10,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 32,
-            "label": "samsung / operating / profit / forecast",
+            "topic_id": 31,
+            "label": "electronics / samsung / operating / profit",
             "count": 2
           },
           {
-            "topic_id": 29,
-            "label": "ic / notes / capacity / targets",
+            "topic_id": 36,
+            "label": "notes / capacity / targets / sell",
             "count": 1
           },
           {
-            "topic_id": 26,
-            "label": "securities / checks / overseas / users",
+            "topic_id": 2,
+            "label": "mrf / lu / thursday / acknowledged",
             "count": 1
           }
         ],
@@ -1040,35 +1057,35 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 33.7,
+        "net_sentiment_smoothed": 30.1,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T11:17:12.714287+08:00",
-        "bucket_end": "2026-12-24T13:00:04.142858+08:00",
-        "positive": 5,
-        "neutral": 4,
-        "negative": 2,
+        "bucket_start": "2026-12-24T03:49:33.145086+00:00",
+        "bucket_end": "2026-12-24T05:32:24.573657+00:00",
+        "positive": 6,
+        "neutral": 6,
+        "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 27.3,
-        "post_count": 11,
+        "net_sentiment": 38.5,
+        "post_count": 13,
         "engagement": 0,
         "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "nvidia / nvda / scandal / mrf",
-            "count": 3
-          },
           {
             "topic_id": 3,
             "label": "broadcom / samsung / packaging / mechanics",
             "count": 3
           },
           {
+            "topic_id": 25,
+            "label": "nvidia / boom / nvda / spacex",
+            "count": 2
+          },
+          {
             "topic_id": 11,
-            "label": "congress / export / cleared / trump",
+            "label": "congress / export / trump / biggest",
             "count": 1
           }
         ],
@@ -1088,173 +1105,127 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 21.6,
+        "net_sentiment_smoothed": 22.2,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-24T13:00:04.142858+08:00",
-        "bucket_end": "2026-12-24T14:42:55.571429+08:00",
-        "positive": 3,
+        "bucket_start": "2026-12-24T05:32:24.573657+00:00",
+        "bucket_end": "2026-12-24T07:15:16.002228+00:00",
+        "positive": 6,
         "neutral": 5,
-        "negative": 3,
+        "negative": 4,
         "positive_engagement": 0,
         "neutral_engagement": 0,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 11,
+        "net_sentiment": 13.3,
+        "post_count": 15,
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 24,
-            "label": "ukraine / satellite / spacex / export",
-            "count": 1
-          },
-          {
-            "topic_id": 10,
-            "label": "global / recession / arm / lex",
-            "count": 1
-          },
-          {
-            "topic_id": 19,
-            "label": "investors / trump / crypto / donald",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-            "url": "https://x.com/FT/status/2135979551016509692",
-            "interaction": 0
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Scottish salmon farms paid too little rent for the seabed, say experts",
-            "url": "https://x.com/FT/status/2135978037053173951",
-            "interaction": 0
-          }
-        ],
-        "net_sentiment_smoothed": 24.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-24T14:42:55.571429+08:00",
-        "bucket_end": "2026-12-24T16:25:47+08:00",
-        "positive": 5,
-        "neutral": 5,
-        "negative": 2,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 25.0,
-        "post_count": 12,
-        "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 3,
-            "label": "broadcom / samsung / packaging / mechanics",
-            "count": 1
-          },
-          {
-            "topic_id": 33,
+            "topic_id": 9,
             "label": "tesla / optimus / units / tsla",
-            "count": 1
+            "count": 2
           },
           {
-            "topic_id": 4,
-            "label": "lu / mrf / thursday / acknowledged",
+            "topic_id": 25,
+            "label": "nvidia / boom / nvda / spacex",
+            "count": 2
+          },
+          {
+            "topic_id": 30,
+            "label": "christmas / truce / ukraine / trump",
             "count": 1
           }
         ],
         "top_posts": [
-          {
-            "handle": "QQ_Timmy",
-            "platform": "X",
-            "text": "TheElec（디일렉）〈獨家：Broadcom 首度認可三星電機半導體玻璃基板的可靠性〉  1、首度通過大客戶評估 1）三星電機（Samsung Electro-Mechanics, 009150.KS）開發的半導體玻璃基板，已通過 Broadcom（ $AVGO）的初期可靠性評估，於 12 月 24 日獲得確認。 2）評估是在已封裝實際 AI Show more",
-            "url": "https://x.com/QQ_Timmy/status/2136008982976422296",
-            "interaction": 0
-          },
           {
             "handle": "QQ_Timmy",
             "platform": "X",
             "text": "〈Tesla Optimus 北美調研：2027 年量產節奏與生產瓶頸〉  1、量產進度 1）2027 年 Tesla（ $TSLA）Optimus 預計產量為 15 萬至 20 萬台。 2）若智慧化、生產節拍、AI5 晶片及提升良率等後續都達到設計目標，可上修到 25 萬至 30 萬台以上。  2、生產節奏 1）2026 年 12 月最後一週嘗試把週產能拉到 Show more",
             "url": "https://x.com/QQ_Timmy/status/2135990279610257764",
             "interaction": 0
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "The midwinter magic of a Christmas Eve supermoon — Opinion",
+            "url": "https://x.com/FT/status/2135993136291721442",
+            "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": 17.4,
+        "net_sentiment_smoothed": 23.0,
         "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-24T07:15:16.002228+00:00",
+        "bucket_end": "2026-12-24T08:58:07.430799+00:00",
+        "positive": 31,
+        "neutral": 24,
+        "negative": 23,
+        "positive_engagement": 1420,
+        "neutral_engagement": 4105,
+        "negative_engagement": 1602,
+        "net_sentiment": 10.3,
+        "post_count": 78,
+        "engagement": 7127,
+        "top_topics": [
+          {
+            "topic_id": 15,
+            "label": "輝達 / 晶片 / spacex",
+            "count": 4
+          },
+          {
+            "topic_id": 5,
+            "label": "半導體 / sk海力士",
+            "count": 3
+          },
+          {
+            "topic_id": 20,
+            "label": "台積電 / tsm",
+            "count": 3
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "川普改口，晶片都來自台灣！\n#川普改口稱晶片都來自台灣\n…… \n查看更多",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid0AzVGUG1LfCLiTDMeHHzjVapuTZhX8Qug3hV3dVUsnWP5nd2pb8mh33qD8PF63oodl?__cft__[0]=AZhksW9U50gmDs3Emw0fkrPMsB7ZRhkiqU8OYZApLEKgU8Ukn76y29L0VflYVoDstEWEl9NeJkrj1VJV5gaBSV7IokFWHpepVeWw2ctABKTIN5Vi4Pl2uBcX_bVbYQIR9_Ntid572mKFep4zA7acmqPVLjRZPR_pB_j0dS-NUomzoyqqzkKITJD164M",
+            "interaction": 2069
+          },
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "台灣進入大普發時代，普發現金的頻率愈來愈高，從2009年金融海嘯發放3,600元消費券，到2020年推出三倍券，中間相隔11年，但2021年再發五倍券、2023年普發6,000元、2025年普發1萬元，2027年又計畫以全民共享AI紅利為由普發1萬元。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid0wejXGNT3ZrtMiL3njtjVYhRBMEmG1Y4cx2YhoLJM1vCatx8KxUF7tjmf9CijErYvl?__cft__[0]=AZiBZa2ic9jcY7O8f5LQ5TiVtJ0yKkxdHqXZyLDHsjxmbkNl-BXTp5vXDOgVvzUJfBPHaEQXNmymoE4J8--pMtUxX0hBYiA5qf4IZdjfAEgLrRdDHFQQvzqgEcYn1p7l2PCtCNnxj5bEbfFUDbu1Iyi5N7VcTgT3pdeXpPyVAHS2A5EdMQ8DIbQHhD8",
+            "interaction": 1024
+          }
+        ],
+        "net_sentiment_smoothed": 20.7,
+        "is_anomaly": true
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 4,
-        "label": "lu / mrf / thursday / acknowledged",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          }
-        ]
-      },
-      {
         "topic_id": 2,
-        "label": "nvidia / nvda / scandal / mrf",
+        "label": "mrf / lu / thursday / acknowledged",
         "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
           {
             "net_sentiment": 100.0,
             "volume": 1
@@ -1264,43 +1235,11 @@
             "volume": 0
           },
           {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 66.7,
+            "net_sentiment": 33.3,
             "volume": 3
           },
           {
@@ -1310,11 +1249,27 @@
           {
             "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
           }
         ]
       },
       {
-        "topic_id": 6,
+        "topic_id": 14,
         "label": "hynix / sk / ltas / memory",
         "cells": [
           {
@@ -1335,10 +1290,6 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 1
           },
           {
@@ -1348,6 +1299,10 @@
           {
             "net_sentiment": 100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -1366,48 +1321,20 @@
             "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 21,
-        "label": "server / forecast / shipment / pcb",
+        "topic_id": 25,
+        "label": "nvidia / boom / nvda / spacex",
         "cells": [
           {
-            "net_sentiment": -66.7,
-            "volume": 3
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 100.0,
             "volume": 1
           },
@@ -1430,6 +1357,34 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": -50.0,
+            "volume": 2
           },
           {
             "net_sentiment": 0.0,
@@ -1438,7 +1393,7 @@
         ]
       },
       {
-        "topic_id": 10,
+        "topic_id": 23,
         "label": "global / recession / arm / lex",
         "cells": [
           {
@@ -1458,12 +1413,12 @@
             "volume": 2
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
+            "net_sentiment": 100.0,
+            "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 2
+            "net_sentiment": -100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -1500,11 +1455,15 @@
         ]
       },
       {
-        "topic_id": 11,
-        "label": "congress / export / cleared / trump",
+        "topic_id": 13,
+        "label": "hbm / dram / mm / 三星",
         "cells": [
           {
-            "net_sentiment": -100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
             "volume": 1
           },
           {
@@ -1512,28 +1471,8 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 50.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": -100.0,
+            "net_sentiment": 100.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -1556,6 +1495,84 @@
             "volume": 0
           },
           {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          }
+        ]
+      },
+      {
+        "topic_id": 7,
+        "label": "server / forecast / shipment / pcb",
+        "cells": [
+          {
+            "net_sentiment": -100.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
             "net_sentiment": 0.0,
             "volume": 0
           }
@@ -1564,82 +1581,91 @@
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "subhash-km-6b5443123",
-        "platform": "LinkedIn",
-        "top_topic_id": 11,
-        "top_topic_label": "congress / export / cleared / trump",
+        "handle": "tengyanAI",
+        "platform": "X",
+        "top_topic_id": 8,
+        "top_topic_label": "rack / nvidia / nvl / citi",
         "focus_share": 1.0,
-        "post_count": 3,
-        "unclustered_posts": 2
+        "post_count": 4,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "HyperTechInvest",
+        "platform": "X",
+        "top_topic_id": 0,
+        "top_topic_label": "其他（未分群，99 篇）",
+        "focus_share": 1.0,
+        "post_count": 1,
+        "unclustered_posts": 1
       },
       {
         "handle": "TrendForce.tw",
         "platform": "Facebook",
-        "top_topic_id": 9,
-        "top_topic_label": "nand / gb / spot / shortage",
-        "focus_share": 1.0,
-        "post_count": 3,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "ctee.fans",
-        "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，72 篇）",
+        "top_topic_label": "其他（未分群，99 篇）",
         "focus_share": 1.0,
-        "post_count": 16,
-        "unclustered_posts": 16
+        "post_count": 1,
+        "unclustered_posts": 1
       },
       {
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，72 篇）",
+        "top_topic_label": "其他（未分群，99 篇）",
         "focus_share": 1.0,
-        "post_count": 11,
-        "unclustered_posts": 11
+        "post_count": 19,
+        "unclustered_posts": 19
       },
       {
         "handle": "clubhousetechjob",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，72 篇）",
+        "top_topic_label": "其他（未分群，99 篇）",
         "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
+        "post_count": 5,
+        "unclustered_posts": 5
       },
       {
         "handle": "josepozophotonics",
         "platform": "LinkedIn",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，72 篇）",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "HyperTechInvest",
-        "platform": "X",
-        "top_topic_id": 38,
-        "top_topic_label": "amd / customers / providers / dram",
+        "top_topic_id": 4,
+        "top_topic_label": "asml / duv / optics / machine",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
       },
       {
+        "handle": "subhash-km-6b5443123",
+        "platform": "LinkedIn",
+        "top_topic_id": 11,
+        "top_topic_label": "congress / export / trump / biggest",
+        "focus_share": 0.5,
+        "post_count": 3,
+        "unclustered_posts": 1
+      },
+      {
         "handle": "dylan522p",
         "platform": "X",
-        "top_topic_id": 10,
+        "top_topic_id": 23,
         "top_topic_label": "global / recession / arm / lex",
         "focus_share": 0.5,
         "post_count": 2,
         "unclustered_posts": 0
       },
       {
-        "handle": "tphuang",
+        "handle": "jukan05",
         "platform": "X",
         "top_topic_id": 14,
-        "top_topic_label": "battery / phase / fabs / byd",
+        "top_topic_label": "hynix / sk / ltas / memory",
+        "focus_share": 0.4,
+        "post_count": 6,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "tphuang",
+        "platform": "X",
+        "top_topic_id": 29,
+        "top_topic_label": "phase / battery / byd / easier",
         "focus_share": 0.4,
         "post_count": 7,
         "unclustered_posts": 2
@@ -1648,79 +1674,70 @@
         "handle": "SemiAnalysis_",
         "platform": "X",
         "top_topic_id": 11,
-        "top_topic_label": "congress / export / cleared / trump",
+        "top_topic_label": "congress / export / trump / biggest",
         "focus_share": 0.333,
         "post_count": 5,
         "unclustered_posts": 2
       },
       {
-        "handle": "jukan05",
-        "platform": "X",
-        "top_topic_id": 11,
-        "top_topic_label": "congress / export / cleared / trump",
-        "focus_share": 0.333,
-        "post_count": 7,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "tengyanAI",
-        "platform": "X",
-        "top_topic_id": 18,
-        "top_topic_label": "rack / nvidia / nvl / citi",
-        "focus_share": 0.333,
-        "post_count": 4,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "dnystedt",
-        "platform": "X",
-        "top_topic_id": 8,
-        "top_topic_label": "nt / server / nvidia / aspeed",
-        "focus_share": 0.3,
-        "post_count": 10,
-        "unclustered_posts": 0
-      },
-      {
         "handle": "statementdog",
         "platform": "X",
-        "top_topic_id": 21,
+        "top_topic_id": 7,
         "top_topic_label": "server / forecast / shipment / pcb",
         "focus_share": 0.3,
         "post_count": 10,
         "unclustered_posts": 0
       },
       {
-        "handle": "FT",
+        "handle": "dnystedt",
         "platform": "X",
-        "top_topic_id": 4,
-        "top_topic_label": "lu / mrf / thursday / acknowledged",
-        "focus_share": 0.205,
-        "post_count": 54,
-        "unclustered_posts": 15
+        "top_topic_id": 25,
+        "top_topic_label": "nvidia / boom / nvda / spacex",
+        "focus_share": 0.286,
+        "post_count": 7,
+        "unclustered_posts": 0
       },
       {
         "handle": "technewsinside",
         "platform": "Facebook",
-        "top_topic_id": 17,
-        "top_topic_label": "gelsinger / duv / 英特爾",
-        "focus_share": 0.2,
-        "post_count": 24,
-        "unclustered_posts": 9
+        "top_topic_id": 15,
+        "top_topic_label": "輝達 / 晶片 / spacex",
+        "focus_share": 0.267,
+        "post_count": 39,
+        "unclustered_posts": 24
+      },
+      {
+        "handle": "ctee.fans",
+        "platform": "Facebook",
+        "top_topic_id": 28,
+        "top_topic_label": "重要日子先記下來 / 普發一萬元確切時程出爐 / 依身分證尾數分流 / 全民網站預登記",
+        "focus_share": 0.222,
+        "post_count": 25,
+        "unclustered_posts": 16
       },
       {
         "handle": "QQ_Timmy",
         "platform": "X",
         "top_topic_id": 3,
         "top_topic_label": "broadcom / samsung / packaging / mechanics",
-        "focus_share": 0.182,
+        "focus_share": 0.2,
         "post_count": 19,
-        "unclustered_posts": 8
+        "unclustered_posts": 9
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": 2,
+        "top_topic_label": "mrf / lu / thursday / acknowledged",
+        "focus_share": 0.19,
+        "post_count": 54,
+        "unclustered_posts": 12
       },
       {
         "handle": "TrendForce",
         "platform": "X",
         "top_topic_id": 11,
-        "top_topic_label": "congress / export / cleared / trump",
+        "top_topic_label": "congress / export / trump / biggest",
         "focus_share": 0.167,
         "post_count": 6,
         "unclustered_posts": 0
@@ -1728,139 +1745,179 @@
       {
         "handle": "pequityresearch",
         "platform": "X",
-        "top_topic_id": 20,
+        "top_topic_id": 17,
         "top_topic_label": "ceo / usage / sees / investors",
-        "focus_share": 0.095,
+        "focus_share": 0.105,
         "post_count": 22,
-        "unclustered_posts": 1
+        "unclustered_posts": 3
       }
     ],
     "top_engagement_ranking": [
       {
+        "topic_id": 20,
+        "label": "台積電 / tsm",
+        "total_engagement": 69,
+        "post_count": 3,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 62,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 35,
+        "label": "掌握接近 / 這些晶片都產自台灣 / 的市場 / 他公開盛讚台積電董事長魏哲家",
+        "total_engagement": 66,
+        "post_count": 2,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 66,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 15,
+        "label": "輝達 / 晶片 / spacex",
+        "total_engagement": 36,
+        "post_count": 4,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 36,
+        "is_catchall": false
+      },
+      {
         "topic_id": 12,
-        "label": "台積電",
-        "total_engagement": 200,
+        "label": "台股",
+        "total_engagement": 26,
         "post_count": 2,
-        "top_account": "technewsinside",
+        "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 200,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 17,
-        "label": "gelsinger / duv / 英特爾",
-        "total_engagement": 40,
-        "post_count": 3,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 40,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 16,
-        "label": "輝達 / anthropic",
-        "total_engagement": 30,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 30,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 28,
-        "label": "英特爾 / amd",
-        "total_engagement": 27,
-        "post_count": 2,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 27,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 9,
-        "label": "nand / gb / spot / shortage",
-        "total_engagement": 21,
-        "post_count": 3,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 17,
+        "top_account_engagement": 20,
         "is_catchall": false
       },
       {
         "topic_id": 5,
-        "label": "spacex / citi / replaces / percentage",
-        "total_engagement": 13,
+        "label": "半導體 / sk海力士",
+        "total_engagement": 23,
         "post_count": 3,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 18,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 28,
+        "label": "重要日子先記下來 / 普發一萬元確切時程出爐 / 依身分證尾數分流 / 全民網站預登記",
+        "total_engagement": 19,
+        "post_count": 2,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 19,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "asml / duv / optics / machine",
+        "total_engagement": 17,
+        "post_count": 3,
+        "top_account": "josepozophotonics",
+        "top_account_platform": "LinkedIn",
+        "top_account_engagement": 10,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 34,
+        "label": "nvidia / server / investigation / southeast",
+        "total_engagement": 16,
+        "post_count": 3,
+        "top_account": "subhash-km-6b5443123",
+        "top_account_platform": "LinkedIn",
+        "top_account_engagement": 16,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 37,
+        "label": "網路攻擊 / 警告 / 截至",
+        "total_engagement": 13,
+        "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 13,
         "is_catchall": false
       },
       {
-        "topic_id": 13,
-        "label": "hbm / mm / tgv / server",
-        "total_engagement": 10,
-        "post_count": 4,
+        "topic_id": 38,
+        "label": "豐田 / 日產",
+        "total_engagement": 12,
+        "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 10,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 29,
-        "label": "ic / notes / capacity / targets",
-        "total_engagement": 8,
-        "post_count": 3,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 8,
+        "top_account_engagement": 12,
         "is_catchall": false
       },
       {
         "topic_id": 11,
-        "label": "congress / export / cleared / trump",
+        "label": "congress / export / trump / biggest",
         "total_engagement": 6,
-        "post_count": 5,
+        "post_count": 4,
         "top_account": "subhash-km-6b5443123",
         "top_account_platform": "LinkedIn",
         "top_account_engagement": 6,
         "is_catchall": false
       },
       {
-        "topic_id": 7,
-        "label": "asic / units / growing / custom",
+        "topic_id": 13,
+        "label": "hbm / dram / mm / 三星",
         "total_engagement": 6,
-        "post_count": 3,
+        "post_count": 6,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 6,
         "is_catchall": false
       },
       {
-        "topic_id": 30,
-        "label": "tgv / foundry / mass / nvidia",
-        "total_engagement": 3,
-        "post_count": 2,
+        "topic_id": 19,
+        "label": "dollars / openai / cash / venture",
+        "total_engagement": 4,
+        "post_count": 5,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 3,
+        "top_account_engagement": 4,
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "nvidia / nvda / scandal / mrf",
+        "topic_id": 25,
+        "label": "nvidia / boom / nvda / spacex",
         "total_engagement": 0,
-        "post_count": 7,
+        "post_count": 6,
         "top_account": "TrendForce",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 21,
+        "topic_id": 36,
+        "label": "notes / capacity / targets / sell",
+        "total_engagement": 0,
+        "post_count": 2,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
         "label": "server / forecast / shipment / pcb",
         "total_engagement": 0,
-        "post_count": 6,
+        "post_count": 5,
+        "top_account": "TrendForce",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 18,
+        "label": "foundry / tgv / mass / talks",
+        "total_engagement": 0,
+        "post_count": 3,
         "top_account": "TrendForce",
         "top_account_platform": "X",
         "top_account_engagement": 0,
@@ -1877,7 +1934,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 10,
+        "topic_id": 23,
         "label": "global / recession / arm / lex",
         "total_engagement": 0,
         "post_count": 6,
@@ -1887,17 +1944,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 37,
-        "label": "dollars / cash / venture / invested",
-        "total_engagement": 0,
-        "post_count": 4,
-        "top_account": "dylan522p",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 20,
+        "topic_id": 17,
         "label": "ceo / usage / sees / investors",
         "total_engagement": 0,
         "post_count": 3,
@@ -1907,27 +1954,27 @@
         "is_catchall": false
       },
       {
-        "topic_id": 23,
-        "label": "robot / tech / construction / projects",
+        "topic_id": 6,
+        "label": "morgan / projects / puts / tsmc",
         "total_engagement": 0,
-        "post_count": 3,
+        "post_count": 4,
         "top_account": "SemiAnalysis_",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 32,
-        "label": "samsung / operating / profit / forecast",
+        "topic_id": 31,
+        "label": "electronics / samsung / operating / profit",
         "total_engagement": 0,
-        "post_count": 2,
+        "post_count": 3,
         "top_account": "jukan05",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 6,
+        "topic_id": 14,
         "label": "hynix / sk / ltas / memory",
         "total_engagement": 0,
         "post_count": 7,
@@ -1937,7 +1984,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 33,
+        "topic_id": 9,
         "label": "tesla / optimus / units / tsla",
         "total_engagement": 0,
         "post_count": 3,
@@ -1947,38 +1994,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 26,
-        "label": "securities / checks / overseas / users",
-        "total_engagement": 0,
-        "post_count": 2,
-        "top_account": "QQ_Timmy",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 25,
-        "label": "foundry / talks / passed / shipments",
-        "total_engagement": 0,
-        "post_count": 2,
-        "top_account": "QQ_Timmy",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 36,
-        "label": "tsmc / morgan / arizona / accounts",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "QQ_Timmy",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 14,
-        "label": "battery / phase / fabs / byd",
+        "topic_id": 29,
+        "label": "phase / battery / byd / easier",
         "total_engagement": 0,
         "post_count": 3,
         "top_account": "tphuang",
@@ -1987,8 +2004,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 34,
-        "label": "cyber / attacks / tools / math",
+        "topic_id": 27,
+        "label": "cyber / attacks / math / tools",
         "total_engagement": 0,
         "post_count": 3,
         "top_account": "tphuang",
@@ -1997,7 +2014,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 18,
+        "topic_id": 8,
         "label": "rack / nvidia / nvl / citi",
         "total_engagement": 0,
         "post_count": 4,
@@ -2007,18 +2024,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 38,
-        "label": "amd / customers / providers / dram",
-        "total_engagement": 0,
-        "post_count": 4,
-        "top_account": "tengyanAI",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 4,
-        "label": "lu / mrf / thursday / acknowledged",
+        "topic_id": 2,
+        "label": "mrf / lu / thursday / acknowledged",
         "total_engagement": 0,
         "post_count": 8,
         "top_account": "FT",
@@ -2027,18 +2034,18 @@
         "is_catchall": false
       },
       {
-        "topic_id": 19,
-        "label": "investors / trump / crypto / donald",
+        "topic_id": 21,
+        "label": "investors / trump / crypto / backed",
         "total_engagement": 0,
-        "post_count": 5,
+        "post_count": 4,
         "top_account": "FT",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 31,
-        "label": "brands / imperial",
+        "topic_id": 26,
+        "label": "imperial / brands",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "FT",
@@ -2047,7 +2054,7 @@
         "is_catchall": false
       },
       {
-        "topic_id": 39,
+        "topic_id": 30,
         "label": "christmas / truce / ukraine / trump",
         "total_engagement": 0,
         "post_count": 2,
@@ -2057,18 +2064,8 @@
         "is_catchall": false
       },
       {
-        "topic_id": 24,
-        "label": "ukraine / satellite / spacex / export",
-        "total_engagement": 0,
-        "post_count": 3,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
         "topic_id": 22,
-        "label": "reset / eu / ban / ties",
+        "label": "britain / haigh / louise / powerful",
         "total_engagement": 0,
         "post_count": 3,
         "top_account": "FT",
@@ -2077,10 +2074,20 @@
         "is_catchall": false
       },
       {
-        "topic_id": 27,
-        "label": "aston / villa / holding / rise",
+        "topic_id": 16,
+        "label": "eu / reset / ties",
         "total_engagement": 0,
-        "post_count": 2,
+        "post_count": 3,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 10,
+        "label": "spacex / satellite / ukraine / keeping",
+        "total_engagement": 0,
+        "post_count": 4,
         "top_account": "FT",
         "top_account_platform": "X",
         "top_account_engagement": 0,
@@ -2088,7 +2095,17 @@
       },
       {
         "topic_id": 1,
-        "label": "britain / haigh / louise / powerful",
+        "label": "nvidia / boss / pwc / jensen",
+        "total_engagement": 0,
+        "post_count": 3,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 24,
+        "label": "villa / holding / aston / rise",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "FT",
@@ -2097,28 +2114,28 @@
         "is_catchall": false
       },
       {
-        "topic_id": 8,
-        "label": "nt / server / nvidia / aspeed",
+        "topic_id": 33,
+        "label": "markets / banks / prices / forecast",
         "total_engagement": 0,
-        "post_count": 4,
-        "top_account": "statementdog",
+        "post_count": 3,
+        "top_account": "FT",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 35,
-        "label": "expert / precision / orders / initial",
+        "topic_id": 39,
+        "label": "revenue / aspeed / server / nvidia",
         "total_engagement": 0,
-        "post_count": 2,
-        "top_account": "pequityresearch",
+        "post_count": 3,
+        "top_account": "dnystedt",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 15,
-        "label": "revenue / barclays / percentage / math",
+        "topic_id": 32,
+        "label": "expert / orders / precision / initial",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "pequityresearch",
@@ -2128,12 +2145,12 @@
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，72 篇）",
-        "total_engagement": 4668,
-        "post_count": 72,
+        "label": "其他（未分群，99 篇）",
+        "total_engagement": 12471,
+        "post_count": 99,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 3407,
+        "top_account_engagement": 5246,
         "is_catchall": true
       }
     ],
@@ -2146,10 +2163,10 @@
           "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 95,
-          "likes": 4995,
-          "engagement": 4995,
-          "avg_engagement": 52.6
+          "post_count": 125,
+          "likes": 12747,
+          "engagement": 12747,
+          "avg_engagement": 102.0
         },
         "evening": {
           "post_count": 48,
