@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-25T04:40:08.035027+00:00",
+  "generated_at": "2026-12-25T07:50:16.929412+00:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2026-12-25T00:40:08.035027+00:00",
-    "end_utc": "2026-12-25T04:40:08.035027+00:00",
-    "start_tw": "Dec 25, 08:40",
-    "end_tw": "Dec 25, 12:40"
+    "start_utc": "2026-12-25T03:50:16.929412+00:00",
+    "end_utc": "2026-12-25T07:50:16.929412+00:00",
+    "start_tw": "Dec 25, 11:50",
+    "end_tw": "Dec 25, 15:50"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 53,
+      "total_posts": 75,
       "sentiment_counts": {
-        "neutral": 22,
-        "positive": 17,
-        "negative": 14
+        "negative": 19,
+        "neutral": 32,
+        "positive": 24
       },
       "sentiment_share": {
-        "neutral": 0.415,
-        "positive": 0.321,
-        "negative": 0.264
+        "negative": 0.253,
+        "neutral": 0.427,
+        "positive": 0.32
       },
       "top_terms": [
         "查看",
@@ -28,17 +28,105 @@
         "查看更",
         "看更多",
         "台股",
-        "加碼",
+        "出口",
         "法案",
-        "外資",
-        "統計"
+        "川普",
+        "晶片"
       ]
     },
     "temperature_bar": [
       {
         "topic_id": 1,
-        "label": "日大漲",
+        "label": "台股",
         "heat": 90.0,
+        "volume": 6,
+        "engagement": 57,
+        "entities": [
+          "中美貿易戰",
+          "台積電",
+          "台美",
+          "華南",
+          "中信"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 5,
+        "label": "asml",
+        "heat": 50.0,
+        "volume": 2,
+        "engagement": 96,
+        "entities": [
+          "東京",
+          "中國",
+          "美參眾",
+          "川普",
+          "荷蘭"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "nasa",
+        "heat": 24.9,
+        "volume": 2,
+        "engagement": 70,
+        "entities": [
+          "美國空軍國家",
+          "登月",
+          "商業登陸器",
+          "阿波羅",
+          "張力"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 2,
+        "label": "輝達",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 19,
+        "entities": [
+          "輝達",
+          "伺服器",
+          "中國",
+          "黃仁勳"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 7,
+        "label": "國安基金",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 25,
+        "entities": [
+          "國安",
+          "深圳",
+          "新加坡",
+          "香港",
+          "修正"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 6,
+        "label": "金管會",
+        "heat": 10.0,
+        "volume": 2,
+        "engagement": 13,
+        "entities": [
+          "彭金隆",
+          "張嘉",
+          "台灣",
+          "大語"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
+        "label": "日大漲",
+        "heat": 10.0,
         "volume": 2,
         "engagement": 51,
         "entities": [
@@ -49,55 +137,17 @@
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "台股",
-        "heat": 55.0,
-        "volume": 2,
-        "engagement": 44,
-        "entities": [
-          "國泰"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 2,
-        "label": "截至",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 35,
-        "entities": [
-          "國安",
-          "深圳",
-          "新加坡",
-          "香港"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 3,
-        "label": "逆風 / 董事長 / 葉培城 / 技嘉",
-        "heat": 10.0,
-        "volume": 2,
-        "engagement": 35,
-        "entities": [
-          "葉培城",
-          "伺服器",
-          "東南亞"
-        ],
-        "is_catchall": false
-      },
-      {
         "topic_id": 0,
-        "label": "其他（未分群，45 篇）",
+        "label": "其他（未分群，57 篇）",
         "heat": 10.0,
-        "volume": 45,
-        "engagement": 6223,
+        "volume": 57,
+        "engagement": 11024,
         "entities": [
-          "台積電",
           "台灣",
+          "台積電",
+          "川普",
           "國安",
-          "歐洲",
-          "紐約"
+          "中國"
         ],
         "is_catchall": true
       }
@@ -105,46 +155,50 @@
     "named_entities": [
       {
         "entity": "國安",
+        "count": 7
+      },
+      {
+        "entity": "台灣",
+        "count": 6
+      },
+      {
+        "entity": "川普",
         "count": 6
       },
       {
         "entity": "台積電",
-        "count": 4
-      },
-      {
-        "entity": "台灣",
-        "count": 4
-      },
-      {
-        "entity": "歐洲",
-        "count": 3
-      },
-      {
-        "entity": "紐約",
-        "count": 2
+        "count": 6
       },
       {
         "entity": "輝達",
+        "count": 5
+      },
+      {
+        "entity": "中國",
+        "count": 5
+      },
+      {
+        "entity": "黃仁勳",
+        "count": 4
+      },
+      {
+        "entity": "日本",
+        "count": 3
+      },
+      {
+        "entity": "光寶科",
+        "count": 3
+      },
+      {
+        "entity": "美國",
         "count": 2
       },
       {
-        "entity": "葉培城",
+        "entity": "三星",
         "count": 2
       },
       {
-        "entity": "伺服器",
-        "count": 2
-      },
-      {
-        "entity": "東南亞",
-        "count": 2
-      },
-      {
-        "entity": "美中",
-        "count": 2
-      },
-      {
-        "entity": "美國國會",
+        "entity": "東京",
         "count": 2
       },
       {
@@ -158,16 +212,12 @@
       {
         "entity": "衛福部",
         "count": 2
-      },
-      {
-        "entity": "中國",
-        "count": 2
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-25T00:40:08.035021+00:00",
-        "bucket_end": "2026-12-25T00:57:16.606450+00:00",
+        "bucket_start": "2026-12-25T03:50:16.929406+00:00",
+        "bucket_end": "2026-12-25T04:07:25.500835+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -179,245 +229,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 16.7,
+        "net_sentiment_smoothed": -1.1,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-25T00:57:16.606450+00:00",
-        "bucket_end": "2026-12-25T01:14:25.177879+00:00",
-        "positive": 1,
-        "neutral": 1,
-        "negative": 0,
-        "positive_engagement": 1,
-        "neutral_engagement": 2,
-        "negative_engagement": 0,
-        "net_sentiment": 50.0,
-        "post_count": 2,
-        "engagement": 3,
-        "top_topics": [],
-        "top_posts": [
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "⚠️ China risks are mounting for memory giants. With U.S. chip export bills awaiting Trump’s signature and Chinese CSPs reportedly seeking to scale back memory commitments, how exposed are Samsung, SK ",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7542031486233804800/",
-            "interaction": 2
-          },
-          {
-            "handle": "TrendForce",
-            "platform": "LinkedIn",
-            "text": "🚀 Can China’s AI models give its domestic EDA industry an edge? MiniMax is joining forces with four local players—Empyrean, Primarius, Giga Design, and Xpeedic—to bring AI agents into chip design, spa",
-            "url": "https://www.linkedin.com/feed/update/urn:li:share:7542032724161802240/",
-            "interaction": 1
-          }
-        ],
-        "net_sentiment_smoothed": 12.5,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T01:14:25.177879+00:00",
-        "bucket_end": "2026-12-25T01:31:33.749308+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 10.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T01:31:33.749308+00:00",
-        "bucket_end": "2026-12-25T01:48:42.320737+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 10.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T01:48:42.320737+00:00",
-        "bucket_end": "2026-12-25T02:05:50.892166+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T02:05:50.892166+00:00",
-        "bucket_end": "2026-12-25T02:22:59.463595+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T02:22:59.463595+00:00",
-        "bucket_end": "2026-12-25T02:40:08.035024+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T02:40:08.035024+00:00",
-        "bucket_end": "2026-12-25T02:57:16.606453+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 3.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T02:57:16.606453+00:00",
-        "bucket_end": "2026-12-25T03:14:25.177882+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 3.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T03:14:25.177882+00:00",
-        "bucket_end": "2026-12-25T03:31:33.749311+00:00",
-        "positive": 9,
-        "neutral": 5,
-        "negative": 6,
-        "positive_engagement": 535,
-        "neutral_engagement": 279,
-        "negative_engagement": 143,
-        "net_sentiment": 15.0,
-        "post_count": 20,
-        "engagement": 957,
-        "top_topics": [
-          {
-            "topic_id": 3,
-            "label": "逆風 / 董事長 / 葉培城 / 技嘉",
-            "count": 2
-          },
-          {
-            "topic_id": 2,
-            "label": "截至",
-            "count": 1
-          },
-          {
-            "topic_id": 4,
-            "label": "台股",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "technewsinside",
-            "platform": "Facebook",
-            "text": "400 台機器人為什麼一起洗碗？\n美國公司 Figure AI 公開大型基地，訓練「共享大腦」！",
-            "url": "https://www.facebook.com/reel/1132906686439648/?__cft__[0]=AZjDS4_NZoly_V8C8c0Gq-Jb8a_JRYMNRr6gXQUP7KT0e9muRmsvJ0BVyLHw2Y_QoOX7o3-F04eO-07OjAu58AbqFcnOQsns97-KcNlGrr6Zk7q1Fgare0N2zL_HmBLoIRatSWt8GVpO8_w4YFG491hwrkIv9sW3hHWTN2-jzgCKWcfMQpxTL8laYFSzUPDAVIE7UAA",
-            "interaction": 380
-          },
-          {
-            "handle": "technewsinside",
-            "platform": "Facebook",
-            "text": "女股神出手，台積電再獲加碼！\n#女股神伍德加碼台積電\n……\n \n查看更多",
-            "url": "https://www.facebook.com/technewsinside/posts/pfbid0318Z3DgJPmDUAnyC5if7PCAeuhuDWagW3TVAnzmptFazmNxk74fExyv1Pd5mVNXJtl?comment_id=1147147238344599",
-            "interaction": 220
-          }
-        ],
-        "net_sentiment_smoothed": 3.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T03:31:33.749311+00:00",
-        "bucket_end": "2026-12-25T03:48:42.320740+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 3.0,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T03:48:42.320740+00:00",
-        "bucket_end": "2026-12-25T04:05:50.892169+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 2.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-25T04:05:50.892169+00:00",
-        "bucket_end": "2026-12-25T04:22:59.463598+00:00",
+        "bucket_start": "2026-12-25T04:07:25.500835+00:00",
+        "bucket_end": "2026-12-25T04:24:34.072264+00:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -433,31 +250,31 @@
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-25T04:22:59.463598+00:00",
-        "bucket_end": "2026-12-25T04:40:08.035027+00:00",
+        "bucket_start": "2026-12-25T04:24:34.072264+00:00",
+        "bucket_end": "2026-12-25T04:41:42.643693+00:00",
         "positive": 7,
-        "neutral": 15,
+        "neutral": 16,
         "negative": 8,
         "positive_engagement": 3316,
-        "neutral_engagement": 558,
+        "neutral_engagement": 1002,
         "negative_engagement": 1110,
-        "net_sentiment": -3.3,
-        "post_count": 30,
-        "engagement": 4984,
+        "net_sentiment": -3.2,
+        "post_count": 31,
+        "engagement": 5428,
         "top_topics": [
           {
-            "topic_id": 1,
+            "topic_id": 3,
             "label": "日大漲",
             "count": 2
           },
           {
-            "topic_id": 2,
-            "label": "截至",
+            "topic_id": 7,
+            "label": "國安基金",
             "count": 1
           },
           {
-            "topic_id": 4,
-            "label": "台股",
+            "topic_id": 6,
+            "label": "金管會",
             "count": 1
           }
         ],
@@ -477,75 +294,270 @@
             "interaction": 1069
           }
         ],
-        "net_sentiment_smoothed": -1.1,
+        "net_sentiment_smoothed": -0.6,
         "is_anomaly": true
+      },
+      {
+        "bucket_start": "2026-12-25T04:41:42.643693+00:00",
+        "bucket_end": "2026-12-25T04:58:51.215122+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -0.6,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T04:58:51.215122+00:00",
+        "bucket_end": "2026-12-25T05:15:59.786551+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T05:15:59.786551+00:00",
+        "bucket_end": "2026-12-25T05:33:08.357980+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T05:33:08.357980+00:00",
+        "bucket_end": "2026-12-25T05:50:16.929409+00:00",
+        "positive": 6,
+        "neutral": 11,
+        "negative": 5,
+        "positive_engagement": 191,
+        "neutral_engagement": 4614,
+        "negative_engagement": 87,
+        "net_sentiment": 4.5,
+        "post_count": 22,
+        "engagement": 4892,
+        "top_topics": [
+          {
+            "topic_id": 2,
+            "label": "輝達",
+            "count": 2
+          },
+          {
+            "topic_id": 4,
+            "label": "nasa",
+            "count": 2
+          },
+          {
+            "topic_id": 5,
+            "label": "asml",
+            "count": 2
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "老黃回任後首訪！\n#黃仁勳百分百回歸\n…… \n查看更多",
+            "url": "https://www.facebook.com/reel/1175696202110419/?__cft__[0]=AZib0DU-que-Pyni-hRt1T3ciLFMjfNXjfcRErEy965ByNhvTM1wn48fjU0GlYUxp47nxMJB2jXddaaX-msXF2xDfr_DgxJ9iKNbYUO36NMNruRcIktl3rE8OeTEzj6dsLdiBsFSp9vj2fnCSzm3__NP4d9junLQNlZtXdjN5IRZSODdPNfzAhju1-ezapZQjBIng8g",
+            "interaction": 3222
+          },
+          {
+            "handle": "technewsinside",
+            "platform": "Facebook",
+            "text": "交通部終於放行，特斯拉台灣路測月底上線！\n#特斯拉FSD改名TAD\n…… \n查看更多",
+            "url": "https://www.facebook.com/technewsinside/posts/pfbid02geDgtvCRwaMeyPZ7PReWuRsn7VvPjt5UWhjZ2RUDiCe2g7kBk5FMEPESdqQCKYuYl?__cft__[0]=AZj7WdmL6sRSwUHWKdyvzWPyuZaqhmIQqjO7JKvm3jtKgx--BzAdkZYdDHCxn8d2PdZKFYF1YXzlJBnmJpExOhVwKwZGE4HoQtkrYCMxDPB3U4TBD5tMMkgmbmLxRNClYmM8v0hqeUIKFKj9oowQThuI8tWq7yLPCs0MmzRZ71VcrGgnktkQgHjg-3g",
+            "interaction": 769
+          }
+        ],
+        "net_sentiment_smoothed": 0.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T05:50:16.929409+00:00",
+        "bucket_end": "2026-12-25T06:07:25.500838+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 4.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T06:07:25.500838+00:00",
+        "bucket_end": "2026-12-25T06:24:34.072267+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 4.9,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T06:24:34.072267+00:00",
+        "bucket_end": "2026-12-25T06:41:42.643696+00:00",
+        "positive": 10,
+        "neutral": 4,
+        "negative": 6,
+        "positive_engagement": 87,
+        "neutral_engagement": 23,
+        "negative_engagement": 158,
+        "net_sentiment": 20.0,
+        "post_count": 20,
+        "engagement": 268,
+        "top_topics": [
+          {
+            "topic_id": 1,
+            "label": "台股",
+            "count": 5
+          },
+          {
+            "topic_id": 7,
+            "label": "國安基金",
+            "count": 1
+          },
+          {
+            "topic_id": 6,
+            "label": "金管會",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "ctee.fans",
+            "platform": "Facebook",
+            "text": "AI供應鏈再現警訊！美銀最新報告點出，AI基礎建設需求浮現疑慮、同業擴產加劇競爭，以及載板定價壓力升溫，恐成2027年ABF、CCL產業三大挑戰。美銀同步下修台燿（6274）、景碩（3189）及南電（8046）獲利預估與目標價，其中景碩目標價降幅達2成。…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid02WJz1Ssy3ycLz6CztFVjNVfQRXNkCKoQEVDBf8WpWoRdSDNsnfhmVp4X5pyGge8wcl?__cft__[0]=AZjRrMDsTvakwZq4t6Q08lmhj-eHIDGAj5QlwLjrQZ4SBWWnW4z1vaZIJBiHOKP2FUOLSvBuzPUUlRJvDdL88px5wvPuzS4gpi1EHPV8Cu2gZbmU-yucP49yMKzG7ePxbCAuFt3yJzo28mGM_431Dhsylqf8EX26ZDqoZW9ti95kx2LFynJutJzjlxM",
+            "interaction": 135
+          },
+          {
+            "handle": "ctee.fans",
+            "platform": "Facebook",
+            "text": "台北市新屋全面進入「百萬單價時代」！根據統計，2026年台北市12個行政區新案平均成交單價全數突破百萬元。…… \n查看更多",
+            "url": "https://www.facebook.com/ctee.fans/posts/pfbid0ohKav6hFD3voCAjJiTvFHe3wiArBVKWCqegtT7ZN2VHtQGDNgbzEeG5NKJGJFBNzl?__cft__[0]=AZiN9qETXQKmmTHaowfidvraM8uQ9cwhKM_-GAuxSA8XdGwAt7NWsKLU9P6bQdHNt04E--4WuKH7Os-mtgl_ot1iCJHdNTyaHYThHEdsHFpZDDZbdE241qUKqihGlOLH_PWFIRGbwtGIddV0tgO06Wlw1gXj9Oy4lRedc-_uzoLnrHFi_95OyU0bVSE",
+            "interaction": 20
+          }
+        ],
+        "net_sentiment_smoothed": 4.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T06:41:42.643696+00:00",
+        "bucket_end": "2026-12-25T06:58:51.215125+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 4.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T06:58:51.215125+00:00",
+        "bucket_end": "2026-12-25T07:15:59.786554+00:00",
+        "positive": 0,
+        "neutral": 1,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 686,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 1,
+        "engagement": 686,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "yutinghaosfinance",
+            "platform": "Facebook",
+            "text": "早知如此何必當初，隨著韓國單一股票槓桿ETF交易量暴跌95%，韓國金管當局後悔開放，研議加速下市。…… \n查看更多",
+            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid034aWxZzrqSuCuXZUUbN5uzXtf1xRvD8NUYB9GB6V7YWdzqCQdxF71BenCDRVaJREnl?__cft__[0]=AZhJdXaTNa_fHteK11WJ28TSELKoMxO7Nd9xLQHVoZGxQB8WPnKOJIfaZv7X0gSws-yxVyuxgvGW8o7MfhIMAL5G3RdsOV4EHIcEoj7rL0qGoUuEOJFxfQ5m8gRgsm_kjonvkGXm2TU_lS8ECatNXsIUXQOw8dGUnXrGxelXbomoqQHQlfO2Au4JPWw",
+            "interaction": 686
+          }
+        ],
+        "net_sentiment_smoothed": 4.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T07:15:59.786554+00:00",
+        "bucket_end": "2026-12-25T07:33:08.357983+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-25T07:33:08.357983+00:00",
+        "bucket_end": "2026-12-25T07:50:16.929412+00:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": 0.0,
+        "is_anomaly": false
       }
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 2,
-        "label": "截至",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          }
-        ]
-      },
-      {
-        "topic_id": 4,
+        "topic_id": 1,
         "label": "台股",
         "cells": [
           {
@@ -557,36 +569,70 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
+            "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 5
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "輝達",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -602,26 +648,42 @@
           },
           {
             "net_sentiment": -100.0,
-            "volume": 1
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 3,
-        "label": "逆風 / 董事長 / 葉培城 / 技嘉",
+        "topic_id": 4,
+        "label": "nasa",
         "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -665,12 +727,24 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       },
       {
-        "topic_id": 1,
-        "label": "日大漲",
+        "topic_id": 5,
+        "label": "asml",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -697,36 +771,160 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
+            "net_sentiment": 100.0,
             "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 7,
+        "label": "國安基金",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": 6,
+        "label": "金管會",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           }
         ]
       }
@@ -736,51 +934,72 @@
         "handle": "yutinghaosfinance",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，45 篇）",
+        "top_topic_label": "其他（未分群，57 篇）",
         "focus_share": 1.0,
-        "post_count": 7,
-        "unclustered_posts": 7
+        "post_count": 8,
+        "unclustered_posts": 8
       },
       {
         "handle": "clubhousetechjob",
         "platform": "Facebook",
         "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，45 篇）",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "TrendForce",
-        "platform": "LinkedIn",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，45 篇）",
+        "top_topic_label": "其他（未分群，57 篇）",
         "focus_share": 1.0,
         "post_count": 2,
         "unclustered_posts": 2
       },
       {
-        "handle": "technewsinside",
-        "platform": "Facebook",
-        "top_topic_id": 3,
-        "top_topic_label": "逆風 / 董事長 / 葉培城 / 技嘉",
-        "focus_share": 0.5,
-        "post_count": 20,
-        "unclustered_posts": 16
-      },
-      {
         "handle": "ctee.fans",
         "platform": "Facebook",
         "top_topic_id": 1,
-        "top_topic_label": "日大漲",
+        "top_topic_label": "台股",
         "focus_share": 0.5,
-        "post_count": 23,
-        "unclustered_posts": 19
+        "post_count": 43,
+        "unclustered_posts": 31
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": 2,
+        "top_topic_label": "輝達",
+        "focus_share": 0.333,
+        "post_count": 22,
+        "unclustered_posts": 16
       }
     ],
     "top_engagement_ranking": [
       {
+        "topic_id": 5,
+        "label": "asml",
+        "total_engagement": 96,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 96,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 4,
+        "label": "nasa",
+        "total_engagement": 70,
+        "post_count": 2,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 70,
+        "is_catchall": false
+      },
+      {
         "topic_id": 1,
+        "label": "台股",
+        "total_engagement": 57,
+        "post_count": 6,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 57,
+        "is_catchall": false
+      },
+      {
+        "topic_id": 3,
         "label": "日大漲",
         "total_engagement": 51,
         "post_count": 2,
@@ -790,19 +1009,19 @@
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "台股",
-        "total_engagement": 44,
+        "topic_id": 7,
+        "label": "國安基金",
+        "total_engagement": 25,
         "post_count": 2,
         "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 27,
+        "top_account_engagement": 25,
         "is_catchall": false
       },
       {
         "topic_id": 2,
-        "label": "截至",
-        "total_engagement": 35,
+        "label": "輝達",
+        "total_engagement": 19,
         "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
@@ -810,39 +1029,39 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "逆風 / 董事長 / 葉培城 / 技嘉",
-        "total_engagement": 35,
+        "topic_id": 6,
+        "label": "金管會",
+        "total_engagement": 13,
         "post_count": 2,
-        "top_account": "technewsinside",
+        "top_account": "ctee.fans",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 35,
+        "top_account_engagement": 13,
         "is_catchall": false
       },
       {
         "topic_id": 0,
-        "label": "其他（未分群，45 篇）",
-        "total_engagement": 6223,
-        "post_count": 45,
+        "label": "其他（未分群，57 篇）",
+        "total_engagement": 11024,
+        "post_count": 57,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 4580,
+        "top_account_engagement": 5266,
         "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 22,
-          "likes": 960,
-          "engagement": 960,
-          "avg_engagement": 43.6
+          "post_count": 0,
+          "likes": 0,
+          "engagement": 0,
+          "avg_engagement": 0.0
         },
         "afternoon": {
-          "post_count": 31,
-          "likes": 5428,
-          "engagement": 5428,
-          "avg_engagement": 175.1
+          "post_count": 75,
+          "likes": 11355,
+          "engagement": 11355,
+          "avg_engagement": 151.4
         },
         "evening": {
           "post_count": 0,
