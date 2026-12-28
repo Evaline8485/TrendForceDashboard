@@ -40,7 +40,7 @@ import urllib.parse
 from datetime import datetime, timezone, timedelta
 
 from time_ranges import RANGE_ORDER, RANGE_LABELS, RANGE_HOURS, MIN_WINDOW_POSTS, parse_ts, window_bounds, format_window, taiwan_str
-from cluster_topics import load_posts
+from cluster_topics import load_posts, PLATFORM_ACCOUNTS
 from video_ranking import RANGES as VIDEO_RANKING_RANGES
 from video_ranking import REGION_KEYWORDS as _VIDEO_REGION_KEYWORDS
 # hot_news_render is stdlib-only - the fetcher (hot_news.py and its
@@ -49,6 +49,8 @@ from video_ranking import REGION_KEYWORDS as _VIDEO_REGION_KEYWORDS
 from hot_news_render import (HOT_NEWS_RANGES, HOT_NEWS_CSS, HOT_NEWS_JS, render_hot_news,
                              render_topic_ranking as render_hot_news_topic_ranking,
                              window_caption as hot_news_window_caption)
+from competitor_watch import (COMPETITOR_WATCH_CSS, COMPETITOR_WATCH_JS, build_competitor_watch,
+                              competitor_accounts, render_search_panel, script_json)
 
 # Same 6 region labels video_ranking.py's classify_region() can produce -
 # order here is just display order in the filter row, unrelated to
@@ -681,6 +683,15 @@ def main():
         window_caption_by_range[range_key] = caption
 
     keyword_index = load('keyword_index.json') or []
+    # Competitor Watch (2026-12-28): Topic codes and readable snippets on
+    # competitor posts, and posts older than the widest range dropped - see
+    # competitor_watch.py. Falls back to the plain index if it fails.
+    keyword_index, cw_topics = build_competitor_watch(
+        keyword_index, window_bounds_by_range, raw_posts=posts_for_staleness_check)
+    cw_accounts = competitor_accounts(
+        keyword_index,
+        configured=[(platform, handle) for platform, cfg in PLATFORM_ACCOUNTS.items()
+                    for handle in cfg['competitors']])
 
     default_range = DEFAULT_DASHBOARD_RANGE if DEFAULT_DASHBOARD_RANGE in available_ranges else (
         available_ranges[0] if available_ranges else RANGE_ORDER[0])
@@ -702,9 +713,13 @@ def main():
     window_caption_json = json.dumps(window_caption_by_range, ensure_ascii=False)
     hot_caption_json = json.dumps(hot_caption_by_range, ensure_ascii=False)
     window_bounds_json = json.dumps(window_bounds_by_range, ensure_ascii=False)
-    keyword_index_json = json.dumps(keyword_index, ensure_ascii=False)
-    video_ranking_json = json.dumps(
-        {k: v for k, v in video_ranking.items() if not k.startswith('_')}, ensure_ascii=False)
+    keyword_index_json = script_json(keyword_index)
+    cw_topics_json = script_json(cw_topics)
+    cw_accounts_json = script_json(cw_accounts)
+    # script_json, not json.dumps: VIDEO_RANKING carries raw tweet text, and a
+    # tweet containing "</script>" would otherwise end the page's script early.
+    video_ranking_json = script_json(
+        {k: v for k, v in video_ranking.items() if not k.startswith('_')})
 
     html = f"""<!doctype html>
 <html lang="en"><head>
@@ -912,6 +927,7 @@ def main():
   .badge.status-stale, .badge.status-drafted, .badge.status-pending {{ background: rgba(210,153,34,0.18); color: var(--yellow); }}
   .badge.status-inactive, .badge.status-dismissed {{ background: rgba(248,81,73,0.16); color: var(--red); }}
 {HOT_NEWS_CSS}
+{COMPETITOR_WATCH_CSS}
   .heat-hot {{ color: var(--red); font-weight: 700; }}
   .heat-warm {{ color: var(--yellow); font-weight: 600; }}
   .heat-cold {{ color: var(--muted); }}
@@ -1001,12 +1017,7 @@ def main():
   <section id="hot" class="active" data-ranged="true" data-ranges="{','.join(HOT_NEWS_RANGES)}"><h2>Hot News &middot; 熱門新聞</h2><div id="hot-content"></div></section>
   <section id="rising" data-ranged="true" data-ranges="{','.join(RISING_RANGES)}"><h2>FR-02 &middot; Rising Topics &amp; KOLs</h2><div id="rising-content"></div></section>
   <section id="sentiment" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>FR-03 &middot; Sentiment Dashboard</h2><div id="sentiment-content"></div></section>
-  <section id="competitor" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>Competitor Watch</h2>{panel(f'''
-    <div class="keyword-search-bar">
-      <input type="text" id="competitor-keyword-input" placeholder="Search a topic or keyword, e.g. nvidia, tariff, dram..." autocomplete="off">
-    </div>
-    <div id="competitor-results"><p class="empty">Type a topic or keyword to see every non-TrendForce account's post mentioning it, for the currently selected time range.</p></div>
-    ''', 'Search competitor posts', 'Every account that is not ours')}</section>
+  <section id="competitor" data-ranged="true" data-ranges="{','.join(FR03_RANGES)}"><h2>Competitor Watch</h2>{panel(render_search_panel(cw_accounts, cw_topics), 'Search competitor posts', 'Every account that is not ours')}</section>
   <section id="video-ranking" data-ranged="true" data-ranges="{','.join(VIDEO_RANKING_RANGES)}">
     <h2>X Video Ranking</h2>
     <div class="keyword-search-bar">
@@ -1042,6 +1053,8 @@ def main():
 {HOT_NEWS_JS}
   const RANGE_BOUNDS = {window_bounds_json};
   const KEYWORD_POSTS = {keyword_index_json};
+  const CW_TOPICS = {cw_topics_json};
+  const CW_ACCOUNTS = {cw_accounts_json};
   const VIDEO_RANKING = {video_ranking_json};
 
   function escapeHtml(s) {{ const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }}
@@ -1450,57 +1463,7 @@ def main():
     }});
   }});
 
-  // Competitor Watch: same substring-match-over-KEYWORD_POSTS approach as
-  // the Sentiment tab's keyword search, but scoped to `!p.is_own` and
-  // surfacing the actual matching posts (not aggregated counts) - "show me
-  // every non-TrendForce account's post about X in this window."
-  let currentCompetitorKeyword = '';
-  const MAX_COMPETITOR_RESULTS = 200;
-
-  function renderCompetitorResults(range) {{
-    const container = document.getElementById('competitor-results');
-    if (!container) return;
-    const kw = currentCompetitorKeyword.trim().toLowerCase();
-    if (!kw) {{
-      container.innerHTML = '<p class="empty">Type a topic or keyword to see every non-TrendForce account\\'s post mentioning it, for the currently selected time range.</p>';
-      return;
-    }}
-    const bounds = RANGE_BOUNDS[range];
-    if (!bounds) {{
-      container.innerHTML = '<p class="empty">No data window available for this range.</p>';
-      return;
-    }}
-    const start = new Date(bounds.start), end = new Date(bounds.end);
-    const matches = KEYWORD_POSTS.filter(p => {{
-      const t = new Date(p.ts);
-      return !p.is_own && t >= start && t <= end && p.text.toLowerCase().includes(kw);
-    }}).sort((a, b) => new Date(b.ts) - new Date(a.ts));
-
-    if (matches.length === 0) {{
-      container.innerHTML = `<p class="empty">No non-TrendForce posts mention "${{escapeHtml(kw)}}" in this time range.</p>`;
-      return;
-    }}
-
-    const shown = matches.slice(0, MAX_COMPETITOR_RESULTS);
-    const rows = shown.map(p => `
-      <tr>
-        <td class="cell-primary">${{escapeHtml(p.handle)}}</td>
-        <td>${{escapeHtml(p.platform)}}</td>
-        <td>${{escapeHtml(new Date(p.ts).toLocaleString('en-US', {{timeZone: 'Asia/Taipei', month: 'short', day: '2-digit', hour: '2-digit', minute: '2-digit'}}))}}</td>
-        <td>${{escapeHtml(p.text.slice(0, 200))}}</td>
-        <td>${{p.url ? `<a href="${{escapeAttr(p.url)}}" target="_blank" rel="noopener noreferrer">Open post</a>` : '—'}}</td>
-      </tr>`).join('');
-
-    const truncatedNote = matches.length > MAX_COMPETITOR_RESULTS
-      ? `<p class="muted">Showing the ${{MAX_COMPETITOR_RESULTS}} most recent of ${{matches.length}} matching posts.</p>` : '';
-
-    container.innerHTML = `
-      <p class="muted">${{matches.length}} non-TrendForce post(s) mention "${{escapeHtml(kw)}}" in this window (Taiwan time).</p>
-      ${{truncatedNote}}
-      <div class="table-wrap"><table><thead><tr><th>Account</th><th>Platform</th><th>Time</th><th>Post</th><th>Link</th></tr></thead><tbody>${{rows}}</tbody></table></div>
-    `;
-  }}
-
+{COMPETITOR_WATCH_JS}
   const VIDEO_METRIC_LABELS = {{ views: 'Views', likes: 'Likes', retweets: 'Reposts' }};
   const MAX_VIDEO_RESULTS = 30;
 
