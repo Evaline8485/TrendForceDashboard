@@ -18,6 +18,12 @@ assembles short factual clauses one at a time and stops before the next
 clause would exceed the max, then pads with a final factual monitoring
 note if still under the minimum.
 
+Each summary also carries its clauses as 'points' (2026-12-28): the Daily
+Summaries cards show them as bullets. A Hot News item's ref also keeps the
+coverage clause ('coverage') and the story's sources ('sources'), so its
+card can link every source from the "N 篇來源" label instead of naming the
+outlets in a bullet.
+
 Coverage (one summary per item, per SRS 4.6):
   - hot_news         top N Hot News stories of the last 24 hours
   - rising_topic     top N FR-02 rising topics across platforms
@@ -50,22 +56,40 @@ CLOSING_NOTES = [
 ]
 
 
-def build_summary(clauses, closing_idx=0):
-    """Join clauses with '。' up to MAX_LEN; pad with a closing note if
-    still under MIN_LEN once all clauses are used."""
-    text = ''
+# What a Daily Summaries card's source menu needs of each Hot News source.
+MENU_SOURCE_FIELDS = ('title', 'title_zh', 'url', 'outlet', 'broker', 'broker_zh', 'published_utc', 'precision')
+
+
+def compose_summary(clauses, closing_idx=0):
+    """(text, points). text: the clauses joined with '。' up to MAX_LEN,
+    padded with a closing note if still under MIN_LEN once all clauses are
+    used. points: the clauses that made it into text, in order, plus the
+    note when one was added, each without its '。'. Unlike text, a point is
+    never cut at MAX_LEN."""
+    text, points = '', []
     for clause in clauses:
         candidate = text + clause + '。'
         if len(candidate) > MAX_LEN and text:
             continue  # this clause doesn't fit; a later, shorter one might
         text = candidate
+        points.append(clause)
     if len(text) < MIN_LEN:
         note = CLOSING_NOTES[closing_idx % len(CLOSING_NOTES)]
         candidate = text + note
         text = candidate[:MAX_LEN] if len(candidate) > MAX_LEN else candidate
+        points.append(note.rstrip('。'))
     if len(text) > MAX_LEN:
         text = text[:MAX_LEN]
-    return text
+    return text, points
+
+
+def build_summary(clauses, closing_idx=0):
+    """Just the text of compose_summary()."""
+    return compose_summary(clauses, closing_idx)[0]
+
+
+def menu_source(src):
+    return {k: src[k] for k in MENU_SOURCE_FIELDS if src.get(k)}
 
 
 def fmt_int(n):
@@ -100,15 +124,19 @@ def summarize_hot_news():
             clauses.append(f"重點：{fact}")
         clauses.append(f"主題為{ev['topic']}, 屬{ev['category']}, 最新報導於{latest:%m/%d %H:%M}")
         clauses.append(f"建議評估從{ev['topic']}角度跟進, 補上TrendForce觀點")
-        text = build_summary(clauses, closing_idx=i)
+        text, points = compose_summary(clauses, closing_idx=i)
         summaries.append({
             'category': 'hot_news',
             # Source counts are shown on the Daily Summaries card (replacing
-            # the old "N chars" label, 2026-12-03).
+            # the old "N chars" label, 2026-12-03); since 2026-12-28 the count
+            # opens a menu of the sources, which replaces the coverage bullet.
             'ref': {'event_id': ev['id'], 'title': title, 'url': ev['sources'][0]['url'] if ev.get('sources') else '',
                     'n_articles': ev.get('n_articles', 0), 'n_outlets': ev.get('n_outlets', 0),
-                    'n_brokers': ev.get('n_brokers', 0)},
+                    'n_brokers': ev.get('n_brokers', 0), 'coverage': coverage,
+                    'sources': [menu_source(src) for src in ev.get('sources') or []],
+                    'more_sources': ev.get('more_sources', 0)},
             'text': text,
+            'points': points,
             'char_count': len(text),
         })
     return summaries
@@ -144,11 +172,12 @@ def summarize_rising_topics():
             clauses.append(f"建議評估跟進{top_kol['handle']}報導角度, 搶佔擴散初期聲量")
         else:
             clauses.append("建議關注後續擴散")
-        text = build_summary(clauses, closing_idx=i)
+        text, points = compose_summary(clauses, closing_idx=i)
         summaries.append({
             'category': 'rising_topic',
             'ref': {'platform': platform, 'topic_id': t['topic_id'], 'label': t['label']},
             'text': text,
+            'points': points,
             'char_count': len(text),
         })
     return summaries
@@ -191,11 +220,12 @@ def summarize_sentiment(daily_dashboard):
         else:
             clauses.append(f"建議延伸「{heat_top['label']}」正面討論, 強化品牌聲量")
 
-    text = build_summary(clauses, closing_idx=0)
+    text, points = compose_summary(clauses, closing_idx=0)
     return [{
         'category': 'sentiment',
         'ref': {'total_posts': total},
         'text': text,
+        'points': points,
         'char_count': len(text),
     }]
 
@@ -220,11 +250,12 @@ def summarize_engagement(daily_dashboard):
             clauses.append(f"建議參考{r['top_account']}內容方向, 延伸相關報導承接討論熱度")
         else:
             clauses.append("建議延伸相關報導, 承接既有討論熱度")
-        text = build_summary(clauses, closing_idx=i)
+        text, points = compose_summary(clauses, closing_idx=i)
         summaries.append({
             'category': 'engagement',
             'ref': {'topic_id': r['topic_id'], 'label': r['label']},
             'text': text,
+            'points': points,
             'char_count': len(text),
         })
     return summaries

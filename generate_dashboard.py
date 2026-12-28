@@ -51,6 +51,8 @@ from hot_news_render import (HOT_NEWS_RANGES, HOT_NEWS_CSS, HOT_NEWS_JS, render_
                              window_caption as hot_news_window_caption)
 from competitor_watch import (COMPETITOR_WATCH_CSS, COMPETITOR_WATCH_JS, build_competitor_watch,
                               competitor_accounts, render_search_panel, script_json)
+# Daily Summaries cards: bullet lists, and source menus on Hot News items.
+from daily_summaries_view import SUMMARIES_CSS, SUMMARIES_JS, hot_events_index, render_summary_grid
 
 # Same 6 region labels video_ranking.py's classify_region() can produce -
 # order here is just display order in the filter row, unrelated to
@@ -539,34 +541,15 @@ def render_topic_heatmap(rows, curve):
     <div class="trend-chart-wrap"><div class="trend-chart">{svg}</div></div>"""
 
 
-def summary_source_count(s):
-    """Top-right label of a Daily Summaries card. Hot News items show how
-    many articles (and outlets / Naver brokers) carried the same story, in
-    the same wording as the Hot News tab's badge. It replaced an "N chars"
-    length counter (2026-12-03); other summary kinds have no sources to
-    count, so their corner stays empty."""
-    ref = s.get('ref') or {}
-    if s.get('category') != 'hot_news' or not ref.get('n_articles'):
-        return ''
-    label = f"{ref['n_articles']} 篇來源"
-    if ref.get('n_outlets', 0) > 1:
-        label += f" · {ref['n_outlets']} 家媒體"
-    if ref.get('n_brokers', 0) > 1:
-        label += f" · {ref['n_brokers']} 家券商"
-    return f'<span class="summary-sources">{esc(label)}</span>'
-
-
-def render_summaries(data):
+def render_summaries(data, hot_events_by_id=None):
+    """The cards come from daily_summaries_view.py (bullet lists and Hot News
+    source menus, 2026-12-28; the old summary_source_count moved there too).
+    hot_events_by_id gives older summary files their source links."""
     if not data:
         return '<p class="empty">No FR-06 data yet — run generate_summaries.py.</p>'
-    cards = ''.join(f"""
-      <div class="summary-card">
-        <div class="summary-card-head"><span class="badge cat">{esc(s['category'].replace('_', ' '))}</span>{summary_source_count(s)}</div>
-        <p>{esc(s['text'])}</p>
-      </div>""" for s in data.get('summaries', []))
     generated_tw = datetime.fromisoformat(data['generated_at']).astimezone(TAIWAN_TZ)
     generated_label = generated_tw.strftime('%-I:%M %p')
-    return panel(f"<div class='summary-grid'>{cards}</div>", 'Today’s summaries', f"Generated {generated_label}")
+    return panel(render_summary_grid(data, hot_events_by_id), 'Today’s summaries', f"Generated {generated_label}")
 
 
 def render_accounts(data):
@@ -615,6 +598,7 @@ def main():
     os.makedirs(DOCS_DIR, exist_ok=True)
 
     hot_html_by_range = {}
+    hot_news_by_range = {}
     hot_caption_by_range = {}
     rising_html_by_range = {}
     sentiment_html_by_range = {}
@@ -627,6 +611,7 @@ def main():
         fuzzy_trends = load(f'fuzzy_trends_{range_key}.json')
         sentiment_dashboard = load(f'sentiment_dashboard_{range_key}.json')
         hot_news = load(f'hot_news_{range_key}.json') if range_key in HOT_NEWS_RANGES else None
+        hot_news_by_range[range_key] = hot_news
         if topic_clusters or fuzzy_trends or sentiment_dashboard or hot_news:
             available_ranges.append(range_key)
         hot_html_by_range[range_key] = render_hot_news(hot_news)
@@ -697,6 +682,7 @@ def main():
         available_ranges[0] if available_ranges else RANGE_ORDER[0])
 
     daily_summaries = load('daily_summaries.json')
+    hot_events_by_id = hot_events_index(hot_news_by_range)
     account_status = load('account_status.json')
     video_ranking = load('video_ranking.json') or {}
 
@@ -928,6 +914,7 @@ def main():
   .badge.status-inactive, .badge.status-dismissed {{ background: rgba(248,81,73,0.16); color: var(--red); }}
 {HOT_NEWS_CSS}
 {COMPETITOR_WATCH_CSS}
+{SUMMARIES_CSS}
   .heat-hot {{ color: var(--red); font-weight: 700; }}
   .heat-warm {{ color: var(--yellow); font-weight: 600; }}
   .heat-cold {{ color: var(--muted); }}
@@ -1036,7 +1023,7 @@ def main():
     <div id="video-ranking-content"></div>
   </section>
   <section id="accounts"><h2>FR-05 &middot; Account Status</h2>{render_accounts(account_status)}</section>
-  <section id="summaries"><h2>FR-06 &middot; Daily Executive Summaries</h2>{render_summaries(daily_summaries)}</section>
+  <section id="summaries"><h2>FR-06 &middot; Daily Executive Summaries</h2>{render_summaries(daily_summaries, hot_events_by_id)}</section>
 </main>
 <script>
   const RANGE_HTML = {range_data_json};
@@ -1468,6 +1455,7 @@ def main():
   }});
 
 {COMPETITOR_WATCH_JS}
+{SUMMARIES_JS}
   const VIDEO_METRIC_LABELS = {{ views: 'Views', likes: 'Likes', retweets: 'Reposts' }};
   const MAX_VIDEO_RESULTS = 30;
 
