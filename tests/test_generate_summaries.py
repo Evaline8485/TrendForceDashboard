@@ -150,8 +150,10 @@ DASHBOARD = {
 }
 
 
-def post(text, interaction=100, platform='Facebook', handle='yutinghaosfinance', ts='2026-12-28T10:00:00+08:00'):
-    return {'platform': platform, 'handle': handle, 'timestamp': ts, 'text': text, 'raw_text': text,
+def post(text, interaction=100, platform='Facebook', handle='yutinghaosfinance', ts='2026-12-28T10:00:00+08:00',
+         raw=None):
+    # text is the cleaned copy load_posts makes; raw_text, what was posted.
+    return {'platform': platform, 'handle': handle, 'timestamp': ts, 'text': text, 'raw_text': raw or text,
             'interaction': interaction}
 
 
@@ -177,12 +179,13 @@ class TaxonomyTopicTests(unittest.TestCase):
     def test_posts_are_grouped_by_topic_within_the_dashboard_window(self):
         self.patch(gs.cluster_topics, 'load_posts', lambda: [
             post('資料中心 1'), post('台積電蓋資料中心'),          # one post can be in two topics
+            post('資料 中心 2', raw='資料中心 2'),                   # topics are matched on the original text
             post('資料中心 太早', ts='2026-12-27T11:59:59+08:00'),
             post('資料中心 太晚', ts='2026-12-28T12:00:01+08:00'),
             post('資料中心 沒有時間', ts=''), post('平常很少聽演唱會', interaction=9999)])
         by_topic, names = gs.taxonomy_topics(DASHBOARD)
         self.assertEqual({code: [p['text'] for p in ps] for code, ps in by_topic.items()},
-                         {'D': ['資料中心 1', '台積電蓋資料中心'], 'F': ['台積電蓋資料中心']})
+                         {'D': ['資料中心 1', '台積電蓋資料中心', '資料 中心 2'], 'F': ['台積電蓋資料中心']})
         self.assertEqual(names['D'], 'CSP / 資料中心')
 
     def test_engagement_is_ranked_and_skips_topics_without_any(self):
@@ -222,18 +225,20 @@ class TaxonomyTopicTests(unittest.TestCase):
             post('日至 日至 資料中心', 900), post('資料中心', 300, platform='X', handle='FT'),
             post('台積電熊本廠', 700, handle='technewsinside'), post('個月 年前 OpenAI', 400),
             post('平常很少聽演唱會', 5000), post('人死亡 人死亡', 3000)])
-        self.patch(gs.nlp_sentiment, 'main', lambda time_range=None: None)
+        ranges = []
+        self.patch(gs.nlp_sentiment, 'main', lambda time_range=None: ranges.append(time_range))
         with tempfile.TemporaryDirectory() as tmp:
             dash = os.path.join(tmp, 'sentiment_dashboard_1d.json')
             with open(dash, 'w', encoding='utf-8') as f:
                 json.dump(DASHBOARD, f, ensure_ascii=False)
-            self.patch(gs.nlp_sentiment, 'range_out_file', lambda range_key: dash)
+            self.patch(gs.nlp_sentiment, 'range_out_file', lambda range_key: ranges.append(range_key) or dash)
             self.patch(gs, 'HOT_NEWS_FILE', os.path.join(tmp, 'none.json'))
             self.patch(gs, 'FUZZY_TRENDS_FILE', os.path.join(tmp, 'none.json'))
             self.patch(gs, 'OUT_FILE', os.path.join(tmp, 'daily_summaries.json'))
             gs.main()
             with open(gs.OUT_FILE, encoding='utf-8') as f:
                 summaries = json.load(f)['summaries']
+        self.assertEqual(ranges, ['1d', '1d'])  # the daily dashboard is rebuilt, then read
         self.assertEqual([s['id'] for s in summaries], ['sentiment-0', 'engagement-1', 'engagement-2', 'engagement-3'])
         self.assertEqual([s['points'][0] for s in summaries[1:]],
                          ['互動最高議題為「CSP / 資料中心」', '互動第2高議題為「晶圓代工 / 先進製程」', '互動第3高議題為「AI 模型 / 應用」'])
