@@ -27,8 +27,9 @@ not by platform, so it still works on self-service uploads or mixed text.
 
 Time range is selectable (4h / 8h / 1d / 1w / 1q - see time_ranges.py, shared
 with FR-01/FR-02 so all three line up); all widgets recompute over the
-selected range. Reuses FR-01's topic clusters (cluster_topics.py) for
-topic-shaped widgets.
+selected range. Topic-shaped widgets name FR-01's fixed taxonomy topics
+(topic_taxonomy.json, via cluster_topics.py) since 2026-12-28 - see
+tag_topics() for what they named before.
 
 Widgets (FR-03-01..09), plus named_entities (NER, not one of the numbered
 09 - see the NER note above):
@@ -71,7 +72,7 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 import jieba
 import jieba.posseg as pseg
 
-from cluster_topics import (N_CLUSTERS, load_posts, label_cluster, cluster_posts, OWN_HANDLES,
+from cluster_topics import (load_posts, OWN_HANDLES, load_topic_taxonomy, build_topic_matchers, classify_post_topics,
                              EN_NOISE_WORDS, LINK_NOISE, is_chinese_noise_token, is_common_english_word)
 from time_ranges import RANGE_HOURS, RANGE_ORDER, MIN_WINDOW_POSTS, window_dict, TAIWAN_TZ
 
@@ -300,56 +301,46 @@ def widget_sentiment_overview(posts):
     }
 
 
-CATCHALL_MIN_SHARE = 0.25
-CATCHALL_MIN_RATIO = 3.0
+# The Sentiment tab's topics are FR-01's fixed taxonomy (cluster_topics.py),
+# the ones Rising Trends, Hot News and the Daily Summaries name (2026-12-28).
+# They used to be a K-Means clustering of each window, labelled with every
+# cluster's most frequent words: on one day's few hundred posts most clusters
+# were a pair of posts, so the tab named topics like "日至" and "個月 / 年前",
+# and one cluster always held everything else.
+UNCATEGORIZED = 'other'  # the posts no taxonomy topic matches
 
 
-def detect_catchall_topic(posts_by_topic):
-    """The cluster that is "everything else" rather than a subject.
+def tag_topics(posts):
+    """({topic code: name}, posts), each post a copy with the codes of every
+    taxonomy topic its original text matches as 'topics' (often several,
+    often none)."""
+    taxonomy = load_topic_taxonomy()
+    matchers = build_topic_matchers(taxonomy)
+    return ({t['code']: t['name'] for t in taxonomy},
+            [{**p, 'topics': classify_post_topics(p.get('raw_text') or p['text'], matchers)} for p in posts])
 
-    K-Means always leaves one, because every post has to be assigned to some
-    cluster - a post about nothing the other clusters cover still lands
-    somewhere. Moving the clustering into LSA space (cluster_topics.py,
-    2026-08-17) cut this cluster from 79% of the corpus to 26%, and N_CLUSTERS
-    40 sharpened the rest, but neither removes it: a whitelist taxonomy
-    excludes unmatched posts, K-Means pools them.
 
-    Left in the rankings it does two things, both bad. It takes the top slot
-    on every topic widget under a label that is just its top four unrelated
-    terms ("億次 / 臻鼎 / resource / photonics"). Worse, its volume sets the
-    scale normalize() divides by, so every real topic is squashed into a
-    narrow band - on the 1d window, one bar at heat 90.0 and the genuine
-    topics all between 10.6 and 14.2. That is what kept the ranking
-    unreadable even after the labels themselves were clean.
-
-    Two conditions, both required. Measured across all seven windows of the
-    2026-08-17 17:29 build, as share of window / multiple of runner-up:
-        1h  66% 9.5x    4h  63% 26x    8h 31% 5.9x    1d 39% 12.8x
-        1w  45% 14.2x   1mo 42% 12.6x  1q 28% 6.5x
-    Real topics in the same build top out near 5% of their window, so they
-    cannot pass the share test. The runner-up test is what protects a sparse
-    window, where a legitimate topic can be a large share of a dozen posts
-    without dwarfing everything else.
-    """
-    if len(posts_by_topic) < 3:
-        return None
-    sizes = sorted(((len(ps), cid) for cid, ps in posts_by_topic.items()), reverse=True)
-    total = sum(n for n, _ in sizes)
-    if not total:
-        return None
-    (top_n, top_cid), (second_n, _) = sizes[0], sizes[1]
-    if top_n / total >= CATCHALL_MIN_SHARE and top_n >= CATCHALL_MIN_RATIO * max(second_n, 1):
-        return top_cid
-    return None
+def group_by_topic(posts, topic_names):
+    """({code: posts}, {code: label}, catch-all code or None) for tagged
+    posts. A post is in every topic it matched; the posts that matched none
+    share one catch-all entry, which the rankings keep last."""
+    by_topic = defaultdict(list)
+    for p in posts:
+        for code in p['topics'] or [UNCATEGORIZED]:
+            by_topic[code].append(p)
+    if UNCATEGORIZED not in by_topic:
+        return by_topic, topic_names, None
+    label = f'其他（未歸類，{len(by_topic[UNCATEGORIZED])} 篇）'
+    return by_topic, {**topic_names, UNCATEGORIZED: label}, UNCATEGORIZED
 
 
 def widget_temperature_bar(posts_by_topic, topic_labels, catchall_cid=None):
     raw_volume = {cid: len(ps) for cid, ps in posts_by_topic.items()}
     raw_engagement = {cid: sum(p['interaction'] for p in ps) for cid, ps in posts_by_topic.items()}
-    # Scale over real topics only - including the catch-all's volume is what
-    # compressed every genuine topic into a 10-14 band (see
-    # detect_catchall_topic). Falls back to the full set if excluding it would
-    # leave nothing to scale against.
+    # Scale over real topics only: the catch-all holds more posts than any of
+    # them, and scaling by it squashed every real topic into a 10-14 band.
+    # Falls back to the full set if excluding it would leave nothing to scale
+    # against.
     scale_v = {cid: n for cid, n in raw_volume.items() if cid != catchall_cid}
     scale_e = {cid: n for cid, n in raw_engagement.items() if cid != catchall_cid}
     norm_v, norm_e = normalize(scale_v or raw_volume), normalize(scale_e or raw_engagement)
@@ -394,7 +385,7 @@ def bucket_bounds(now, span, buckets):
     return [(now - bucket_span * i, now - bucket_span * (i - 1)) for i in range(buckets, 0, -1)]
 
 
-def widget_sentiment_trend_curve(posts, now, span, topic_labels, buckets=14, catchall_cid=None):
+def widget_sentiment_trend_curve(posts, now, span, topic_labels, buckets=14):
     """Each bucket answers "what was actually happening" alongside the raw
     sentiment counts (2026-08-13) - net_sentiment (positive% - negative%,
     one number instead of three) is the line FR-03's UI plots; volume/
@@ -428,13 +419,11 @@ def widget_sentiment_trend_curve(posts, now, span, topic_labels, buckets=14, cat
         for p in bucket_posts:
             engagement_by_sentiment[p['sentiment']] += p['interaction']
 
-        # Catch-all excluded: this list answers "why did this bucket spike",
-        # and the cluster that holds every unclassifiable post is both the
-        # biggest and the least informative answer available.
-        topic_counts = Counter(p['cluster_id'] for p in bucket_posts
-                               if p['cluster_id'] != catchall_cid)
-        top_topics = [{'topic_id': cid, 'label': topic_labels.get(cid, f'cluster-{cid}'), 'count': c}
-                      for cid, c in topic_counts.most_common(MAX_TREND_TOP_TOPICS)]
+        # Posts on no topic add nothing here: this list answers "why did this
+        # bucket spike", and "everything else" is no answer.
+        topic_counts = Counter(code for p in bucket_posts for code in p['topics'])
+        top_topics = [{'topic_id': code, 'label': topic_labels[code], 'count': c}
+                      for code, c in topic_counts.most_common(MAX_TREND_TOP_TOPICS)]
 
         top_posts_sorted = sorted(bucket_posts, key=lambda p: p['interaction'], reverse=True)
         seen_urls = set()
@@ -491,7 +480,7 @@ def widget_sentiment_trend_curve(posts, now, span, topic_labels, buckets=14, cat
 MAX_HEATMAP_TOPICS = 6
 
 
-def widget_topic_sentiment_heatmap(posts, now, span, topic_labels, buckets=14, top_n=MAX_HEATMAP_TOPICS, catchall_cid=None):
+def widget_topic_sentiment_heatmap(posts, now, span, topic_labels, buckets=14, top_n=MAX_HEATMAP_TOPICS):
     """FR-03's main trend curve nets every topic's sentiment together, so
     "topic A turned negative while topic B turned positive" cancels out
     into a flat line - this widget splits that back apart: one row per
@@ -499,23 +488,21 @@ def widget_topic_sentiment_heatmap(posts, now, span, topic_labels, buckets=14, t
     bucket, each cell's own net_sentiment/volume computed independently.
     Shares widget_sentiment_trend_curve's bucket_bounds() so both charts'
     x-axes line up exactly."""
-    # Catch-all excluded from the row selection: it is the largest cluster by
-    # construction, so it would always take one of the MAX_HEATMAP_TOPICS rows
-    # and spend it on a row whose label names no topic.
-    topic_totals = Counter(p['cluster_id'] for p in posts
-                           if p['cluster_id'] != catchall_cid)
-    top_topics = [cid for cid, _ in topic_totals.most_common(top_n)]
+    # A post on several topics is in each one's row; a post on none is in no row.
+    topic_totals = Counter(code for p in posts for code in p['topics'])
+    top_topics = [code for code, _ in topic_totals.most_common(top_n)]
     top_set = set(top_topics)
     bounds = bucket_bounds(now, span, buckets)
 
     posts_by_topic = defaultdict(list)
     for p in posts:
-        if p['cluster_id'] in top_set and p['ts']:
-            posts_by_topic[p['cluster_id']].append(p)
+        if p['ts']:
+            for code in top_set.intersection(p['topics']):
+                posts_by_topic[code].append(p)
 
     rows = []
-    for cid in top_topics:
-        topic_posts = posts_by_topic[cid]
+    for code in top_topics:
+        topic_posts = posts_by_topic[code]
         cells = []
         for b_start, b_end in bounds:
             bucket_posts = [p for p in topic_posts if b_start <= p['ts'] < b_end]
@@ -526,7 +513,7 @@ def widget_topic_sentiment_heatmap(posts, now, span, topic_labels, buckets=14, t
                 'net_sentiment': round((pos - neg) / total * 100, 1) if total else 0.0,
                 'volume': total,
             })
-        rows.append({'topic_id': cid, 'label': topic_labels.get(cid, f'cluster-{cid}'), 'cells': cells})
+        rows.append({'topic_id': code, 'label': topic_labels[code], 'cells': cells})
     return rows
 
 
@@ -585,50 +572,41 @@ def build_keyword_index(all_posts):
     ]
 
 
-def widget_coverage_focus_ranking(posts_by_topic, topic_labels, catchall_cid=None):
-    """Each account's dominant (most-posted) topic.
+NO_TOPIC_LABEL = '其他（未歸類）'
 
-    The catch-all cluster is skipped when picking that topic, and left out of
-    the focus_share denominator, so the answer is "of this account's posts that
-    map to a topic, this is the one it covers most". Without that, an account
-    whose feed is mostly general market news reported its dominant topic as
-    "其他（未分群）" - true, but it filled the top of the ranking with a row
-    that names no topic (1d 2026-08-17: ctee.fans at 0.875, yutinghaosfinance
-    at 0.889). The share that did not map is kept as unclustered_posts rather
-    than dropped, so a feed that is mostly unclassifiable is still visible as
-    such. Accounts with nothing but catch-all posts keep the catch-all as their
-    topic - there is no real one to report.
+
+def widget_coverage_focus_ranking(posts, topic_labels):
+    """Each account's most-covered topic.
+
+    focus_share is the share of all this account's posts on that topic. Most
+    everyday posts match no topic, so a share of only the matched ones would
+    read "台股市場 100%" for an account with 2 such posts out of 28. An
+    account with no matched posts gets NO_TOPIC_LABEL at 0 and sorts last;
+    unclustered_posts says how many of its posts matched nothing.
 
     An account is a (platform, handle) pair: X's TrendForce and LinkedIn's
     TrendForce share a handle but are different accounts, and grouping by
     handle alone gave them one combined row (1q 2026-11-16: 324 X + 483
     LinkedIn posts reported as a single 807-post account)."""
-    by_account_topic = defaultdict(Counter)
-    for cid, ps in posts_by_topic.items():
-        for p in ps:
-            by_account_topic[(p['platform'], p['handle'])][cid] += 1
+    posts_by_account = defaultdict(list)
+    for p in posts:
+        posts_by_account[(p['platform'], p['handle'])].append(p)
 
     ranking = []
-    for (platform, handle), topic_counts in by_account_topic.items():
-        total = sum(topic_counts.values())
-        unclustered = topic_counts.get(catchall_cid, 0) if catchall_cid is not None else 0
-        real = {cid: n for cid, n in topic_counts.items() if cid != catchall_cid}
-        if real:
-            top_cid, top_count = max(real.items(), key=lambda kv: kv[1])
-            denominator = total - unclustered
-        else:
-            top_cid, top_count = topic_counts.most_common(1)[0]
-            denominator = total
+    for (platform, handle), account_posts in posts_by_account.items():
+        topic_counts = Counter(code for p in account_posts for code in p['topics'])
+        top_code, top_count = topic_counts.most_common(1)[0] if topic_counts else (UNCATEGORIZED, 0)
         ranking.append({
             'handle': handle,
             'platform': platform,
-            'top_topic_id': top_cid,
-            'top_topic_label': topic_labels[top_cid],
-            'focus_share': round(top_count / denominator, 3) if denominator else 0.0,
-            'post_count': total,
-            'unclustered_posts': unclustered,
+            'top_topic_id': top_code,
+            'top_topic_label': topic_labels[top_code] if topic_counts else NO_TOPIC_LABEL,
+            'focus_share': round(top_count / len(account_posts), 3),
+            'post_count': len(account_posts),
+            'unclustered_posts': sum(1 for p in account_posts if not p['topics']),
         })
-    ranking.sort(key=lambda r: r['focus_share'], reverse=True)
+    # Ties (often 100% of one or two posts) put the account with more posts first.
+    ranking.sort(key=lambda r: (-r['focus_share'], -r['post_count']))
     return ranking
 
 
@@ -686,43 +664,16 @@ def widget_posting_timeslot_analysis(posts):
     return {'slots': slots, 'peak_slot': peak_slot}
 
 
-def build_dashboard(all_posts, time_range, now, keyword=None):
-    """Builds the widget dict for one time range. Returns None if there
-    aren't enough posts in the window to report a stable result."""
+def build_dashboard(all_posts, time_range, now, topic_names, keyword=None):
+    """Builds the widget dict for one time range from posts tagged by
+    tag_topics(). Returns None if there aren't enough posts in the window to
+    report a stable result."""
     span = TIME_RANGES[time_range]
     posts = [p for p in all_posts if in_range(p, now, span)]
     if len(posts) < MIN_WINDOW_POSTS:
         return None
 
-    # Shared topic tree with FR-01/FR-02.
-    vectorizer, X, km, labels = cluster_posts(posts, N_CLUSTERS)
-    for p, label in zip(posts, labels):
-        p['cluster_id'] = int(label)
-    posts_by_topic = defaultdict(list)
-    for p in posts:
-        posts_by_topic[p['cluster_id']].append(p)
-    # A sparse window (e.g. "last hour" with a dozen posts) can leave a
-    # cluster with every TF-IDF term filtered out as noise - label_cluster()
-    # then returns nothing, and the old fallback (f'cluster-{cid}') showed
-    # a meaningless raw internal ID to the user ("what is cluster-0?").
-    # Fall back to the cluster's own top named entities instead - the same
-    # NER data widget_temperature_bar already surfaces as "Top entities",
-    # so a real topic identity is available even when TF-IDF has nothing.
-    topic_labels = {}
-    for cid, ps in posts_by_topic.items():
-        terms = label_cluster(vectorizer, km.cluster_centers_[cid])
-        if terms:
-            topic_labels[cid] = ' / '.join(terms)
-        else:
-            top_entities = [e for e, _ in Counter(e for p in ps for e in p.get('entities', [])).most_common(3)]
-            topic_labels[cid] = ' / '.join(top_entities) if top_entities else f'Misc topic {cid}'
-
-    # Rename the catch-all here, at the source, so the temperature bar and both
-    # topic rankings (coverage focus, top engagement) all show it the same way
-    # instead of each widget having to know about it.
-    catchall_cid = detect_catchall_topic(posts_by_topic)
-    if catchall_cid is not None:
-        topic_labels[catchall_cid] = f'其他（未分群，{len(posts_by_topic[catchall_cid])} 篇）'
+    posts_by_topic, topic_labels, catchall = group_by_topic(posts, topic_names)
 
     result = {
         'generated_at': now.isoformat(),
@@ -731,12 +682,12 @@ def build_dashboard(all_posts, time_range, now, keyword=None):
         'keyword': keyword,
         'widgets': {
             'sentiment_overview': widget_sentiment_overview(posts),
-            'temperature_bar': widget_temperature_bar(posts_by_topic, topic_labels, catchall_cid),
+            'temperature_bar': widget_temperature_bar(posts_by_topic, topic_labels, catchall),
             'named_entities': widget_named_entities(posts),
-            'sentiment_trend_curve': widget_sentiment_trend_curve(posts, now, span, topic_labels, catchall_cid=catchall_cid),
-            'topic_sentiment_heatmap': widget_topic_sentiment_heatmap(posts, now, span, topic_labels, catchall_cid=catchall_cid),
-            'coverage_focus_ranking': widget_coverage_focus_ranking(posts_by_topic, topic_labels, catchall_cid),
-            'top_engagement_ranking': widget_top_engagement_ranking(posts_by_topic, topic_labels, catchall_cid),
+            'sentiment_trend_curve': widget_sentiment_trend_curve(posts, now, span, topic_labels),
+            'topic_sentiment_heatmap': widget_topic_sentiment_heatmap(posts, now, span, topic_labels),
+            'coverage_focus_ranking': widget_coverage_focus_ranking(posts, topic_labels),
+            'top_engagement_ranking': widget_top_engagement_ranking(posts_by_topic, topic_labels, catchall),
             'posting_timeslot_analysis': widget_posting_timeslot_analysis(posts),
         },
     }
@@ -775,12 +726,15 @@ def main(time_range=None, keyword=None, now=None):
 
     write_json(KEYWORD_INDEX_FILE, build_keyword_index(all_posts))
 
+    # Tagged once for every range: each range then just filters these posts.
+    topic_names, all_posts = tag_topics(all_posts)
+
     ranges = [time_range] if time_range else RANGE_ORDER
     written = 0
     for rng in ranges:
         if rng not in TIME_RANGES:
             raise ValueError(f"time_range must be one of {list(TIME_RANGES)}")
-        result = build_dashboard(all_posts, rng, now, keyword)
+        result = build_dashboard(all_posts, rng, now, topic_names, keyword)
         if result is None:
             print(f"Skipping {rng}: fewer than {MIN_WINDOW_POSTS} posts in window.")
             continue

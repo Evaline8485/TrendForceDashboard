@@ -621,12 +621,12 @@ def cluster_posts(posts, n_clusters=N_CLUSTERS, min_docs_per_cluster=5):
 # since a post like "NVIDIA orders CoWoS from TSMC" is genuinely about
 # both B (GPU) and F (foundry), not one or the other.
 #
-# label_cluster/cluster_posts/N_CLUSTERS above are UNCHANGED and still
-# used as-is by fuzzy_trend.py (FR-02), nlp_sentiment.py (FR-03),
-# account_comment_management.py, and manual_review.py - none of those
-# were asked to change, so their own K-Means-based topic trees keep
-# working exactly as before. Only this file's own FR-01 output (main(),
-# below) switches to the taxonomy.
+# label_cluster/cluster_posts/N_CLUSTERS above are still used as-is by
+# fuzzy_trend.py's sub-topics (FR-02), account_comment_management.py and
+# manual_review.py. FR-02's own topics and, since 2026-12-28, the Sentiment
+# tab's (nlp_sentiment.py, FR-03) name these taxonomy topics too: a small
+# window's K-Means labels were just the frequent words of a pair of posts
+# ("日至", "個月 / 年前").
 def load_topic_taxonomy():
     with open(TAXONOMY_FILE, encoding='utf-8') as f:
         return json.load(f)

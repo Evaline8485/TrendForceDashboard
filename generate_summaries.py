@@ -30,8 +30,9 @@ Coverage (one summary per item, per SRS 4.6):
   - sentiment        one daily sentiment-temperature-and-shift summary
   - engagement       top N highest-engagement topics of the day
 
-The topics the last two name are FR-01's fixed taxonomy (2026-12-28), not
-the K-Means clusters of FR-03's own dashboard - see taxonomy_topics().
+The topics the last two name, and their numbers, are the Sentiment tab's own
+(FR-01's fixed taxonomy since 2026-12-28 - see nlp_sentiment.tag_topics()),
+so both tabs always agree.
 
 Output: analysis/daily_summaries.json
 """
@@ -187,35 +188,17 @@ def summarize_rising_topics():
     return summaries
 
 
-def taxonomy_topics(daily_dashboard):
-    """({topic code: posts}, {topic code: name}) for the posts in the daily
-    dashboard's window, by FR-01's fixed taxonomy (cluster_topics.py), the
-    same topics Rising Topics and Hot News name. A post can count for
-    several topics; posts that match none (most everyday posts) are left out.
-
-    The dashboard's own engagement and heat rankings use nlp_sentiment's
-    K-Means clusters instead, labelled with each cluster's most frequent
-    words. On one day's few hundred posts most clusters are a pair of posts,
-    so on 2026-12-28 the cards named topics like "日至" and "個月 / 年前"."""
-    taxonomy = cluster_topics.load_topic_taxonomy()
-    matchers = cluster_topics.build_topic_matchers(taxonomy)
-    window = daily_dashboard['window']
-    start, end = datetime.fromisoformat(window['start_utc']), datetime.fromisoformat(window['end_utc'])
-    posts_by_topic = {}
-    for p in cluster_topics.load_posts():
-        ts = nlp_sentiment.parse_ts(p['timestamp'])
-        if ts is None or not start <= ts <= end:
-            continue
-        for code in cluster_topics.classify_post_topics(p.get('raw_text') or p['text'], matchers):
-            posts_by_topic.setdefault(code, []).append(p)
-    return posts_by_topic, {t['code']: t['name'] for t in taxonomy}
+def real_topics(rows):
+    """A Sentiment ranking without its last row, the catch-all for posts that
+    matched no topic."""
+    return [r for r in rows if not r.get('is_catchall')]
 
 
-def summarize_sentiment(daily_dashboard, heat_top):
-    """heat_top: the hottest topic's widget_temperature_bar entry, or None."""
+def summarize_sentiment(daily_dashboard):
     w = daily_dashboard['widgets']
     overview = w['sentiment_overview']
     curve = w['sentiment_trend_curve']
+    heat_top = next(iter(real_topics(w['temperature_bar'])), None)
 
     total = overview['total_posts']
     share = overview['sentiment_share']
@@ -264,10 +247,11 @@ def is_own_account(platform, handle):
     return handle in cluster_topics.PLATFORM_ACCOUNTS.get(platform, {}).get('own', [])
 
 
-def summarize_engagement(ranking):
-    """ranking: nlp_sentiment.widget_top_engagement_ranking's list, highest first."""
+def summarize_engagement(daily_dashboard):
+    ranking = [r for r in real_topics(daily_dashboard['widgets']['top_engagement_ranking'])
+               if r['total_engagement'] > 0][:TOP_N_ENGAGEMENT]
     summaries = []
-    for i, r in enumerate([r for r in ranking if r['total_engagement'] > 0][:TOP_N_ENGAGEMENT]):
+    for i, r in enumerate(ranking):
         # Name the platform: the same handle can be two different accounts
         # (X's TrendForce and LinkedIn's TrendForce).
         account = f"{r['top_account']}（{r['top_account_platform']}）"
@@ -301,14 +285,11 @@ def main():
     with open(nlp_sentiment.range_out_file('1d'), encoding='utf-8') as f:
         daily_dashboard = json.load(f)
 
-    posts_by_topic, topic_names = taxonomy_topics(daily_dashboard)
-    heat = nlp_sentiment.widget_temperature_bar(posts_by_topic, topic_names)
-
     summaries = []
     summaries.extend(summarize_hot_news())
     summaries.extend(summarize_rising_topics())
-    summaries.extend(summarize_sentiment(daily_dashboard, heat[0] if heat else None))
-    summaries.extend(summarize_engagement(nlp_sentiment.widget_top_engagement_ranking(posts_by_topic, topic_names)))
+    summaries.extend(summarize_sentiment(daily_dashboard))
+    summaries.extend(summarize_engagement(daily_dashboard))
 
     for i, s in enumerate(summaries):
         s['id'] = f"{s['category']}-{i}"
