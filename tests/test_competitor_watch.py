@@ -18,6 +18,18 @@ import competitor_watch as cw
 
 TW = timezone(timedelta(hours=8))
 NODE = shutil.which('node')
+GENERATOR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'generate_dashboard.py')
+
+
+def sentiment_search_js():
+    """The Sentiment tab's keyword search (renderKeywordResults), cut out of
+    the page template in generate_dashboard.py - an f-string, so its braces
+    are doubled there."""
+    with open(GENERATOR, encoding='utf-8') as f:
+        src = f.read()
+    start = src.index('  function renderKeywordResults(range) {{')
+    end = src.index('\n  }}\n', start) + len('\n  }}\n')
+    return src[start:end].replace('{{', '{').replace('}}', '}')
 
 
 def entry(handle, ts, text, platform='X', is_own=False, url=None, **extra):
@@ -116,13 +128,15 @@ class PrepareKeywordIndexTests(unittest.TestCase):
         self.assertEqual(post['tp'], ['B'])
         self.assertNotIn('s', post)
 
-    def test_own_posts_are_left_alone(self):
+    def test_own_posts_get_their_text_but_no_topics(self):
+        # 's' lets the Sentiment tab's keyword search find HBM4 in our own
+        # posts too; Topics are only shown for competitors.
         ts = '2026-12-28T10:00:00+08:00'
-        index = [entry('TrendForce', ts, 'HBM outlook', is_own=True)]
-        posts = [raw('TrendForce', ts, 'HBM outlook', 'HBM4 outlook')]
+        index = [entry('TrendForce', ts, 'HBM  outlook', is_own=True)]
+        posts = [raw('TrendForce', ts, 'HBM  outlook', 'HBM4 outlook')]
         [post] = cw.prepare_keyword_index(index, posts, fake_classify, self.KEEP_FROM)
         self.assertNotIn('tp', post)
-        self.assertNotIn('s', post)
+        self.assertEqual(post['s'], 'HBM4 outlook')
 
     def test_inputs_are_not_changed(self):
         ts = '2026-12-28T10:00:00+08:00'
@@ -246,7 +260,8 @@ class BrowserSearchTests(unittest.TestCase):
             "function escapeAttr(s) { return escapeHtml(s).replace(/\"/g, '&quot;'); }",
             'const stub = props => ({ addEventListener() {}, ...props });',
             "const elements = { 'competitor-results': stub({ innerHTML: '' }), 'range-select': stub({ value: '1d' }),"
-            " 'cw-account-pick': stub({ value: '' }), 'cw-topic-pick': stub({ value: '' }) };",
+            " 'cw-account-pick': stub({ value: '' }), 'cw-topic-pick': stub({ value: '' }),"
+            " 'keyword-results': stub({ innerHTML: '' }) };",
             'const document = { getElementById: id => elements[id] || null };',
             cw.COMPETITOR_WATCH_JS,
             'function render(q, range) { currentCompetitorKeyword = q; renderCompetitorResults(range || "1d");'
@@ -335,6 +350,36 @@ class BrowserSearchTests(unittest.TestCase):
         # matched only in the cleaned text: cut from the start, the emoji kept whole
         self.assertEqual(no_match, 'A' * 139 + '😀…')
         self.assertEqual(cells[1][0], 'B' * 140 + '…')  # an account search always starts at the start
+
+    def test_keyword_haystack_covers_every_post_in_index_order(self):
+        posts = [entry('TrendForce', '2026-12-28T10:00:00+08:00', 'hbm  e', s='HBM4E ramps', is_own=True),
+                 entry('FT', '2026-12-28T09:00:00+08:00', 'only cleaned'),
+                 entry('jukan05', '2026-12-28T08:00:00+08:00', 'x', s='2nm')]
+        out = self.run_js('const a = keywordHaystack(); console.log(JSON.stringify({ hay: a, same: a === keywordHaystack() }));',
+                          posts=posts)
+        self.assertEqual(out['hay'], ['hbm4e ramps\nhbm  e', '\nonly cleaned', '2nm\nx'])
+        self.assertTrue(out['same'])  # built once, then reused
+
+    def test_sentiment_keyword_search_finds_words_with_digits(self):
+        # The cleaned 'text' has no digits, so HBM4 used to find nothing there.
+        # The first post is outside the window: the search must still read
+        # each post's own haystack entry, not one shifted by the time filter.
+        posts = [entry('FT', '2026-12-20T10:00:00+08:00', 'hbm  old news', s='HBM4 old news'),
+                 entry('TrendForce', '2026-12-28T10:00:00+08:00', 'hbm  outlook', s='HBM4 outlook', is_own=True),
+                 entry('jukan05', '2026-12-28T09:00:00+08:00', 'samsung hbm', s='Samsung HBM4'),
+                 entry('FT', '2026-12-28T08:00:00+08:00', 'chip tariffs')]  # no 's': the cleaned text still counts
+        out = self.run_js(sentiment_search_js() + """
+          let currentKeyword = '';
+          const results = kw => { currentKeyword = kw; renderKeywordResults("1d"); return elements["keyword-results"].innerHTML; };
+          console.log(JSON.stringify([results("HBM4"), results("Tariffs"), results("hbm5"), results("a<b")]));""",
+                          posts=posts)
+        hbm4, tariffs, none, markup = out
+        self.assertIn('2 post(s) mention "hbm4"', hbm4)
+        self.assertIn('<td>TrendForce</td>', hbm4)
+        self.assertIn('<td>jukan05</td>', hbm4)
+        self.assertIn('1 post(s) mention "tariffs"', tariffs)
+        self.assertIn('No mentions of "hbm5"', none)
+        self.assertIn('No mentions of "a&lt;b"', markup)  # the typed keyword is shown as text
 
     def test_keyword_search_still_matches_post_text(self):
         html = self.run_js('console.log(JSON.stringify([render("TARIFF"), render("tariff", "1q"), render("zzz")]));')

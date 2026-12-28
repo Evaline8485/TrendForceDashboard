@@ -6,17 +6,17 @@ selected time range, in time order, with each post's link.
 
 The page has no backend, so the search runs in the browser over the post
 index generate_dashboard.py embeds (KEYWORD_POSTS, from keyword_index.json).
-This module adds what the browser cannot work out by itself, on competitor
-posts only:
+This module adds what the browser cannot work out by itself:
 
-- 'tp': the post's Topic codes, from the same taxonomy (topic_taxonomy.json)
-  and the same raw-text matching that Rising Trends (fuzzy_trend.py) and
-  cluster_topics.py use. Omitted when no Topic matches.
-- 's': the post as written (links removed, whitespace collapsed). The
-  index's own 'text' is cleaned - digits and punctuation removed, so
-  "HBM4E ... 16-Hi" reads "HBM E ...   Hi" - which is no good for reading,
-  and a keyword search for HBM4, 2nm or GB300 could never match it. The
-  keyword search here looks in both.
+- 'tp', on competitor posts: the post's Topic codes, from the same taxonomy
+  (topic_taxonomy.json) and the same raw-text matching that Rising Trends
+  (fuzzy_trend.py) and cluster_topics.py use. Omitted when no Topic matches.
+- 's', on every post: the post as written (links removed, whitespace
+  collapsed). The index's own 'text' is cleaned - digits and punctuation
+  removed, so "HBM4E ... 16-Hi" reads "HBM E ...   Hi" - which is no good
+  for reading, and a keyword search for HBM4, 2nm or GB300 could never
+  match it. Both keyword searches (this tab's and, since 2026-12-28 too,
+  the Sentiment tab's) look in 's' and 'text' through keywordHaystack().
 
 It also drops posts older than the widest time range. Both searches that
 read the index (this one and the Sentiment tab's keyword search) filter to
@@ -25,7 +25,8 @@ were 18,543 of 39,646 posts, about 9 MB of a 21 MB page.
 
 COMPETITOR_WATCH_JS defines renderCompetitorResults(range) and
 currentCompetitorKeyword, which generate_dashboard.py's applyRange() and
-input listener call, and expects KEYWORD_POSTS, RANGE_BOUNDS, CW_TOPICS,
+input listener call, and keywordHaystack(), which the Sentiment tab's
+keyword search calls too. It expects KEYWORD_POSTS, RANGE_BOUNDS, CW_TOPICS,
 CW_ACCOUNTS, escapeHtml and escapeAttr to exist on the page.
 """
 import html
@@ -83,11 +84,12 @@ def _is_older(entry, keep_from):
 
 
 def _annotate(entry, raw, classify):
-    text = (raw.get('raw_text') or raw.get('text')) if raw else entry.get('text')
     extra = {}
-    codes = classify(text or '')
-    if codes:
-        extra['tp'] = list(codes)
+    if not entry.get('is_own'):
+        text = (raw.get('raw_text') or raw.get('text')) if raw else entry.get('text')
+        codes = classify(text or '')
+        if codes:
+            extra['tp'] = list(codes)
     shown = display_text(raw.get('raw_text')) if raw else ''
     if shown:
         extra['s'] = shown
@@ -95,8 +97,8 @@ def _annotate(entry, raw, classify):
 
 
 def prepare_keyword_index(keyword_index, raw_posts, classify, keep_from=None):
-    """A new list for the page: posts older than keep_from left out, and each
-    competitor post given 'tp' and 's'. Neither input is changed.
+    """A new list for the page: posts older than keep_from left out, every
+    post given 's' and each competitor post 'tp'. Neither input is changed.
 
     raw_posts are cluster_topics.load_posts() rows; a keyword-index entry is
     matched to its row on (platform, handle, timestamp, cleaned text), the key
@@ -106,9 +108,6 @@ def prepare_keyword_index(keyword_index, raw_posts, classify, keep_from=None):
     prepared = []
     for entry in keyword_index:
         if _is_older(entry, keep_from):
-            continue
-        if entry.get('is_own'):
-            prepared.append(entry)
             continue
         raw = raw_by_key.get((entry.get('platform'), entry.get('handle'), entry.get('ts'), entry.get('text')))
         prepared.append(_annotate(entry, raw, classify))
@@ -232,17 +231,22 @@ _JS = r"""
   const CW_NO_TOPIC = '-';
   const CW_HINT = __CW_HINT__;
   const CW_TOPIC_BY_CODE = Object.fromEntries(CW_TOPICS.map(t => [t.code, t]));
+  // What a keyword is looked for in, per KEYWORD_POSTS entry: the post as
+  // written ('s', which keeps HBM4 / 2nm) and the cleaned text, lowercased.
+  // Built on the first keyword search and shared with the Sentiment tab's.
+  // Cached on the function itself, so calling it never hits a TDZ error
+  // whatever order the page's scripts run in.
+  function keywordHaystack() {
+    if (!keywordHaystack.cache) {
+      keywordHaystack.cache = KEYWORD_POSTS.map(p => `${p.s || ''}\n${p.text || ''}`.toLowerCase());
+    }
+    return keywordHaystack.cache;
+  }
   // Facebook timestamps carry microseconds; trim to milliseconds so every
-  // browser's Date.parse accepts them. A keyword is looked for in the post
-  // as written ('s', which keeps HBM4 / 2nm) and in the cleaned text.
+  // browser's Date.parse accepts them. i points back into KEYWORD_POSTS.
   const CW_POSTS = KEYWORD_POSTS
-    .filter(p => !p.is_own)
-    .map(p => ({
-      p,
-      t: Date.parse(String(p.ts).replace(/(\.\d{3})\d+/, '$1')),
-      hay: `${p.s || ''}\n${p.text || ''}`.toLowerCase(),
-    }))
-    .filter(r => !Number.isNaN(r.t));
+    .map((p, i) => ({ p, i, t: Date.parse(String(p.ts).replace(/(\.\d{3})\d+/, '$1')) }))
+    .filter(r => !r.p.is_own && !Number.isNaN(r.t));
   const CW_DAY_KEY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit' });
   const CW_DAY_LABEL = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', weekday: 'short', month: 'short', day: 'numeric' });
   const CW_TIME = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit' });
@@ -285,7 +289,7 @@ _JS = r"""
   function cwHit(query, r) {
     if (query.mode === 'account') return String(r.p.handle).toLowerCase() === query.handle.toLowerCase();
     if (query.mode === 'topic') return (r.p.tp || []).includes(query.topic.code);
-    return r.hay.includes(query.kw);
+    return keywordHaystack()[r.i].includes(query.kw);
   }
 
   function cwMatches(query, startMs, endMs) {

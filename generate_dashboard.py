@@ -1102,7 +1102,10 @@ def main():
   // FR-03-04/05/06: no backend to query on demand (static site), so
   // mention counts / platform share / platform ranking are computed live
   // in the browser over the embedded KEYWORD_POSTS index, filtered to
-  // whichever range window is currently selected.
+  // whichever range window is currently selected. The keyword is looked
+  // for in the post as written too (keywordHaystack, competitor_watch.py) -
+  // the cleaned text alone has no digits, so HBM4 or 2nm found nothing
+  // (2026-12-28).
   let currentKeyword = '';
 
   function renderKeywordResults(range) {{
@@ -1119,13 +1122,14 @@ def main():
       return;
     }}
     const start = new Date(bounds.start), end = new Date(bounds.end);
-    const matches = KEYWORD_POSTS.filter(p => {{
+    const haystack = keywordHaystack();
+    const matches = KEYWORD_POSTS.filter((p, i) => {{
       const t = new Date(p.ts);
-      return t >= start && t <= end && p.text.toLowerCase().includes(kw);
+      return t >= start && t <= end && haystack[i].includes(kw);
     }});
 
     if (matches.length === 0) {{
-      container.innerHTML = `<p class="empty">No mentions of "${{kw}}" in this time range.</p>`;
+      container.innerHTML = `<p class="empty">No mentions of "${{escapeHtml(kw)}}" in this time range.</p>`;
       return;
     }}
 
@@ -1172,7 +1176,7 @@ def main():
     }}).join('');
 
     container.innerHTML = `
-      <p class="muted">${{total}} post(s) mention "${{kw}}" in this window.</p>
+      <p class="muted">${{total}} post(s) mention "${{escapeHtml(kw)}}" in this window.</p>
       <div class="col-2">
         <div>
           <h3>Competitor mentions (FR-03-04)</h3>
