@@ -3,12 +3,16 @@
     {
       "id": "M",
       "label": "台股市場",
-      "size": 4,
+      "size": 9,
       "accounts": {
-        "ctee.fans": 4
+        "ctee.fans": 7,
+        "yutinghaosfinance": 1,
+        "clubhousetechjob": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 67
+        "ctee.fans": 106,
+        "yutinghaosfinance": 142,
+        "clubhousetechjob": 5
       }
     },
     {
@@ -38,23 +42,25 @@
     {
       "id": "K",
       "label": "AI 模型 / 應用",
-      "size": 2,
+      "size": 3,
       "accounts": {
-        "yutinghaosfinance": 2
+        "yutinghaosfinance": 3
       },
       "engagement_by_account": {
-        "yutinghaosfinance": 800
+        "yutinghaosfinance": 1005
       }
     },
     {
       "id": "N",
       "label": "地緣政治 / 政策",
-      "size": 2,
+      "size": 3,
       "accounts": {
+        "technewsinside": 1,
         "ctee.fans": 1,
         "yutinghaosfinance": 1
       },
       "engagement_by_account": {
+        "technewsinside": 0,
         "ctee.fans": 3,
         "yutinghaosfinance": 140
       }
@@ -62,12 +68,27 @@
     {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 1,
+      "size": 2,
       "accounts": {
-        "ctee.fans": 1
+        "ctee.fans": 1,
+        "clubhousetechjob": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 4
+        "ctee.fans": 4,
+        "clubhousetechjob": 255
+      }
+    },
+    {
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
+      "size": 2,
+      "accounts": {
+        "ctee.fans": 1,
+        "TrendForce": 1
+      },
+      "engagement_by_account": {
+        "ctee.fans": 19,
+        "TrendForce": 1
       }
     },
     {
@@ -115,14 +136,25 @@
       }
     },
     {
-      "id": "O",
-      "label": "邊緣 AI / 新終端",
+      "id": "L",
+      "label": "總經 / Fed",
       "size": 1,
       "accounts": {
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "ctee.fans": 19
+        "ctee.fans": 3
+      }
+    },
+    {
+      "id": "Q",
+      "label": "機器人 / Robotics",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 5
       }
     }
   ],
@@ -164,15 +196,61 @@
       ]
     },
     {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 1005,
+      "competitors_covering": [
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "亞馬遜向AI購物代理妥協，近日宣布與AI新創公司Instinct合作，允許其向使用者推薦亞馬遜平台上的商品，同時也正與Meta及OpenAI洽談合作。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02UGvpwW1yvxVdZLRbbpFJfQFFgE1YcnumeH3VXDfeaSprvTu5FkeWa47GzhdNj2vbl?__cft__[0]=AZhKFyE2tkGxkT3ZV1r46CQo7Eq12WL1BJ5NjCEgMVUE0pKN5fanGTHAixu5JA3rgzl6ymaoq8bSbL-_Z1jbSHxSIoIIXU343R_5ZFVLNurRmLiTzcnWjeTTShbGXpDjH2mJn6-D-DC5_YZabCSA5txGLNqw2Tj3izoWwPTSVn-twvFbk4IcJ566w0U",
+          "timestamp": "2026-12-27T23:34:51.873303+00:00",
+          "interaction": 445
+        },
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "北韓駭客正在大量利用美國AI發動網路攻擊，華爾街日報調查發現，北韓駭客大量利用谷歌Gemini、ChatGPT、Claude及Grok等美國AI工具，協助發動網路攻擊、冒充受害者身分及分析竊取的資料。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02PMnGSLQRxKgVd6MN1UXbWMeTDak2MZ1gJy7D24jskfxHVoRnKyp6NDkF2REQBq7Pl?__cft__[0]=AZg9mGvVpPKo4a6hDt4sEsdSX9xFtDYLQVrxN8O0GsojJaayrdpupqbMMjwtKExwW6NFq6_68GwBmivuv8q4XXvZRgi26PSuRcXFBzzJkthY9PZquzOetVuxAJHWlf5FvDDjCrTruqLdQq4TuZbYdwYvCzxS3y09dI-qK7hWYEvJV6QXeCZBky0LT5c",
+          "timestamp": "2026-12-27T23:34:51.873303+00:00",
+          "interaction": 355
+        },
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "AI agent全球使用量增，韓國AI代理人Pickle也因此爆紅，六人新創兩個月吸引150萬日活躍用戶，讓AI正式走入韓國人日常生活。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid0nVyW1adrtUABE2J45xNb5SMDjNBrKpu7ycb9KUKDrfC3GGtRSTF9uGTQhUfQt9i5l?__cft__[0]=AZhl9wyGAhZ50dpAhVkUfexAZsNbgc08zqIXwJ6CXSGiLnE4tsNZKgXeB5v-7uGiRbdSE6CPKgUqUpMeC7h47uD1wVgeK1U8g0ZVFdvjebX7zzXeSBv7RQRL_FUjK9DrxVdmAMPg-l5A1-RHfFpOQK_CA3tZD0XgGDqfUvu_lM-WVmRHgIVAVHUjwp4",
+          "timestamp": "2026-12-28T03:13:00.065075+00:00",
+          "interaction": 205
+        }
+      ]
+    },
+    {
       "cluster_id": "M",
       "label": "台股市場",
       "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 67,
+      "competitor_count": 9,
+      "competitor_engagement": 253,
       "competitors_covering": [
-        "ctee.fans"
+        "ctee.fans",
+        "yutinghaosfinance",
+        "clubhousetechjob"
       ],
       "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/videos/1718483183396175/?__cft__[0]=AZhT_qYQ4Sy0B2OwowS24u-N_b_KjBSME23o_P76KJJYayGT6LclC4ZPwvrGNc34G5zzoUPam3zrbrDabkabBLCeNyMA75u8Oy7WAyIRdAU4GfxxRanVmMmXmSpAVLa_3MPLCjfeMe-rVM7pEgruCwEFuQjHErpaUR7eh1jyZHeo19vicrceQ0cK_EnmiKf-13ZdVw",
+          "timestamp": "2026-12-28T03:13:00.065075+00:00",
+          "interaction": 142
+        },
         {
           "handle": "ctee.fans",
           "platform": "Facebook",
@@ -192,18 +270,42 @@
         {
           "handle": "ctee.fans",
           "platform": "Facebook",
+          "text": "【12／28盤前掃描】\n✔︎\n 台股封關周 決戰4萬點…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0NrWnkUg6Rdze7oP7BUNyWzFvrHMNakzXGbsR9hFy7yQdVSmSX9UZKtiR5LqZaZRHl?__cft__[0]=AZiYLpuu3tPk70Crs49NpJvgh6twy5ncRwn-h429c2gUootwAL-CluW9mhM0p6PF4Ip4u8PtconOODXLFjWl4z_xP60iaHxvfBExiYd62jieZ2xayxhdw7yZfX2ueuxQFWUKquJpXYDq_ChlT86a4823rYOPECfb9K3TpuxmTlW2ihWMCuUdIc-EWbk",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 17
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台股希望之光要不要先來？為2027年第一道曙光暖場…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0uPTxJwTSs7vjq1VDarz2ByxY6EKM6qghfgsQ3uaKPBH2R8Vb747ckxtwvAdfF4PKl?__cft__[0]=AZhGYj-s4KhtifkSTDnB92LuXMWMnhEqPj9bSIQR6Uyc55jfi_iE285olQIZO6toccixwT76OHQDCh5So_6oRmuF7bh1EXP7g_c-zJ66t1XyIDM5ZWJrKI-JCW19oc0dxytG64LioczSddDdBLMrd7pRtW9plhy5wKmH2QqJyViQACCb_VM9yC9WzZI",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 12
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "【各．位．看．倌．六．萬．點　國泰證期看台股旺到爆】…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0314qmwjCTZG3oaDw8d4cvz3vhdkADhRD8KPgFnwQRXk75NDXQFXVD7wUw6TkMxdHsl?__cft__[0]=AZjPz2_rrHQAh-2-Tw7f_CGI0tCLm29Uad3cv2vNabUCcD7_hVj_316O5ztmgLx_ZShWli-yBEPyXJphmJQoZmSH4Ngbgyk5h8UD_0CPWw8MWyfjbony8UxYh10mq6owzkkyUF3d2ofBXD0oACHIYm9scb-RnLR7v9bfJx3JXfqydaukw5Su0e5fsiA",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 10
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
           "text": "耶誕行情熱燒，不畏長假效應，台股24日飆漲768.89點，順利以38040點，重返3萬8000點大關，台股本周即將迎來封關大典，多頭氣勢能否一路延燒到2027年成市場關注焦點...",
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid0XFvEmkR9uAhafFBymraU2GCioz9AAq5AyFge8rAEt8ScAPxDdR1rNjeCSnvUHB7Cl?__cft__[0]=AZg4GnxzCv_Xxx-3_NdFQWtyiz8L-pXmh-EuxFf6XnAA1JaRICzh6R2MYup2Me0P2HmOA9PoxMa461WpLi-gMQWjW6RvAdgOEgVlYdTVIJTcgoP9y1BMPEcwTQV2y0gjk0WVaen1zq2D_Pj3nhYTgYZnPCO48sgM11uAyOvuOvxfP25knxeVhDLyvMI",
           "timestamp": "2026-12-27T23:32:11.500589+00:00",
           "interaction": 7
         },
         {
-          "handle": "ctee.fans",
+          "handle": "clubhousetechjob",
           "platform": "Facebook",
-          "text": "【各．位．看．倌．六．萬．點　國泰證期看台股旺到爆】\n……\n \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0314qmwjCTZG3oaDw8d4cvz3vhdkADhRD8KPgFnwQRXk75NDXQFXVD7wUw6TkMxdHsl?__cft__[0]=AZitp2mzEOhPhMg8Pjf5NlkQ2crVNa9hdnmSDLMbbK1z8-SJXgwARhs6v6_-LArMTEBFbbhiEwcnyKfIJW0mtTKrChlBjU-rd0cTP21ugmINbTXLJZ5V2xPODdtz_jSM6qkQQb_zcVq-62C1fBBO6CRLoJ6V9VmHiKsU2nwFVrmBpqKbVzf9WiZ07SI",
-          "timestamp": "2026-12-27T23:32:11.500589+00:00",
-          "interaction": 0
+          "text": "AI已經泡沫化了嗎？一天一百點，台股兩萬點？\n……\n \n查看更多",
+          "url": "https://www.facebook.com/reel/1052266577203761/?__cft__[0]=AZhFhA-8-B1w6JbokzJ2-Wtl2NO99KWPhPjiAt6gIJlJPabzDmMT5qGN7lX-dZTwXX8aRMRaE5B4ZHk7RuKuVjRnsjBzXmS5u1WJESRAaA0je3J1dLaQYcl7ox6ZgvzkaYynK72AOqDErFbas-henwCehpm-PQF1HGI46SHyJm02ure0GgRd31q7jjZOAkzIJurvKnU",
+          "timestamp": "2026-12-28T03:53:10.322047+00:00",
+          "interaction": 5
         }
       ]
     }
@@ -246,15 +348,61 @@
       ]
     },
     {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 1005,
+      "competitors_covering": [
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "亞馬遜向AI購物代理妥協，近日宣布與AI新創公司Instinct合作，允許其向使用者推薦亞馬遜平台上的商品，同時也正與Meta及OpenAI洽談合作。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02UGvpwW1yvxVdZLRbbpFJfQFFgE1YcnumeH3VXDfeaSprvTu5FkeWa47GzhdNj2vbl?__cft__[0]=AZhKFyE2tkGxkT3ZV1r46CQo7Eq12WL1BJ5NjCEgMVUE0pKN5fanGTHAixu5JA3rgzl6ymaoq8bSbL-_Z1jbSHxSIoIIXU343R_5ZFVLNurRmLiTzcnWjeTTShbGXpDjH2mJn6-D-DC5_YZabCSA5txGLNqw2Tj3izoWwPTSVn-twvFbk4IcJ566w0U",
+          "timestamp": "2026-12-27T23:34:51.873303+00:00",
+          "interaction": 445
+        },
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "北韓駭客正在大量利用美國AI發動網路攻擊，華爾街日報調查發現，北韓駭客大量利用谷歌Gemini、ChatGPT、Claude及Grok等美國AI工具，協助發動網路攻擊、冒充受害者身分及分析竊取的資料。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02PMnGSLQRxKgVd6MN1UXbWMeTDak2MZ1gJy7D24jskfxHVoRnKyp6NDkF2REQBq7Pl?__cft__[0]=AZg9mGvVpPKo4a6hDt4sEsdSX9xFtDYLQVrxN8O0GsojJaayrdpupqbMMjwtKExwW6NFq6_68GwBmivuv8q4XXvZRgi26PSuRcXFBzzJkthY9PZquzOetVuxAJHWlf5FvDDjCrTruqLdQq4TuZbYdwYvCzxS3y09dI-qK7hWYEvJV6QXeCZBky0LT5c",
+          "timestamp": "2026-12-27T23:34:51.873303+00:00",
+          "interaction": 355
+        },
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "AI agent全球使用量增，韓國AI代理人Pickle也因此爆紅，六人新創兩個月吸引150萬日活躍用戶，讓AI正式走入韓國人日常生活。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid0nVyW1adrtUABE2J45xNb5SMDjNBrKpu7ycb9KUKDrfC3GGtRSTF9uGTQhUfQt9i5l?__cft__[0]=AZhl9wyGAhZ50dpAhVkUfexAZsNbgc08zqIXwJ6CXSGiLnE4tsNZKgXeB5v-7uGiRbdSE6CPKgUqUpMeC7h47uD1wVgeK1U8g0ZVFdvjebX7zzXeSBv7RQRL_FUjK9DrxVdmAMPg-l5A1-RHfFpOQK_CA3tZD0XgGDqfUvu_lM-WVmRHgIVAVHUjwp4",
+          "timestamp": "2026-12-28T03:13:00.065075+00:00",
+          "interaction": 205
+        }
+      ]
+    },
+    {
       "cluster_id": "M",
       "label": "台股市場",
       "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 67,
+      "competitor_count": 9,
+      "competitor_engagement": 253,
       "competitors_covering": [
-        "ctee.fans"
+        "ctee.fans",
+        "yutinghaosfinance",
+        "clubhousetechjob"
       ],
       "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/videos/1718483183396175/?__cft__[0]=AZhT_qYQ4Sy0B2OwowS24u-N_b_KjBSME23o_P76KJJYayGT6LclC4ZPwvrGNc34G5zzoUPam3zrbrDabkabBLCeNyMA75u8Oy7WAyIRdAU4GfxxRanVmMmXmSpAVLa_3MPLCjfeMe-rVM7pEgruCwEFuQjHErpaUR7eh1jyZHeo19vicrceQ0cK_EnmiKf-13ZdVw",
+          "timestamp": "2026-12-28T03:13:00.065075+00:00",
+          "interaction": 142
+        },
         {
           "handle": "ctee.fans",
           "platform": "Facebook",
@@ -274,26 +422,50 @@
         {
           "handle": "ctee.fans",
           "platform": "Facebook",
+          "text": "【12／28盤前掃描】\n✔︎\n 台股封關周 決戰4萬點…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0NrWnkUg6Rdze7oP7BUNyWzFvrHMNakzXGbsR9hFy7yQdVSmSX9UZKtiR5LqZaZRHl?__cft__[0]=AZiYLpuu3tPk70Crs49NpJvgh6twy5ncRwn-h429c2gUootwAL-CluW9mhM0p6PF4Ip4u8PtconOODXLFjWl4z_xP60iaHxvfBExiYd62jieZ2xayxhdw7yZfX2ueuxQFWUKquJpXYDq_ChlT86a4823rYOPECfb9K3TpuxmTlW2ihWMCuUdIc-EWbk",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 17
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "台股希望之光要不要先來？為2027年第一道曙光暖場…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0uPTxJwTSs7vjq1VDarz2ByxY6EKM6qghfgsQ3uaKPBH2R8Vb747ckxtwvAdfF4PKl?__cft__[0]=AZhGYj-s4KhtifkSTDnB92LuXMWMnhEqPj9bSIQR6Uyc55jfi_iE285olQIZO6toccixwT76OHQDCh5So_6oRmuF7bh1EXP7g_c-zJ66t1XyIDM5ZWJrKI-JCW19oc0dxytG64LioczSddDdBLMrd7pRtW9plhy5wKmH2QqJyViQACCb_VM9yC9WzZI",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 12
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "【各．位．看．倌．六．萬．點　國泰證期看台股旺到爆】…… \n查看更多",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0314qmwjCTZG3oaDw8d4cvz3vhdkADhRD8KPgFnwQRXk75NDXQFXVD7wUw6TkMxdHsl?__cft__[0]=AZjPz2_rrHQAh-2-Tw7f_CGI0tCLm29Uad3cv2vNabUCcD7_hVj_316O5ztmgLx_ZShWli-yBEPyXJphmJQoZmSH4Ngbgyk5h8UD_0CPWw8MWyfjbony8UxYh10mq6owzkkyUF3d2ofBXD0oACHIYm9scb-RnLR7v9bfJx3JXfqydaukw5Su0e5fsiA",
+          "timestamp": "2026-12-28T02:32:53.987422+00:00",
+          "interaction": 10
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
           "text": "耶誕行情熱燒，不畏長假效應，台股24日飆漲768.89點，順利以38040點，重返3萬8000點大關，台股本周即將迎來封關大典，多頭氣勢能否一路延燒到2027年成市場關注焦點...",
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid0XFvEmkR9uAhafFBymraU2GCioz9AAq5AyFge8rAEt8ScAPxDdR1rNjeCSnvUHB7Cl?__cft__[0]=AZg4GnxzCv_Xxx-3_NdFQWtyiz8L-pXmh-EuxFf6XnAA1JaRICzh6R2MYup2Me0P2HmOA9PoxMa461WpLi-gMQWjW6RvAdgOEgVlYdTVIJTcgoP9y1BMPEcwTQV2y0gjk0WVaen1zq2D_Pj3nhYTgYZnPCO48sgM11uAyOvuOvxfP25knxeVhDLyvMI",
           "timestamp": "2026-12-27T23:32:11.500589+00:00",
           "interaction": 7
         },
         {
-          "handle": "ctee.fans",
+          "handle": "clubhousetechjob",
           "platform": "Facebook",
-          "text": "【各．位．看．倌．六．萬．點　國泰證期看台股旺到爆】\n……\n \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0314qmwjCTZG3oaDw8d4cvz3vhdkADhRD8KPgFnwQRXk75NDXQFXVD7wUw6TkMxdHsl?__cft__[0]=AZitp2mzEOhPhMg8Pjf5NlkQ2crVNa9hdnmSDLMbbK1z8-SJXgwARhs6v6_-LArMTEBFbbhiEwcnyKfIJW0mtTKrChlBjU-rd0cTP21ugmINbTXLJZ5V2xPODdtz_jSM6qkQQb_zcVq-62C1fBBO6CRLoJ6V9VmHiKsU2nwFVrmBpqKbVzf9WiZ07SI",
-          "timestamp": "2026-12-27T23:32:11.500589+00:00",
-          "interaction": 0
+          "text": "AI已經泡沫化了嗎？一天一百點，台股兩萬點？\n……\n \n查看更多",
+          "url": "https://www.facebook.com/reel/1052266577203761/?__cft__[0]=AZhFhA-8-B1w6JbokzJ2-Wtl2NO99KWPhPjiAt6gIJlJPabzDmMT5qGN7lX-dZTwXX8aRMRaE5B4ZHk7RuKuVjRnsjBzXmS5u1WJESRAaA0je3J1dLaQYcl7ox6ZgvzkaYynK72AOqDErFbas-henwCehpm-PQF1HGI46SHyJm02ure0GgRd31q7jjZOAkzIJurvKnU",
+          "timestamp": "2026-12-28T03:53:10.322047+00:00",
+          "interaction": 5
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-27T15:39:37.741543+00:00",
-    "end_utc": "2026-12-27T23:39:37.741543+00:00",
-    "start_tw": "Dec 27, 23:39",
-    "end_tw": "Dec 28, 07:39"
+    "start_utc": "2026-12-27T19:53:10.322047+00:00",
+    "end_utc": "2026-12-28T03:53:10.322047+00:00",
+    "start_tw": "Dec 28, 03:53",
+    "end_tw": "Dec 28, 11:53"
   }
 }
