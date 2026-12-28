@@ -36,64 +36,61 @@
     },
     "temperature_bar": [
       {
-        "topic_id": 1,
-        "label": "萬點",
+        "topic_id": "M",
+        "label": "台股市場",
         "heat": 90.0,
-        "volume": 2,
-        "engagement": 159,
+        "volume": 5,
+        "engagement": 186,
         "entities": [
+          "曙光",
+          "國泰",
           "封關周"
         ],
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "ai已經泡沫化了嗎",
-        "heat": 55.0,
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
+        "heat": 70.0,
         "volume": 2,
-        "engagement": 10,
+        "engagement": 255,
+        "entities": [
+          "黃仁勳"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "K",
+        "label": "AI 模型 / 應用",
+        "heat": 34.3,
+        "volume": 1,
+        "engagement": 205,
+        "entities": [
+          "韓國"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
+        "heat": 10.3,
+        "volume": 2,
+        "engagement": 1,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 7,
-        "label": "customer / demand / cloud",
-        "heat": 50.0,
-        "volume": 2,
+        "topic_id": "F",
+        "label": "晶圓代工 / 先進製程",
+        "heat": 10.0,
+        "volume": 3,
         "engagement": 0,
         "entities": [],
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "mrf / lu / passed / export",
-        "heat": 50.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "nt / tsmc / impact / tsm",
-        "heat": 50.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 3,
-        "label": "foundry / fab / tsm / amid",
-        "heat": 50.0,
-        "volume": 2,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": 6,
-        "label": "restrictions",
+        "topic_id": "D",
+        "label": "CSP / 資料中心",
         "heat": 10.0,
         "volume": 1,
         "engagement": 0,
@@ -101,17 +98,62 @@
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，28 篇）",
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
         "heat": 10.0,
-        "volume": 28,
-        "engagement": 1267,
+        "volume": 2,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "N",
+        "label": "地緣政治 / 政策",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
         "entities": [
           "美國",
-          "川普",
-          "韓國",
+          "川普"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "Q",
+        "label": "機器人 / Robotics",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 5,
+        "entities": [
+          "宇樹",
+          "炫技"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "L",
+        "label": "總經 / Fed",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 3,
+        "entities": [
+          "美國聯準會",
+          "台灣"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "other",
+        "label": "其他（未歸類，23 篇）",
+        "heat": 10.0,
+        "volume": 23,
+        "engagement": 781,
+        "entities": [
           "京東",
-          "高度集中"
+          "高度集中",
+          "張力",
+          "川普",
+          "美國"
         ],
         "is_catchall": true
       }
@@ -193,8 +235,8 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 2,
-            "label": "mrf / lu / passed / export",
+            "topic_id": "F",
+            "label": "晶圓代工 / 先進製程",
             "count": 1
           }
         ],
@@ -231,8 +273,13 @@
         "engagement": 1,
         "top_topics": [
           {
-            "topic_id": 3,
-            "label": "foundry / fab / tsm / amid",
+            "topic_id": "A",
+            "label": "記憶體 / HBM",
+            "count": 1
+          },
+          {
+            "topic_id": "O",
+            "label": "邊緣 AI / 新終端",
             "count": 1
           }
         ],
@@ -334,7 +381,18 @@
         "net_sentiment": -16.7,
         "post_count": 6,
         "engagement": 202,
-        "top_topics": [],
+        "top_topics": [
+          {
+            "topic_id": "N",
+            "label": "地緣政治 / 政策",
+            "count": 1
+          },
+          {
+            "topic_id": "Q",
+            "label": "機器人 / Robotics",
+            "count": 1
+          }
+        ],
         "top_posts": [
           {
             "handle": "technewsinside",
@@ -366,13 +424,7 @@
         "net_sentiment": 50.0,
         "post_count": 2,
         "engagement": 0,
-        "top_topics": [
-          {
-            "topic_id": 2,
-            "label": "mrf / lu / passed / export",
-            "count": 1
-          }
-        ],
+        "top_topics": [],
         "top_posts": [
           {
             "handle": "FT",
@@ -406,8 +458,13 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 7,
-            "label": "customer / demand / cloud",
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 1
+          },
+          {
+            "topic_id": "A",
+            "label": "記憶體 / HBM",
             "count": 1
           }
         ],
@@ -444,8 +501,13 @@
         "engagement": 63,
         "top_topics": [
           {
-            "topic_id": 1,
-            "label": "萬點",
+            "topic_id": "M",
+            "label": "台股市場",
+            "count": 3
+          },
+          {
+            "topic_id": "L",
+            "label": "總經 / Fed",
             "count": 1
           }
         ],
@@ -482,18 +544,13 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 5,
-            "label": "nt / tsmc / impact / tsm",
+            "topic_id": "F",
+            "label": "晶圓代工 / 先進製程",
             "count": 2
           },
           {
-            "topic_id": 7,
-            "label": "customer / demand / cloud",
-            "count": 1
-          },
-          {
-            "topic_id": 3,
-            "label": "foundry / fab / tsm / amid",
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
             "count": 1
           }
         ],
@@ -530,13 +587,13 @@
         "engagement": 347,
         "top_topics": [
           {
-            "topic_id": 6,
-            "label": "restrictions",
+            "topic_id": "M",
+            "label": "台股市場",
             "count": 1
           },
           {
-            "topic_id": 1,
-            "label": "萬點",
+            "topic_id": "K",
+            "label": "AI 模型 / 應用",
             "count": 1
           }
         ],
@@ -571,7 +628,13 @@
         "net_sentiment": 0.0,
         "post_count": 1,
         "engagement": 0,
-        "top_topics": [],
+        "top_topics": [
+          {
+            "topic_id": "O",
+            "label": "邊緣 AI / 新終端",
+            "count": 1
+          }
+        ],
         "top_posts": [
           {
             "handle": "pequityresearch",
@@ -598,9 +661,14 @@
         "engagement": 823,
         "top_topics": [
           {
-            "topic_id": 4,
-            "label": "ai已經泡沫化了嗎",
-            "count": 2
+            "topic_id": "M",
+            "label": "台股市場",
+            "count": 1
+          },
+          {
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -642,8 +710,256 @@
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 7,
-        "label": "customer / demand / cloud",
+        "topic_id": "M",
+        "label": "台股市場",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "F",
+        "label": "晶圓代工 / 先進製程",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -682,20 +998,20 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -704,70 +1020,8 @@
         ]
       },
       {
-        "topic_id": 2,
-        "label": "mrf / lu / passed / export",
-        "cells": [
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 5,
-        "label": "nt / tsmc / impact / tsm",
+        "topic_id": "D",
+        "label": "CSP / 資料中心",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -806,37 +1060,7 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 3,
-        "label": "foundry / fab / tsm / amid",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
+            "net_sentiment": -100.0,
             "volume": 1
           },
           {
@@ -850,162 +1074,6 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 1,
-        "label": "萬點",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": 4,
-        "label": "ai已經泡沫化了嗎",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
           },
           {
             "net_sentiment": 0.0,
@@ -1017,158 +1085,188 @@
     "coverage_focus_ranking": [
       {
         "handle": "TrendForce",
-        "platform": "X",
-        "top_topic_id": 7,
-        "top_topic_label": "customer / demand / cloud",
+        "platform": "LinkedIn",
+        "top_topic_id": "O",
+        "top_topic_label": "邊緣 AI / 新終端",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
       },
       {
-        "handle": "QQ_Timmy",
-        "platform": "X",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，28 篇）",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "tengyanAI",
-        "platform": "X",
-        "top_topic_id": 6,
-        "top_topic_label": "restrictions",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "FT",
-        "platform": "X",
-        "top_topic_id": 2,
-        "top_topic_label": "mrf / lu / passed / export",
-        "focus_share": 1.0,
-        "post_count": 4,
-        "unclustered_posts": 2
-      },
-      {
-        "handle": "technewsinside",
+        "handle": "yutinghaosfinance",
         "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，28 篇）",
-        "focus_share": 1.0,
-        "post_count": 5,
-        "unclustered_posts": 5
+        "top_topic_id": "M",
+        "top_topic_label": "台股市場",
+        "focus_share": 0.5,
+        "post_count": 2,
+        "unclustered_posts": 0
       },
       {
         "handle": "ctee.fans",
         "platform": "Facebook",
-        "top_topic_id": 1,
-        "top_topic_label": "萬點",
-        "focus_share": 1.0,
+        "top_topic_id": "M",
+        "top_topic_label": "台股市場",
+        "focus_share": 0.429,
         "post_count": 7,
-        "unclustered_posts": 6
-      },
-      {
-        "handle": "yutinghaosfinance",
-        "platform": "Facebook",
-        "top_topic_id": 1,
-        "top_topic_label": "萬點",
-        "focus_share": 1.0,
-        "post_count": 2,
-        "unclustered_posts": 1
-      },
-      {
-        "handle": "clubhousetechjob",
-        "platform": "Facebook",
-        "top_topic_id": 4,
-        "top_topic_label": "ai已經泡沫化了嗎",
-        "focus_share": 1.0,
-        "post_count": 5,
         "unclustered_posts": 3
-      },
-      {
-        "handle": "TrendForce",
-        "platform": "LinkedIn",
-        "top_topic_id": 0,
-        "top_topic_label": "其他（未分群，28 篇）",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 1
       },
       {
         "handle": "dnystedt",
         "platform": "X",
-        "top_topic_id": 5,
-        "top_topic_label": "nt / tsmc / impact / tsm",
-        "focus_share": 0.667,
+        "top_topic_id": "F",
+        "top_topic_label": "晶圓代工 / 先進製程",
+        "focus_share": 0.333,
         "post_count": 9,
-        "unclustered_posts": 6
+        "unclustered_posts": 5
       },
       {
         "handle": "pequityresearch",
         "platform": "X",
-        "top_topic_id": 7,
-        "top_topic_label": "customer / demand / cloud",
-        "focus_share": 0.5,
+        "top_topic_id": "O",
+        "top_topic_label": "邊緣 AI / 新終端",
+        "focus_share": 0.25,
         "post_count": 4,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "technewsinside",
+        "platform": "Facebook",
+        "top_topic_id": "N",
+        "top_topic_label": "地緣政治 / 政策",
+        "focus_share": 0.2,
+        "post_count": 5,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "clubhousetechjob",
+        "platform": "Facebook",
+        "top_topic_id": "M",
+        "top_topic_label": "台股市場",
+        "focus_share": 0.2,
+        "post_count": 5,
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "FT",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 4,
+        "unclustered_posts": 4
+      },
+      {
+        "handle": "tengyanAI",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 2,
         "unclustered_posts": 2
+      },
+      {
+        "handle": "TrendForce",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 1,
+        "unclustered_posts": 1
+      },
+      {
+        "handle": "QQ_Timmy",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 1,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 1,
-        "label": "萬點",
-        "total_engagement": 159,
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
+        "total_engagement": 255,
         "post_count": 2,
+        "top_account": "clubhousetechjob",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 255,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "K",
+        "label": "AI 模型 / 應用",
+        "total_engagement": 205,
+        "post_count": 1,
+        "top_account": "yutinghaosfinance",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 205,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "M",
+        "label": "台股市場",
+        "total_engagement": 186,
+        "post_count": 5,
         "top_account": "yutinghaosfinance",
         "top_account_platform": "Facebook",
         "top_account_engagement": 142,
         "is_catchall": false
       },
       {
-        "topic_id": 4,
-        "label": "ai已經泡沫化了嗎",
-        "total_engagement": 10,
-        "post_count": 2,
-        "top_account": "clubhousetechjob",
+        "topic_id": "Q",
+        "label": "機器人 / Robotics",
+        "total_engagement": 5,
+        "post_count": 1,
+        "top_account": "technewsinside",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 10,
+        "top_account_engagement": 5,
         "is_catchall": false
       },
       {
-        "topic_id": 7,
-        "label": "customer / demand / cloud",
-        "total_engagement": 0,
+        "topic_id": "L",
+        "label": "總經 / Fed",
+        "total_engagement": 3,
+        "post_count": 1,
+        "top_account": "ctee.fans",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 3,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
+        "total_engagement": 1,
         "post_count": 2,
         "top_account": "TrendForce",
+        "top_account_platform": "LinkedIn",
+        "top_account_engagement": 1,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "F",
+        "label": "晶圓代工 / 先進製程",
+        "total_engagement": 0,
+        "post_count": 3,
+        "top_account": "dnystedt",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 6,
-        "label": "restrictions",
+        "topic_id": "D",
+        "label": "CSP / 資料中心",
         "total_engagement": 0,
         "post_count": 1,
-        "top_account": "tengyanAI",
+        "top_account": "dnystedt",
         "top_account_platform": "X",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 2,
-        "label": "mrf / lu / passed / export",
-        "total_engagement": 0,
-        "post_count": 2,
-        "top_account": "FT",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": 5,
-        "label": "nt / tsmc / impact / tsm",
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
         "total_engagement": 0,
         "post_count": 2,
         "top_account": "dnystedt",
@@ -1177,23 +1275,23 @@
         "is_catchall": false
       },
       {
-        "topic_id": 3,
-        "label": "foundry / fab / tsm / amid",
+        "topic_id": "N",
+        "label": "地緣政治 / 政策",
         "total_engagement": 0,
-        "post_count": 2,
-        "top_account": "dnystedt",
-        "top_account_platform": "X",
+        "post_count": 1,
+        "top_account": "technewsinside",
+        "top_account_platform": "Facebook",
         "top_account_engagement": 0,
         "is_catchall": false
       },
       {
-        "topic_id": 0,
-        "label": "其他（未分群，28 篇）",
-        "total_engagement": 1267,
-        "post_count": 28,
+        "topic_id": "other",
+        "label": "其他（未歸類，23 篇）",
+        "total_engagement": 781,
+        "post_count": 23,
         "top_account": "clubhousetechjob",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 813,
+        "top_account_engagement": 563,
         "is_catchall": true
       }
     ],

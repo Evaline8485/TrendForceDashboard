@@ -34,16 +34,44 @@
     },
     "temperature_bar": [
       {
-        "topic_id": 0,
-        "label": "ai已經泡沫化了嗎",
-        "heat": 50.0,
-        "volume": 7,
-        "engagement": 823,
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
+        "heat": 90.0,
+        "volume": 1,
+        "engagement": 255,
         "entities": [
-          "文組進國防工業",
           "黃仁勳"
         ],
         "is_catchall": false
+      },
+      {
+        "topic_id": "M",
+        "label": "台股市場",
+        "heat": 11.6,
+        "volume": 1,
+        "engagement": 5,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
+        "heat": 10.0,
+        "volume": 1,
+        "engagement": 0,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "other",
+        "label": "其他（未歸類，4 篇）",
+        "heat": 10.0,
+        "volume": 4,
+        "engagement": 563,
+        "entities": [
+          "文組進國防工業"
+        ],
+        "is_catchall": true
       }
     ],
     "named_entities": [
@@ -156,8 +184,8 @@
         "engagement": 0,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "ai已經泡沫化了嗎",
+            "topic_id": "O",
+            "label": "邊緣 AI / 新終端",
             "count": 1
           }
         ],
@@ -221,9 +249,14 @@
         "engagement": 823,
         "top_topics": [
           {
-            "topic_id": 0,
-            "label": "ai已經泡沫化了嗎",
-            "count": 5
+            "topic_id": "M",
+            "label": "台股市場",
+            "count": 1
+          },
+          {
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -333,8 +366,8 @@
     ],
     "topic_sentiment_heatmap": [
       {
-        "topic_id": 0,
-        "label": "ai已經泡沫化了嗎",
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
         "cells": [
           {
             "net_sentiment": 0.0,
@@ -369,8 +402,132 @@
             "volume": 0
           },
           {
-            "net_sentiment": -40.0,
-            "volume": 5
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "M",
+        "label": "台股市場",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -397,19 +554,10 @@
     ],
     "coverage_focus_ranking": [
       {
-        "handle": "QQ_Timmy",
-        "platform": "X",
-        "top_topic_id": 0,
-        "top_topic_label": "ai已經泡沫化了嗎",
-        "focus_share": 1.0,
-        "post_count": 1,
-        "unclustered_posts": 0
-      },
-      {
         "handle": "pequityresearch",
         "platform": "X",
-        "top_topic_id": 0,
-        "top_topic_label": "ai已經泡沫化了嗎",
+        "top_topic_id": "O",
+        "top_topic_label": "邊緣 AI / 新終端",
         "focus_share": 1.0,
         "post_count": 1,
         "unclustered_posts": 0
@@ -417,23 +565,62 @@
       {
         "handle": "clubhousetechjob",
         "platform": "Facebook",
-        "top_topic_id": 0,
-        "top_topic_label": "ai已經泡沫化了嗎",
-        "focus_share": 1.0,
+        "top_topic_id": "M",
+        "top_topic_label": "台股市場",
+        "focus_share": 0.2,
         "post_count": 5,
-        "unclustered_posts": 0
+        "unclustered_posts": 3
+      },
+      {
+        "handle": "QQ_Timmy",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 1,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
-        "topic_id": 0,
-        "label": "ai已經泡沫化了嗎",
-        "total_engagement": 823,
-        "post_count": 7,
+        "topic_id": "B",
+        "label": "GPU / AI 加速器",
+        "total_engagement": 255,
+        "post_count": 1,
         "top_account": "clubhousetechjob",
         "top_account_platform": "Facebook",
-        "top_account_engagement": 823,
+        "top_account_engagement": 255,
         "is_catchall": false
+      },
+      {
+        "topic_id": "M",
+        "label": "台股市場",
+        "total_engagement": 5,
+        "post_count": 1,
+        "top_account": "clubhousetechjob",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 5,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "O",
+        "label": "邊緣 AI / 新終端",
+        "total_engagement": 0,
+        "post_count": 1,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 0,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "other",
+        "label": "其他（未歸類，4 篇）",
+        "total_engagement": 563,
+        "post_count": 4,
+        "top_account": "clubhousetechjob",
+        "top_account_platform": "Facebook",
+        "top_account_engagement": 563,
+        "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
