@@ -28,7 +28,10 @@ Coverage (one summary per item, per SRS 4.6):
   - hot_news         top N Hot News stories of the last 24 hours
   - rising_topic     top N FR-02 rising topics across platforms
   - sentiment        one daily sentiment-temperature-and-shift summary
-  - engagement       top N FR-03 highest-engagement topics
+  - engagement       top N highest-engagement topics of the day
+
+The topics the last two name are FR-01's fixed taxonomy (2026-12-28), not
+the K-Means clusters of FR-03's own dashboard - see taxonomy_topics().
 
 Output: analysis/daily_summaries.json
 """
@@ -36,6 +39,7 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 
+import cluster_topics
 import nlp_sentiment
 
 BASE = os.path.dirname(__file__)
@@ -183,11 +187,35 @@ def summarize_rising_topics():
     return summaries
 
 
-def summarize_sentiment(daily_dashboard):
+def taxonomy_topics(daily_dashboard):
+    """({topic code: posts}, {topic code: name}) for the posts in the daily
+    dashboard's window, by FR-01's fixed taxonomy (cluster_topics.py), the
+    same topics Rising Topics and Hot News name. A post can count for
+    several topics; posts that match none (most everyday posts) are left out.
+
+    The dashboard's own engagement and heat rankings use nlp_sentiment's
+    K-Means clusters instead, labelled with each cluster's most frequent
+    words. On one day's few hundred posts most clusters are a pair of posts,
+    so on 2026-12-28 the cards named topics like "日至" and "個月 / 年前"."""
+    taxonomy = cluster_topics.load_topic_taxonomy()
+    matchers = cluster_topics.build_topic_matchers(taxonomy)
+    window = daily_dashboard['window']
+    start, end = datetime.fromisoformat(window['start_utc']), datetime.fromisoformat(window['end_utc'])
+    posts_by_topic = {}
+    for p in cluster_topics.load_posts():
+        ts = nlp_sentiment.parse_ts(p['timestamp'])
+        if ts is None or not start <= ts <= end:
+            continue
+        for code in cluster_topics.classify_post_topics(p.get('raw_text') or p['text'], matchers):
+            posts_by_topic.setdefault(code, []).append(p)
+    return posts_by_topic, {t['code']: t['name'] for t in taxonomy}
+
+
+def summarize_sentiment(daily_dashboard, heat_top):
+    """heat_top: the hottest topic's widget_temperature_bar entry, or None."""
     w = daily_dashboard['widgets']
     overview = w['sentiment_overview']
     curve = w['sentiment_trend_curve']
-    heat_top = w['temperature_bar'][0] if w['temperature_bar'] else None
 
     total = overview['total_posts']
     share = overview['sentiment_share']
@@ -230,26 +258,30 @@ def summarize_sentiment(daily_dashboard):
     }]
 
 
-def summarize_engagement(daily_dashboard):
-    ranking = daily_dashboard['widgets']['top_engagement_ranking'][:TOP_N_ENGAGEMENT]
+def is_own_account(platform, handle):
+    """By platform as well as handle: the same name can be our account on
+    one platform and someone else's on another."""
+    return handle in cluster_topics.PLATFORM_ACCOUNTS.get(platform, {}).get('own', [])
+
+
+def summarize_engagement(ranking):
+    """ranking: nlp_sentiment.widget_top_engagement_ranking's list, highest first."""
     summaries = []
-    for i, r in enumerate(ranking):
+    for i, r in enumerate([r for r in ranking if r['total_engagement'] > 0][:TOP_N_ENGAGEMENT]):
+        # Name the platform: the same handle can be two different accounts
+        # (X's TrendForce and LinkedIn's TrendForce).
+        account = f"{r['top_account']}（{r['top_account_platform']}）"
+        own = is_own_account(r['top_account_platform'], r['top_account'])
+        share_pct = round(r['top_account_engagement'] / r['total_engagement'] * 100)
+        rank = '互動最高議題' if i == 0 else f'互動第{i + 1}高議題'
         clauses = [
-            f"互動最高議題為「{r['label']}」",
+            f"{rank}為「{r['label']}」",
             f"累計互動{fmt_int(r['total_engagement'])}, 發文{r['post_count']}篇",
+            f"{'自家帳號' if own else ''}{account}貢獻其中{share_pct}%互動, 為該議題主要聲量來源",
+            # Telling the team to copy its own posts would say nothing.
+            "建議延續此議題報導, 維持自家聲量優勢" if own
+            else f"建議參考{r['top_account']}內容方向, 延伸相關報導承接討論熱度",
         ]
-        if r.get('top_account'):
-            share_pct = round(r['top_account_engagement'] / r['total_engagement'] * 100) if r['total_engagement'] else 0
-            # Name the platform on first mention: the same handle can be two
-            # different accounts (X's TrendForce and LinkedIn's TrendForce).
-            # Rankings written before nlp_sentiment.py added the field have no
-            # platform, so fall back to the bare handle rather than fail.
-            platform = r.get('top_account_platform')
-            account = f"{r['top_account']}（{platform}）" if platform else r['top_account']
-            clauses.append(f"{account}貢獻其中{share_pct}%互動, 為該議題主要聲量來源")
-            clauses.append(f"建議參考{r['top_account']}內容方向, 延伸相關報導承接討論熱度")
-        else:
-            clauses.append("建議延伸相關報導, 承接既有討論熱度")
         text, points = compose_summary(clauses, closing_idx=i)
         summaries.append({
             'category': 'engagement',
@@ -269,11 +301,14 @@ def main():
     with open(nlp_sentiment.range_out_file('1d'), encoding='utf-8') as f:
         daily_dashboard = json.load(f)
 
+    posts_by_topic, topic_names = taxonomy_topics(daily_dashboard)
+    heat = nlp_sentiment.widget_temperature_bar(posts_by_topic, topic_names)
+
     summaries = []
     summaries.extend(summarize_hot_news())
     summaries.extend(summarize_rising_topics())
-    summaries.extend(summarize_sentiment(daily_dashboard))
-    summaries.extend(summarize_engagement(daily_dashboard))
+    summaries.extend(summarize_sentiment(daily_dashboard, heat[0] if heat else None))
+    summaries.extend(summarize_engagement(nlp_sentiment.widget_top_engagement_ranking(posts_by_topic, topic_names)))
 
     for i, s in enumerate(summaries):
         s['id'] = f"{s['category']}-{i}"
