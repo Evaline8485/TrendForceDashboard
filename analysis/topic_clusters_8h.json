@@ -1,16 +1,52 @@
 {
   "clusters": [
     {
-      "id": "D",
-      "label": "CSP / 資料中心",
+      "id": "A",
+      "label": "記憶體 / HBM",
       "size": 6,
       "accounts": {
-        "pequityresearch": 2,
-        "technewsinside": 4
+        "TrendForce": 1,
+        "statementdog": 1,
+        "pequityresearch": 1,
+        "NikkeiAsia": 1,
+        "technewsinside": 1,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
+        "TrendForce": 0,
+        "statementdog": 0,
         "pequityresearch": 0,
-        "technewsinside": 34
+        "NikkeiAsia": 0,
+        "technewsinside": 36,
+        "ctee.fans": 8
+      }
+    },
+    {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 6,
+      "accounts": {
+        "dnystedt": 4,
+        "pequityresearch": 1,
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 0,
+        "pequityresearch": 0,
+        "technewsinside": 131
+      }
+    },
+    {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 5,
+      "accounts": {
+        "dnystedt": 2,
+        "pequityresearch": 3
+      },
+      "engagement_by_account": {
+        "dnystedt": 0,
+        "pequityresearch": 0
       }
     },
     {
@@ -25,20 +61,16 @@
       }
     },
     {
-      "id": "A",
-      "label": "記憶體 / HBM",
+      "id": "D",
+      "label": "CSP / 資料中心",
       "size": 4,
       "accounts": {
-        "pequityresearch": 1,
-        "NikkeiAsia": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1
+        "dnystedt": 1,
+        "technewsinside": 3
       },
       "engagement_by_account": {
-        "pequityresearch": 0,
-        "NikkeiAsia": 0,
-        "technewsinside": 36,
-        "ctee.fans": 8
+        "dnystedt": 0,
+        "technewsinside": 27
       }
     },
     {
@@ -50,6 +82,21 @@
       },
       "engagement_by_account": {
         "technewsinside": 155
+      }
+    },
+    {
+      "id": "H",
+      "label": "網通 / 光通訊",
+      "size": 3,
+      "accounts": {
+        "jukan05": 1,
+        "dnystedt": 1,
+        "pequityresearch": 1
+      },
+      "engagement_by_account": {
+        "jukan05": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0
       }
     },
     {
@@ -65,30 +112,6 @@
         "tphuang": 0,
         "technewsinside": 36,
         "ctee.fans": 12
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
-      "size": 2,
-      "accounts": {
-        "pequityresearch": 2
-      },
-      "engagement_by_account": {
-        "pequityresearch": 0
-      }
-    },
-    {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 2,
-      "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 0,
-        "technewsinside": 131
       }
     },
     {
@@ -118,10 +141,10 @@
       "label": "ASIC / 自研晶片",
       "size": 1,
       "accounts": {
-        "pequityresearch": 1
+        "dnystedt": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 0
+        "dnystedt": 0
       }
     },
     {
@@ -136,14 +159,25 @@
       }
     },
     {
-      "id": "H",
-      "label": "網通 / 光通訊",
+      "id": "G",
+      "label": "IC 設計",
       "size": 1,
       "accounts": {
-        "pequityresearch": 1
+        "dnystedt": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 0
+        "dnystedt": 0
+      }
+    },
+    {
+      "id": "I",
+      "label": "電源 / 電力設備",
+      "size": 1,
+      "accounts": {
+        "dnystedt": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 0
       }
     }
   ],
@@ -201,39 +235,145 @@
       ]
     },
     {
-      "cluster_id": "A",
-      "label": "記憶體 / HBM",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 8,
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
+      "competitor_count": 5,
+      "competitor_engagement": 0,
       "competitors_covering": [
-        "pequityresearch",
-        "NikkeiAsia",
-        "ctee.fans"
+        "dnystedt",
+        "pequityresearch"
       ],
       "sample_posts": [
         {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "美國國防部28日公布，已決議將中國記憶體晶片製造商長鑫存儲（CXMT）移出涉嫌協助中國軍方的企業名單，但仍強調，未來若取得更多證據，會保留重新將其列入名單的權利。",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0hku99NotWwtNn74eh1aVjhpsUMhswcZt8kx5BJptgJmbYFCXiKsbUtJBJwyXMfzl?__cft__[0]=AZiVuhQAauPJyCuCejKEn0NASZ0y-czuvOCs9EtShqQ790ufL35s5LhoH1L1yuBb1DYT2expf7R_lTL4y1Dd7sZQ_6zVY9O6eVUmULe4LYUOnTb93v1ZB6HyweNEKb4eaXECAx8Cmw61BreYOT--QeXbe2BBI5OQ2ycytkeAl_67iWawyJJDeoeC_tg",
-          "timestamp": "2026-12-29T00:59:24.431280+00:00",
-          "interaction": 8
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC's 2nm family capacity, including for A16, is so tight that Nvidia had to adjust the design of the next-gen Feynman GPU (likely change nodes for supporting chiplets), the Economic Daily News reports, citing unnamed supply chain sources. Meta is said to have joined the queue for TSMC 2nm, which r",
+          "url": "https://x.com/dnystedt/status/2137725717731500034",
+          "timestamp": "2026-12-29T09:41:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
+          "url": "https://x.com/dnystedt/status/2137725049339777157",
+          "timestamp": "2026-12-29T09:39:03.000+08:00",
+          "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Analyst Go Eui-young of iM Securities states the DRAM supply shortage is expected to ease due to delays in data center investments, and revised their 2028 operating profit forecast for Samsung Electronics from KRW 750 trillion to KRW 599 trillion.   Nevertheless, he projected, Show more",
-          "url": "https://x.com/pequityresearch/status/2137644757514097073",
-          "timestamp": "2026-12-29T04:20:00.000+08:00",
+          "text": "Cantor Fitzgerald: \"We believe custom silicon grows to ~50 % of units by CY30 (which includes AVGO, MRVL, MTEK and others). Unit deployments at Frontier models are set to move meaningfully higher in CY27.\"   $NVDA $ANT $AVGO $AMD $MRVL $AMZN $GOOGL",
+          "url": "https://x.com/pequityresearch/status/2137735354274971658",
+          "timestamp": "2026-12-29T10:20:00.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "NikkeiAsia",
+          "handle": "pequityresearch",
           "platform": "X",
-          "text": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
-          "url": "https://x.com/NikkeiAsia/status/2137668160023130298",
-          "timestamp": "2026-12-29T05:52:59.000+08:00",
+          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
+          "url": "https://x.com/pequityresearch/status/2137690055711850800",
+          "timestamp": "2026-12-29T07:20:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
+          "url": "https://x.com/pequityresearch/status/2137659856588869713",
+          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 5,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan aims to lead the world in silicon photonics and raise its global share to 50% from 30% by 2031, via a “National Team” of 20 supply chain companies including MediaTek, UMC, Foxconn and ASE, media report. Another goal is completion of a 12.8 Tbps optical transceiver module by 2029. $UMC $ASX #S",
+          "url": "https://x.com/dnystedt/status/2137729628521513266",
+          "timestamp": "2026-12-29T09:57:15.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC's 2nm family capacity, including for A16, is so tight that Nvidia had to adjust the design of the next-gen Feynman GPU (likely change nodes for supporting chiplets), the Economic Daily News reports, citing unnamed supply chain sources. Meta is said to have joined the queue for TSMC 2nm, which r",
+          "url": "https://x.com/dnystedt/status/2137725717731500034",
+          "timestamp": "2026-12-29T09:41:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Meanwhile, some mature-node chip foundry prices are set to rise about 20% in Q1 2027, the Economic Daily News reports, citing unnamed supply-chain sources. Surging demand for power management chips (PMICs) in AI servers is a key driver, while Powerchip says orders are already shifting from China to ",
+          "url": "https://x.com/dnystedt/status/2137725219741864217",
+          "timestamp": "2026-12-29T09:39:44.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
+          "url": "https://x.com/dnystedt/status/2137725049339777157",
+          "timestamp": "2026-12-29T09:39:03.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
+          "url": "https://x.com/pequityresearch/status/2137659856588869713",
+          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "H",
+      "label": "網通 / 光通訊",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "According to mainland Chinese media reports, some vendors have recently raised optical transceiver prices due to component shortages. Prices are reportedly up 10% for 800G modules and 25–30% for 1.6T modules.  Sources at several optical transceiver manufacturers confirmed that Show more",
+          "url": "https://x.com/jukan05/status/2137712165557793231",
+          "timestamp": "2026-12-29T08:47:51.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan aims to lead the world in silicon photonics and raise its global share to 50% from 30% by 2031, via a “National Team” of 20 supply chain companies including MediaTek, UMC, Foxconn and ASE, media report. Another goal is completion of a 12.8 Tbps optical transceiver module by 2029. $UMC $ASX #S",
+          "url": "https://x.com/dnystedt/status/2137729628521513266",
+          "timestamp": "2026-12-29T09:57:15.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "3P expert call on CPO and NPO demand:  Q01: Looking ahead to 2027 to 2028, what is the volume ramp pace of CPO and NPO? What are the core driving factors and preconditions?  CPO already started mass production in June to July 2026, and 2026 output is expected to be about 5,000 Show more",
+          "url": "https://x.com/pequityresearch/status/2137720485496385736",
+          "timestamp": "2026-12-29T09:20:55.000+08:00",
           "interaction": 0
         }
       ]
@@ -293,48 +433,154 @@
       ]
     },
     {
-      "cluster_id": "A",
-      "label": "記憶體 / HBM",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 8,
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
+      "competitor_count": 5,
+      "competitor_engagement": 0,
       "competitors_covering": [
-        "pequityresearch",
-        "NikkeiAsia",
-        "ctee.fans"
+        "dnystedt",
+        "pequityresearch"
       ],
       "sample_posts": [
         {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "美國國防部28日公布，已決議將中國記憶體晶片製造商長鑫存儲（CXMT）移出涉嫌協助中國軍方的企業名單，但仍強調，未來若取得更多證據，會保留重新將其列入名單的權利。",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0hku99NotWwtNn74eh1aVjhpsUMhswcZt8kx5BJptgJmbYFCXiKsbUtJBJwyXMfzl?__cft__[0]=AZiVuhQAauPJyCuCejKEn0NASZ0y-czuvOCs9EtShqQ790ufL35s5LhoH1L1yuBb1DYT2expf7R_lTL4y1Dd7sZQ_6zVY9O6eVUmULe4LYUOnTb93v1ZB6HyweNEKb4eaXECAx8Cmw61BreYOT--QeXbe2BBI5OQ2ycytkeAl_67iWawyJJDeoeC_tg",
-          "timestamp": "2026-12-29T00:59:24.431280+00:00",
-          "interaction": 8
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC's 2nm family capacity, including for A16, is so tight that Nvidia had to adjust the design of the next-gen Feynman GPU (likely change nodes for supporting chiplets), the Economic Daily News reports, citing unnamed supply chain sources. Meta is said to have joined the queue for TSMC 2nm, which r",
+          "url": "https://x.com/dnystedt/status/2137725717731500034",
+          "timestamp": "2026-12-29T09:41:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
+          "url": "https://x.com/dnystedt/status/2137725049339777157",
+          "timestamp": "2026-12-29T09:39:03.000+08:00",
+          "interaction": 0
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Analyst Go Eui-young of iM Securities states the DRAM supply shortage is expected to ease due to delays in data center investments, and revised their 2028 operating profit forecast for Samsung Electronics from KRW 750 trillion to KRW 599 trillion.   Nevertheless, he projected, Show more",
-          "url": "https://x.com/pequityresearch/status/2137644757514097073",
-          "timestamp": "2026-12-29T04:20:00.000+08:00",
+          "text": "Cantor Fitzgerald: \"We believe custom silicon grows to ~50 % of units by CY30 (which includes AVGO, MRVL, MTEK and others). Unit deployments at Frontier models are set to move meaningfully higher in CY27.\"   $NVDA $ANT $AVGO $AMD $MRVL $AMZN $GOOGL",
+          "url": "https://x.com/pequityresearch/status/2137735354274971658",
+          "timestamp": "2026-12-29T10:20:00.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "NikkeiAsia",
+          "handle": "pequityresearch",
           "platform": "X",
-          "text": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
-          "url": "https://x.com/NikkeiAsia/status/2137668160023130298",
-          "timestamp": "2026-12-29T05:52:59.000+08:00",
+          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
+          "url": "https://x.com/pequityresearch/status/2137690055711850800",
+          "timestamp": "2026-12-29T07:20:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
+          "url": "https://x.com/pequityresearch/status/2137659856588869713",
+          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "own_count": 1,
+      "competitor_count": 5,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan aims to lead the world in silicon photonics and raise its global share to 50% from 30% by 2031, via a “National Team” of 20 supply chain companies including MediaTek, UMC, Foxconn and ASE, media report. Another goal is completion of a 12.8 Tbps optical transceiver module by 2029. $UMC $ASX #S",
+          "url": "https://x.com/dnystedt/status/2137729628521513266",
+          "timestamp": "2026-12-29T09:57:15.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC's 2nm family capacity, including for A16, is so tight that Nvidia had to adjust the design of the next-gen Feynman GPU (likely change nodes for supporting chiplets), the Economic Daily News reports, citing unnamed supply chain sources. Meta is said to have joined the queue for TSMC 2nm, which r",
+          "url": "https://x.com/dnystedt/status/2137725717731500034",
+          "timestamp": "2026-12-29T09:41:42.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Meanwhile, some mature-node chip foundry prices are set to rise about 20% in Q1 2027, the Economic Daily News reports, citing unnamed supply-chain sources. Surging demand for power management chips (PMICs) in AI servers is a key driver, while Powerchip says orders are already shifting from China to ",
+          "url": "https://x.com/dnystedt/status/2137725219741864217",
+          "timestamp": "2026-12-29T09:39:44.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
+          "url": "https://x.com/dnystedt/status/2137725049339777157",
+          "timestamp": "2026-12-29T09:39:03.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
+          "url": "https://x.com/pequityresearch/status/2137659856588869713",
+          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "cluster_id": "H",
+      "label": "網通 / 光通訊",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 0,
+      "competitors_covering": [
+        "jukan05",
+        "dnystedt",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "According to mainland Chinese media reports, some vendors have recently raised optical transceiver prices due to component shortages. Prices are reportedly up 10% for 800G modules and 25–30% for 1.6T modules.  Sources at several optical transceiver manufacturers confirmed that Show more",
+          "url": "https://x.com/jukan05/status/2137712165557793231",
+          "timestamp": "2026-12-29T08:47:51.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan aims to lead the world in silicon photonics and raise its global share to 50% from 30% by 2031, via a “National Team” of 20 supply chain companies including MediaTek, UMC, Foxconn and ASE, media report. Another goal is completion of a 12.8 Tbps optical transceiver module by 2029. $UMC $ASX #S",
+          "url": "https://x.com/dnystedt/status/2137729628521513266",
+          "timestamp": "2026-12-29T09:57:15.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "3P expert call on CPO and NPO demand:  Q01: Looking ahead to 2027 to 2028, what is the volume ramp pace of CPO and NPO? What are the core driving factors and preconditions?  CPO already started mass production in June to July 2026, and 2026 output is expected to be about 5,000 Show more",
+          "url": "https://x.com/pequityresearch/status/2137720485496385736",
+          "timestamp": "2026-12-29T09:20:55.000+08:00",
           "interaction": 0
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-29T01:32:56+08:00",
-    "end_utc": "2026-12-29T09:32:56+08:00",
-    "start_tw": "Dec 29, 01:32",
-    "end_tw": "Dec 29, 09:32"
+    "start_utc": "2026-12-29T04:31:19+08:00",
+    "end_utc": "2026-12-29T12:31:19+08:00",
+    "start_tw": "Dec 29, 04:31",
+    "end_tw": "Dec 29, 12:31"
   }
 }
