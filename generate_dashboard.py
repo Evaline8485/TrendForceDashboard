@@ -13,6 +13,9 @@ is missing, e.g. before the first pipeline run):
                                             Hot News sources' Topic ranking above
                                             them, from hot_news_<range>.json)
   analysis/sentiment_dashboard_<range>.json FR-03 widgets, one per range
+  mentions_data/scored.json                 who names TrendForce on X and LinkedIn
+                                            (in the Sentiment tab's heatmap panel),
+                                            see mentions.py
   analysis/daily_summaries.json            FR-06 executive summaries
   analysis/account_status.json             FR-05 account status
   analysis/video_ranking.json              X Video Ranking (replaces the old FR-04
@@ -51,6 +54,7 @@ from hot_news_render import (HOT_NEWS_RANGES, HOT_NEWS_CSS, HOT_NEWS_JS, render_
                              window_caption as hot_news_window_caption)
 from competitor_watch import (COMPETITOR_WATCH_CSS, COMPETITOR_WATCH_JS, build_competitor_watch,
                               competitor_accounts, render_search_panel, script_json)
+from mentions_view import MENTIONS_CSS, MENTIONS_JS, cell_title, heatmap_rows, load_mentions, page_data, render_block
 # Daily Summaries cards: bullet lists, and source menus on Hot News items.
 from daily_summaries_view import SUMMARIES_CSS, SUMMARIES_JS, hot_events_index, render_summary_grid
 
@@ -203,7 +207,9 @@ def render_rising_topics(data):
     return ''.join(sections)
 
 
-def render_sentiment(data):
+def render_sentiment(data, mentions=None, range_key=''):
+    """mentions: mentions_view.load_mentions() - who names TrendForce on X and
+    LinkedIn, shown in the heatmap panel (2026-12-29)."""
     if not data:
         return '<p class="empty">No FR-03 data yet — run nlp_sentiment.py.</p>'
     w = data['widgets']
@@ -239,7 +245,9 @@ def render_sentiment(data):
       for name, s in slots.items())
 
     trend_html = render_trend_curve(w['sentiment_trend_curve'])
-    heatmap_html = render_topic_heatmap(w.get('topic_sentiment_heatmap', []), w['sentiment_trend_curve'])
+    curve = w['sentiment_trend_curve']
+    heatmap_html = (render_topic_heatmap(w.get('topic_sentiment_heatmap', []), curve, heatmap_rows(mentions, curve))
+                    + render_block(mentions, range_key, range_window(data)))
 
     # Platform column: the same handle on two platforms is two accounts
     # (X's and LinkedIn's TrendForce) and gets two rows. A dash until
@@ -474,9 +482,34 @@ HEATMAP_ROW_H = 32
 # desktop card without scrolling (tests/test_page_layout.py checks both).
 HEATMAP_LABEL_W = 168
 HEATMAP_CELL_GAP = 2
+HEATMAP_GROUP_H = 28    # a group's heading line
+HEATMAP_GROUP_GAP = 10  # between the mentions rows and the topic rows
 
 
-def render_topic_heatmap(rows, curve):
+def heatmap_label(y, text):
+    return (f'<text x="{HEATMAP_LABEL_W - 12}" y="{y + HEATMAP_ROW_H / 2 + 4}" '
+            f'text-anchor="end" class="heatmap-row-label">{esc(text)}</text>')
+
+
+def heatmap_heading(y, text):
+    return f'<text x="0" y="{y + 18}" class="heatmap-group-label">{esc(text)}</text>'
+
+
+def heatmap_cell(x, y, cell, max_vol, title):
+    """One cell: colour = net sentiment (grey when no tone could be read),
+    shade = volume. A dashed outline marks a slot that was not fully collected."""
+    vol, net = cell['volume'], cell['net_sentiment']
+    opacity = 0.06 if vol == 0 else min(vol / max_vol, 1.0) * 0.82 + 0.12
+    color = ('var(--muted-dim)' if net is None and vol else
+             'var(--status-good)' if (net or 0) >= 0 else 'var(--status-critical)')
+    box = (f'x="{x}" y="{y + HEATMAP_CELL_GAP}" width="{TREND_BUCKET_W - HEATMAP_CELL_GAP}" '
+           f'height="{HEATMAP_ROW_H - HEATMAP_CELL_GAP * 2}"')
+    outline = (f'<rect x="{x + 0.5}" y="{y + HEATMAP_CELL_GAP + 0.5}" width="{TREND_BUCKET_W - HEATMAP_CELL_GAP - 1}" '
+               f'height="{HEATMAP_ROW_H - HEATMAP_CELL_GAP * 2 - 1}" class="heatmap-partial"/>') if cell.get('partial') else ''
+    return f'<rect {box} fill="{color}" opacity="{round(opacity, 2)}"><title>{esc(title)}</title></rect>{outline}'
+
+
+def render_topic_heatmap(rows, curve, mention_rows=()):
     """Topic x Time heatmap (2026-08-13) - the main trend curve nets every
     topic's sentiment together, so "topic A turned negative while topic B
     turned positive" cancels into a flat line above. Splits it back apart:
@@ -487,35 +520,47 @@ def render_topic_heatmap(rows, curve):
     site-wide average didn't. Cell detail is a native SVG <title> tooltip
     (matches the supplied mockup's own choice) rather than the richer
     JS popover the main curve uses - a single number + volume doesn't
-    need it."""
-    if not rows or not curve:
+    need it.
+
+    mention_rows (2026-12-29, mentions_view.heatmap_rows()) come first, under
+    their own heading: posts by anyone that name TrendForce, one row per
+    platform. Each has its own shade scale, since X has several times
+    LinkedIn's volume and neither compares with the tracked accounts'."""
+    if not curve or not (rows or mention_rows):
         return '<p class="empty">Not enough data to plot a topic heatmap.</p>'
 
     n = len(curve)
-    max_vol = max((c['volume'] for r in rows for c in r['cells']), default=0) or 1
+    slot_ends = [datetime.fromisoformat(b['bucket_end']).astimezone(TAIWAN_TZ).strftime('%b %d, %H:%M') + ' TW'
+                 for b in curve]
 
     def x_for(i):
         return HEATMAP_LABEL_W + i * TREND_BUCKET_W
 
-    cells, row_labels = [], []
-    for r_idx, row in enumerate(rows):
-        y = r_idx * HEATMAP_ROW_H
-        label = row['label'] if len(row['label']) <= 22 else row['label'][:22] + '…'
-        row_labels.append(f'<text x="{HEATMAP_LABEL_W - 12}" y="{y + HEATMAP_ROW_H / 2 + 4}" '
-                           f'text-anchor="end" class="heatmap-row-label">{esc(label)}</text>')
-        for i, cell in enumerate(row['cells']):
-            vol, net = cell['volume'], cell['net_sentiment']
-            opacity = 0.06 if vol == 0 else min(vol / max_vol, 1.0) * 0.82 + 0.12
-            color = 'var(--status-good)' if net >= 0 else 'var(--status-critical)'
-            bucket_end_tw = datetime.fromisoformat(curve[i]['bucket_end']).astimezone(TAIWAN_TZ)
-            title = (f"{row['label']} · {bucket_end_tw.strftime('%b %d, %H:%M')} TW\n"
-                     f"Net sentiment {net:+.0f} · {vol} post(s)")
-            cells.append(
-                f'<rect x="{x_for(i)}" y="{y + HEATMAP_CELL_GAP}" width="{TREND_BUCKET_W - HEATMAP_CELL_GAP}" '
-                f'height="{HEATMAP_ROW_H - HEATMAP_CELL_GAP * 2}" fill="{color}" opacity="{round(opacity, 2)}">'
-                f'<title>{esc(title)}</title></rect>')
+    cells, row_labels, y = [], [], 0
+    if mention_rows:
+        row_labels.append(heatmap_heading(y, 'Posts by others that name TrendForce'))
+        y += HEATMAP_GROUP_H
+        for row in mention_rows:
+            row_labels.append(heatmap_label(y, row['label']))
+            busiest = max(c['volume'] for c in row['cells']) or 1
+            cells += [heatmap_cell(x_for(i), y, cell, busiest, cell_title(row['label'], cell, slot_ends[i]))
+                      for i, cell in enumerate(row['cells'])]
+            y += HEATMAP_ROW_H
+        if rows:
+            y += HEATMAP_GROUP_GAP
+            row_labels.append(heatmap_heading(y, 'Topics in the posts of the accounts we track'))
+            y += HEATMAP_GROUP_H
 
-    grid_h = len(rows) * HEATMAP_ROW_H
+    max_vol = max((c['volume'] for r in rows for c in r['cells']), default=0) or 1
+    for row in rows:
+        row_labels.append(heatmap_label(y, row['label'] if len(row['label']) <= 22 else row['label'][:22] + '…'))
+        cells += [heatmap_cell(x_for(i), y, cell, max_vol,
+                               f"{row['label']} · {slot_ends[i]}\n"
+                               f"Net sentiment {cell['net_sentiment']:+.0f} · {cell['volume']} post(s)")
+                  for i, cell in enumerate(row['cells'])]
+        y += HEATMAP_ROW_H
+
+    grid_h = y
     total_h = grid_h + 52
     date_labels = []
     for i, b in enumerate(curve):
@@ -534,11 +579,15 @@ def render_topic_heatmap(rows, curve):
       {''.join(row_labels)}
       {''.join(date_labels)}
     </svg>"""
+    partial_key = ('<span><span class="legend-dashed"></span>Not every post of that time slot was collected</span>'
+                   if any(c['partial'] for r in mention_rows for c in r['cells']) else '')
+    shade = 'Shade = volume, X and LinkedIn each on their own scale' if mention_rows else 'Shade = volume'
     return f"""
     <div class="trend-legend">
       <span><span class="legend-dot" style="background:var(--status-good)"></span>Net sentiment positive</span>
       <span><span class="legend-dot" style="background:var(--status-critical)"></span>Net sentiment negative</span>
-      <span class="muted">Shade = volume &middot; hover any cell for the exact value</span>
+      {partial_key}
+      <span class="muted">{shade} &middot; hover any cell for the exact value</span>
     </div>
     <div class="trend-chart-wrap"><div class="trend-chart">{svg}</div></div>"""
 
@@ -596,9 +645,17 @@ def render_accounts(data):
     return accounts_panel + request_panel
 
 
+def range_window(data):
+    """{'start', 'end'} of an analysis file's time window, or None."""
+    window = (data or {}).get('window')
+    return {'start': window['start_utc'], 'end': window['end_utc']} if window else None
+
+
 def main():
     os.makedirs(DOCS_DIR, exist_ok=True)
 
+    mentions = load_mentions()
+    mention_windows = {}
     hot_html_by_range = {}
     hot_news_by_range = {}
     hot_caption_by_range = {}
@@ -622,7 +679,9 @@ def main():
         # (2026-12-08). '' when the range has no Hot News file.
         rising_html_by_range[range_key] = (render_hot_news_topic_ranking(hot_news)
                                            + render_rising_topics(fuzzy_trends))
-        sentiment_html_by_range[range_key] = render_sentiment(sentiment_dashboard)
+        sentiment_html_by_range[range_key] = render_sentiment(sentiment_dashboard, mentions, range_key)
+        if range_key in FR03_RANGES:
+            mention_windows[range_key] = range_window(sentiment_dashboard)
 
         # All three scripts anchor "now" to the latest *scraped post*, not
         # wall-clock time, so the window is spelled out explicitly here -
@@ -704,6 +763,7 @@ def main():
     keyword_index_json = script_json(keyword_index)
     cw_topics_json = script_json(cw_topics)
     cw_accounts_json = script_json(cw_accounts)
+    mentions_json = script_json(page_data(mentions, mention_windows))
     # script_json, not json.dumps: VIDEO_RANKING carries raw tweet text, and a
     # tweet containing "</script>" would otherwise end the page's script early.
     video_ranking_json = script_json(
@@ -921,6 +981,7 @@ def main():
 {HOT_NEWS_CSS}
 {COMPETITOR_WATCH_CSS}
 {SUMMARIES_CSS}
+{MENTIONS_CSS}
   .heat-hot {{ color: var(--red); font-weight: 700; }}
   .heat-warm {{ color: var(--yellow); font-weight: 600; }}
   .heat-cold {{ color: var(--muted); }}
@@ -1050,6 +1111,7 @@ def main():
   const KEYWORD_POSTS = {keyword_index_json};
   const CW_TOPICS = {cw_topics_json};
   const CW_ACCOUNTS = {cw_accounts_json};
+  const MENTIONS = {mentions_json};
   const VIDEO_RANKING = {video_ranking_json};
 
   function escapeHtml(s) {{ const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }}
@@ -1464,6 +1526,7 @@ def main():
 
 {COMPETITOR_WATCH_JS}
 {SUMMARIES_JS}
+{MENTIONS_JS}
   const VIDEO_METRIC_LABELS = {{ views: 'Views', likes: 'Likes', retweets: 'Reposts' }};
   const MAX_VIDEO_RESULTS = 30;
 
@@ -1545,6 +1608,7 @@ def main():
     const input = document.getElementById('keyword-input');
     if (input) input.value = currentKeyword;
     renderKeywordResults(range);
+    renderMentions();
     const competitorInput = document.getElementById('competitor-keyword-input');
     if (competitorInput) competitorInput.value = currentCompetitorKeyword;
     renderCompetitorResults(range);

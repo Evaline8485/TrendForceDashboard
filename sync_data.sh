@@ -160,5 +160,19 @@ if [ -f "$TWITTER_SRC/csv/video_discovery.csv" ]; then
   synced=$((synced + 1))
 fi
 
+# Optional: who names TrendForce on X and LinkedIn (scrape_mentions.js and
+# scrape_mentions_linkedin.js, 2026-12-29), for mentions.py. Git-ignored on
+# both sides: these are other people's posts. No file until a search has run.
+mkdir -p mentions_data
+for src in "$TWITTER_SRC/mentions_data/x.json" "$LINKEDIN_SRC/mentions_data/linkedin.json"; do
+  if [ -f "$src" ]; then
+    dest="mentions_data/$(basename "$src")"
+    tmp="$dest.tmp.$$"
+    cp "$src" "$tmp"
+    mv "$tmp" "$dest"
+    synced=$((synced + 1))
+  fi
+done
+
 echo "sync_data: synced $synced account file(s), $missing missing"
 [ "$missing" -eq 0 ]

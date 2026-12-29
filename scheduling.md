@@ -54,6 +54,22 @@
 #   (/opt/homebrew/bin/python3, not /usr/bin/python3: Apple's stub can pop
 #   up the Command Line Tools installer.)
 #
+# Who names TrendForce (Sentiment tab, heatmap panel; since 2026-12-29):
+#   collected by the sibling repos, at the end of runs they already had -
+#     X         scrape_mentions.js, in TrendforceTwitterScraper/run_daily.sh
+#               (00:30 / 08:30 / 12:30 / 16:30)
+#     LinkedIn  scrape_mentions_linkedin.js, in TrendforceLinkedinScraper/
+#               run_own_accounts.sh (09:15 / 21:15)
+#   Each search reads back to where the last one stopped, so a missed run
+#   loses nothing; longer gaps are filled by the next runs (X up to 7 days
+#   back, LinkedIn up to 4). sync_data.sh copies the two files to
+#   mentions_data/ (git-ignored), mentions.py works out tone and Topics
+#   before generate_dashboard.py in every job, mentions_view.py draws them.
+#   Problems are only logged: "[WARN] ... mentions" in either scraper's
+#   cron.log or in pipeline.log. Time slots that were not read completely
+#   have a dashed outline on the page.
+#   Tests: python3 -m unittest tests.test_mentions
+#
 # To (re)install after editing a plist:
 #   plutil -lint ~/Library/LaunchAgents/com.elainekao.trendforcedash-<job>.plist
 #   launchctl bootout gui/$(id -u)/com.elainekao.trendforcedash-<job>

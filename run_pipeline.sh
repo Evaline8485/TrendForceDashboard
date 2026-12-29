@@ -160,6 +160,14 @@ case "$JOB" in
     ;;
 esac
 
+# Who names TrendForce on X and LinkedIn (2026-12-29): works out tone and
+# Topics of the posts sync_data.sh just copied, for the Sentiment tab's
+# heatmap panel. Not a run_step, like Hot News above: if it fails the page
+# keeps the last list, which is not worth an alert.
+if ! python3 mentions.py; then
+  echo "[WARN] mentions failed (not alerted - the page keeps the last list)"
+fi
+
 # Regenerate the dashboard (docs/index.html) after every job so it always
 # reflects whichever analysis files that job just refreshed.
 run_step "generate_dashboard" generate_dashboard.py
