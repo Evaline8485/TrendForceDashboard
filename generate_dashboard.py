@@ -470,7 +470,9 @@ def render_trend_curve(curve):
 
 
 HEATMAP_ROW_H = 32
-HEATMAP_LABEL_W = 190
+# Fits the longest taxonomy topic name, and lets a 14-column chart fit a
+# desktop card without scrolling (tests/test_page_layout.py checks both).
+HEATMAP_LABEL_W = 168
 HEATMAP_CELL_GAP = 2
 
 
@@ -888,8 +890,12 @@ def main():
   }}
   .remove-account-btn.confirming:hover {{ background: var(--red); }}
   .empty {{ color: var(--muted); font-style: italic; font-size: 14px; padding: 8px 2px; }}
-  .col-2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }}
+  /* minmax(0, ...), not 1fr: a 480px table scrolls inside its card instead of
+     stretching the page, which zoomed the whole page out on a phone. Two
+     cards need 1,110px plus a scrollbar; below that they stack. */
+  .col-2 {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }}
   .col-2 > .panel {{ margin-bottom: 0; }}
+  @media (max-width: 1130px) {{ .col-2 {{ grid-template-columns: minmax(0, 1fr); }} }}
   .card-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }}
   .rising-card {{
     background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 0;
@@ -945,9 +951,12 @@ def main():
   .seg button.on {{ background: var(--text); color: var(--surface); }}
   .trend-chart-wrap {{
     overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 0 4px;
-    display: flex; justify-content: center;
+    display: flex;
   }}
-  .trend-chart {{ display: block; }}
+  /* Auto margins centre a chart that fits. justify-content: center on the
+     frame also pushed a wider one (any phone) off the left edge, where it
+     can't be scrolled to - the heatmap lost its topic names there. */
+  .trend-chart {{ display: block; margin: 0 auto; }}
   .trend-svg {{ display: block; }}
   .trend-zero-line {{ stroke: var(--border); stroke-width: 1.4; }}
   .trend-grid-line {{ stroke: var(--border-soft); stroke-width: 1; stroke-dasharray: 2 4; }}
@@ -969,7 +978,6 @@ def main():
   .heatmap-row-label {{ font-size: 14px; fill: var(--text); }}
   @media (max-width: 800px) {{
     header, nav, main {{ padding-left: 18px; padding-right: 18px; }}
-    .col-2 {{ grid-template-columns: 1fr; }}
     .panel {{ padding: 14px 16px; }}
   }}
   @media print {{
