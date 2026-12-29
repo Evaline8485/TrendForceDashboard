@@ -25,6 +25,23 @@
       }
     },
     {
+      "id": "A",
+      "label": "記憶體 / HBM",
+      "size": 4,
+      "accounts": {
+        "pequityresearch": 1,
+        "NikkeiAsia": 1,
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "pequityresearch": 0,
+        "NikkeiAsia": 0,
+        "technewsinside": 36,
+        "ctee.fans": 8
+      }
+    },
+    {
       "id": "K",
       "label": "AI 模型 / 應用",
       "size": 4,
@@ -33,34 +50,6 @@
       },
       "engagement_by_account": {
         "technewsinside": 155
-      }
-    },
-    {
-      "id": "A",
-      "label": "記憶體 / HBM",
-      "size": 3,
-      "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 0,
-        "technewsinside": 36,
-        "ctee.fans": 8
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
-      "size": 3,
-      "accounts": {
-        "tphuang": 1,
-        "pequityresearch": 2
-      },
-      "engagement_by_account": {
-        "tphuang": 0,
-        "pequityresearch": 0
       }
     },
     {
@@ -76,6 +65,17 @@
         "tphuang": 0,
         "technewsinside": 36,
         "ctee.fans": 12
+      }
+    },
+    {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 2,
+      "accounts": {
+        "pequityresearch": 2
+      },
+      "engagement_by_account": {
+        "pequityresearch": 0
       }
     },
     {
@@ -201,38 +201,39 @@
       ]
     },
     {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 0,
+      "competitor_engagement": 8,
       "competitors_covering": [
-        "tphuang",
-        "pequityresearch"
+        "pequityresearch",
+        "NikkeiAsia",
+        "ctee.fans"
       ],
       "sample_posts": [
         {
-          "handle": "tphuang",
-          "platform": "X",
-          "text": "Moore Thread unveiling MTT S6000 & other products. S6000 is its new flagship AI GPU for LLM training & inference. T1000 is its new inference GPU - sounds less powerful  S180 is for desktop use, likely for gaming/PC market X500 is for CAD, CAE, BIM & Edge inference need.",
-          "url": "https://x.com/tphuang/status/2137601276175077506",
-          "timestamp": "2026-12-29T01:27:13.000+08:00",
-          "interaction": 0
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "美國國防部28日公布，已決議將中國記憶體晶片製造商長鑫存儲（CXMT）移出涉嫌協助中國軍方的企業名單，但仍強調，未來若取得更多證據，會保留重新將其列入名單的權利。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0hku99NotWwtNn74eh1aVjhpsUMhswcZt8kx5BJptgJmbYFCXiKsbUtJBJwyXMfzl?__cft__[0]=AZiVuhQAauPJyCuCejKEn0NASZ0y-czuvOCs9EtShqQ790ufL35s5LhoH1L1yuBb1DYT2expf7R_lTL4y1Dd7sZQ_6zVY9O6eVUmULe4LYUOnTb93v1ZB6HyweNEKb4eaXECAx8Cmw61BreYOT--QeXbe2BBI5OQ2ycytkeAl_67iWawyJJDeoeC_tg",
+          "timestamp": "2026-12-29T00:59:24.431280+00:00",
+          "interaction": 8
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "timestamp": "2026-12-29T07:20:00.000+08:00",
+          "text": "Analyst Go Eui-young of iM Securities states the DRAM supply shortage is expected to ease due to delays in data center investments, and revised their 2028 operating profit forecast for Samsung Electronics from KRW 750 trillion to KRW 599 trillion.   Nevertheless, he projected, Show more",
+          "url": "https://x.com/pequityresearch/status/2137644757514097073",
+          "timestamp": "2026-12-29T04:20:00.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "NikkeiAsia",
           "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "text": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
+          "url": "https://x.com/NikkeiAsia/status/2137668160023130298",
+          "timestamp": "2026-12-29T05:52:59.000+08:00",
           "interaction": 0
         }
       ]
@@ -292,47 +293,48 @@
       ]
     },
     {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
+      "cluster_id": "A",
+      "label": "記憶體 / HBM",
+      "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 0,
+      "competitor_engagement": 8,
       "competitors_covering": [
-        "tphuang",
-        "pequityresearch"
+        "pequityresearch",
+        "NikkeiAsia",
+        "ctee.fans"
       ],
       "sample_posts": [
         {
-          "handle": "tphuang",
-          "platform": "X",
-          "text": "Moore Thread unveiling MTT S6000 & other products. S6000 is its new flagship AI GPU for LLM training & inference. T1000 is its new inference GPU - sounds less powerful  S180 is for desktop use, likely for gaming/PC market X500 is for CAD, CAE, BIM & Edge inference need.",
-          "url": "https://x.com/tphuang/status/2137601276175077506",
-          "timestamp": "2026-12-29T01:27:13.000+08:00",
-          "interaction": 0
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "美國國防部28日公布，已決議將中國記憶體晶片製造商長鑫存儲（CXMT）移出涉嫌協助中國軍方的企業名單，但仍強調，未來若取得更多證據，會保留重新將其列入名單的權利。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0hku99NotWwtNn74eh1aVjhpsUMhswcZt8kx5BJptgJmbYFCXiKsbUtJBJwyXMfzl?__cft__[0]=AZiVuhQAauPJyCuCejKEn0NASZ0y-czuvOCs9EtShqQ790ufL35s5LhoH1L1yuBb1DYT2expf7R_lTL4y1Dd7sZQ_6zVY9O6eVUmULe4LYUOnTb93v1ZB6HyweNEKb4eaXECAx8Cmw61BreYOT--QeXbe2BBI5OQ2ycytkeAl_67iWawyJJDeoeC_tg",
+          "timestamp": "2026-12-29T00:59:24.431280+00:00",
+          "interaction": 8
         },
         {
           "handle": "pequityresearch",
           "platform": "X",
-          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "timestamp": "2026-12-29T07:20:00.000+08:00",
+          "text": "Analyst Go Eui-young of iM Securities states the DRAM supply shortage is expected to ease due to delays in data center investments, and revised their 2028 operating profit forecast for Samsung Electronics from KRW 750 trillion to KRW 599 trillion.   Nevertheless, he projected, Show more",
+          "url": "https://x.com/pequityresearch/status/2137644757514097073",
+          "timestamp": "2026-12-29T04:20:00.000+08:00",
           "interaction": 0
         },
         {
-          "handle": "pequityresearch",
+          "handle": "NikkeiAsia",
           "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
+          "text": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
+          "url": "https://x.com/NikkeiAsia/status/2137668160023130298",
+          "timestamp": "2026-12-29T05:52:59.000+08:00",
           "interaction": 0
         }
       ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-28T17:06:56.316338+00:00",
-    "end_utc": "2026-12-29T01:06:56.316338+00:00",
-    "start_tw": "Dec 29, 01:06",
-    "end_tw": "Dec 29, 09:06"
+    "start_utc": "2026-12-29T01:32:56+08:00",
+    "end_utc": "2026-12-29T09:32:56+08:00",
+    "start_tw": "Dec 29, 01:32",
+    "end_tw": "Dec 29, 09:32"
   }
 }
