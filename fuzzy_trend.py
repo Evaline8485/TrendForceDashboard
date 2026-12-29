@@ -139,26 +139,37 @@ def normalize(values):
     return {k: (v - lo) / (hi - lo) for k, v in values.items()}
 
 
+def engagement_rate(posts):
+    """Engagement per post, over the posts whose counts could be read. None if
+    that is less than half of them: comparing such a period with another would
+    show what was read, not what people did."""
+    if not posts:
+        return 0.0
+    read = [p['interaction'] for p in posts if p.get('counts_read', True)]
+    return sum(read) / len(read) if len(read) * 2 >= len(posts) else None
+
+
 def compute_entity_metrics(entities_posts, now, hours):
-    """entities_posts: {entity_key: [post,...]}. Returns raw growth/accel/spread per entity."""
+    """entities_posts: {entity_key: [post,...]}. Returns raw growth/accel/spread
+    per entity; accel is None where the two periods can't be compared."""
     raw_growth, raw_accel, raw_spread = {}, {}, {}
     for key, posts in entities_posts.items():
         recent, prior = split_windows(posts, now, hours)
         recent_vol, prior_vol = len(recent), len(prior)
-        recent_eng = sum(p['interaction'] for p in recent)
-        prior_eng = sum(p['interaction'] for p in prior)
-        recent_rate = recent_eng / recent_vol if recent_vol else 0.0
-        prior_rate = prior_eng / prior_vol if prior_vol else 0.0
+        recent_rate, prior_rate = engagement_rate(recent), engagement_rate(prior)
 
         raw_growth[key] = (recent_vol - prior_vol) / max(prior_vol, 1)
-        raw_accel[key] = (recent_rate - prior_rate) / max(prior_rate, 1)
+        raw_accel[key] = (None if recent_rate is None or prior_rate is None
+                          else (recent_rate - prior_rate) / max(prior_rate, 1))
         raw_spread[key] = len({p['handle'] for p in recent})
     return raw_growth, raw_accel, raw_spread
 
 
 def rank_entities(entities_posts, now, hours, rationale_fn):
     raw_growth, raw_accel, raw_spread = compute_entity_metrics(entities_posts, now, hours)
-    norm_growth, norm_accel, norm_spread = normalize(raw_growth), normalize(raw_accel), normalize(raw_spread)
+    # "Can't be compared" scores like no change, but is not reported as one.
+    norm_growth, norm_spread = normalize(raw_growth), normalize(raw_spread)
+    norm_accel = normalize({key: accel or 0.0 for key, accel in raw_accel.items()})
 
     scored = []
     for key in entities_posts:
@@ -167,7 +178,7 @@ def rank_entities(entities_posts, now, hours, rationale_fn):
             'key': key,
             'rising_score': round(score, 1),
             'volume_growth_rate': round(raw_growth[key], 3),
-            'engagement_acceleration': round(raw_accel[key], 3),
+            'engagement_acceleration': None if raw_accel[key] is None else round(raw_accel[key], 3),
             'active_accounts': raw_spread[key],
             'rationale': rationale_fn(raw_growth[key], raw_accel[key], raw_spread[key]),
         })
@@ -178,13 +189,15 @@ def rank_entities(entities_posts, now, hours, rationale_fn):
 def topic_rationale(growth, accel, spread, window_label):
     parts = []
     parts.append(f"volume {'+' if growth >= 0 else ''}{growth:.0%} vs prior {window_label}")
-    parts.append(f"engagement rate {'+' if accel >= 0 else ''}{accel:.0%}")
+    if accel is not None:
+        parts.append(f"engagement rate {'+' if accel >= 0 else ''}{accel:.0%}")
     parts.append(f"{spread} account(s) posting")
     return ', '.join(parts)
 
 
 def kol_rationale(growth, accel, spread, window_label):
-    return f"posts {'+' if growth >= 0 else ''}{growth:.0%}, engagement {'+' if accel >= 0 else ''}{accel:.0%} vs prior {window_label}"
+    engagement = '' if accel is None else f", engagement {'+' if accel >= 0 else ''}{accel:.0%}"
+    return f"posts {'+' if growth >= 0 else ''}{growth:.0%}{engagement} vs prior {window_label}"
 
 
 def compute_platform_trends(platform_posts, topic_names, now, hours, full=True):

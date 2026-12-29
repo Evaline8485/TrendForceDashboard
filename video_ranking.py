@@ -1,7 +1,7 @@
 """
 X Video Ranking - replaces FR-04's Manual Review Queue on the dashboard.
 
-Ranks video posts by views/likes/retweets, for each of the 5 shortest
+Ranks video posts by likes or reposts, for each of the 5 shortest
 shared time ranges (1h/4h/8h/1d/1w - see time_ranges.py). Two sources feed
 into one pool: tracked accounts' own CSVs (hasVideo == 'yes', own +
 competitors from accounts_config.json) plus platform-wide results from
@@ -9,8 +9,12 @@ scrape_video_discovery.js's keyword search (csv/video_discovery.csv, any
 account) - this is intentionally NOT limited to accounts we track, since
 the point is "what's the best video on X right now," not "how are our
 tracked accounts doing on video." Metric selection happens client-side in
-generate_dashboard.py: this script embeds all three metrics per post so no
+generate_dashboard.py: this script embeds both metrics per post so no
 per-metric file split is needed.
+
+Views used to come first. X stopped showing them in its lists in December
+2026, and reading them would take opening every post, so they are no longer
+ranked or shown (a post still carries them if X did show them).
 
 "now" is anchored to the freshest post timestamp across the video posts
 themselves (same reasoning as fuzzy_trend.py/cluster_topics.py: scraping
@@ -21,7 +25,7 @@ import json
 import os
 import re
 
-from cluster_topics import PLATFORM_ACCOUNTS, parse_count
+from cluster_topics import PLATFORM_ACCOUNTS, parse_count, x_counts_read
 from time_ranges import RANGE_HOURS, parse_ts, taiwan_str
 
 BASE = os.path.dirname(__file__)
@@ -255,11 +259,23 @@ def assign_fallback_topic(text, keyword_sets):
 # another full pass over every account's CSV.
 RANGES = ['1h', '4h', '8h', '1d', '1w']
 
-# A rolling top-N cap per range, generous enough that whichever metric the
-# dashboard's selector switches to still has a full top-10 to show without
-# needing to refetch - client-side re-sorting only works if the metric that
-# ends up "on top" was actually included in what got shipped to the page.
+# What the page can rank by, the default first. The page gets the top
+# MAX_PER_RANGE of each, because re-sorting there only works if the posts on
+# top by the other metric were shipped too.
+METRICS = ('likes', 'retweets')
 MAX_PER_RANGE = 50
+
+
+def rank_order(metric):
+    """Sort key: that metric, then the other one, then the newer post."""
+    other = next(m for m in METRICS if m != metric)
+    return lambda p: (p[metric], p[other], p['_ts'])
+
+
+def pick_top(posts, limit=MAX_PER_RANGE):
+    """The posts to ship, in the page's default order."""
+    chosen = {id(p) for m in METRICS for p in sorted(posts, key=rank_order(m), reverse=True)[:limit]}
+    return sorted((p for p in posts if id(p) in chosen), key=rank_order(METRICS[0]), reverse=True)
 
 
 def load_video_posts():
@@ -291,6 +307,7 @@ def load_video_posts():
                     'views': parse_count(row.get('views')),
                     'likes': parse_count(row.get('likes')),
                     'retweets': parse_count(row.get('retweets')),
+                    'counts_read': x_counts_read(row),
                     # Tracked-account posts come from a plain timeline
                     # scrape, not a topic-keyword search - there's no
                     # topic to attribute them to (unlike discovery posts
@@ -325,6 +342,7 @@ def load_video_posts():
                     'views': parse_count(row.get('views')),
                     'likes': parse_count(row.get('likes')),
                     'retweets': parse_count(row.get('retweets')),
+                    'counts_read': x_counts_read(row),
                     'topic': (row.get('topic') or '').strip(),
                 })
     return posts
@@ -377,20 +395,23 @@ def main():
         return
 
     now = max(p['_ts'] for p in posts)
-    result = {}
+    result, unread = {}, {}
     for range_key in RANGES:
         hours = RANGE_HOURS[range_key]
         cutoff = now.timestamp() - hours * 3600
         in_window = [p for p in posts if p['_ts'].timestamp() >= cutoff]
-        # Ship the top MAX_PER_RANGE by views (the highest-ceiling metric,
-        # so whichever of the 3 metrics the dashboard switches to still has
-        # a deep enough pool to rank from) rather than an arbitrary slice.
-        top = sorted(in_window, key=lambda p: p['views'], reverse=True)[:MAX_PER_RANGE]
+        # A post with nothing on file from the time its counts could not be
+        # read can't be ranked. The page says how many were left out.
+        ranked = [p for p in in_window if p['counts_read']]
+        unread[range_key] = len(in_window) - len(ranked)
+        top = pick_top(ranked)
         result[range_key] = [
-            {k: v for k, v in p.items() if k != '_ts'} for p in top
+            {k: v for k, v in p.items() if k not in ('_ts', 'counts_read')} for p in top
         ]
-        print(f"[{range_key}] {len(in_window)} video post(s) in window, shipping top {len(top)}.")
+        print(f"[{range_key}] {len(in_window)} video post(s) in window, shipping top {len(top)}"
+              f" ({unread[range_key]} without readable counts left out).")
 
+    result['_unread'] = unread
     result['_window_end'] = now.isoformat()
     result['_window_end_tw'] = taiwan_str(now)
 

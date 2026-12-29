@@ -393,6 +393,22 @@ def parse_count(val):
         return 0
 
 
+# X now leaves counts of 0 out of the label they are read from, and dropped
+# views from it altogether. Until the scraper was fixed, such a post's likes,
+# reposts and replies were all stored as 0: some posts from 2026-12-09 on,
+# every one from 2026-12-15.
+X_COUNTS_FIXED_AT = datetime(2026, 12, 29, 8, 38, tzinfo=timezone.utc)
+X_COUNT_COLUMNS = ('views', 'likes', 'retweets', 'replies')
+
+
+def x_counts_read(row):
+    """Whether an X row's counts are real. A post always has at least one
+    view, so one from before the fix with nothing at all was not read."""
+    ts = parse_ts(row.get('timestamp'))
+    after_fix = ts is not None and ts.tzinfo is not None and ts >= X_COUNTS_FIXED_AT
+    return after_fix or any(parse_count(row.get(column)) for column in X_COUNT_COLUMNS)
+
+
 def clean_text(text):
     text = URL_RE.sub('', text or '')
     text = NON_WORD_RE.sub(' ', text)
@@ -438,6 +454,7 @@ def load_x_posts(handle, path):
                     'likes': parse_count(row.get('likes')),
                     'replies': parse_count(row.get('replies')),
                     'interaction': parse_count(row.get('likes')) + parse_count(row.get('retweets')) + parse_count(row.get('replies')),
+                    'counts_read': x_counts_read(row),
                 })
     return posts
 

@@ -767,6 +767,7 @@ def main():
     # tweet containing "</script>" would otherwise end the page's script early.
     video_ranking_json = script_json(
         {k: v for k, v in video_ranking.items() if not k.startswith('_')})
+    video_unread_json = script_json(video_ranking.get('_unread') or {})
 
     html = f"""<!doctype html>
 <html lang="en"><head>
@@ -1078,8 +1079,7 @@ def main():
     <div class="keyword-search-bar">
       <label for="video-metric-select">Rank by</label>
       <select id="video-metric-select">
-        <option value="views" selected>Views</option>
-        <option value="likes">Likes</option>
+        <option value="likes" selected>Likes</option>
         <option value="retweets">Reposts</option>
       </select>
       <span class="video-region-filter" id="video-region-filter">
@@ -1088,6 +1088,7 @@ def main():
         <label><input type="checkbox" class="video-region-cb" value="" checked> Unknown</label>
       </span>
     </div>
+    <p class="muted">Likes and reposts are from the last time each post was collected. Views are not ranked: X no longer shows them in its lists.</p>
     <div id="video-ranking-content"></div>
   </section>
   <section id="accounts"><h2>FR-05 &middot; Account Status</h2>{render_accounts(account_status)}</section>
@@ -1112,6 +1113,7 @@ def main():
   const CW_ACCOUNTS = {cw_accounts_json};
   const MENTIONS = {mentions_json};
   const VIDEO_RANKING = {video_ranking_json};
+  const VIDEO_UNREAD = {video_unread_json};
 
   function escapeHtml(s) {{ const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }}
   function escapeAttr(s) {{ return escapeHtml(s).replace(/"/g, '&quot;'); }}
@@ -1526,18 +1528,21 @@ def main():
 {COMPETITOR_WATCH_JS}
 {SUMMARIES_JS}
 {MENTIONS_JS}
-  const VIDEO_METRIC_LABELS = {{ views: 'Views', likes: 'Likes', retweets: 'Reposts' }};
   const MAX_VIDEO_RESULTS = 30;
 
   function renderVideoRanking(range) {{
     const container = document.getElementById('video-ranking-content');
     if (!container) return;
     const metricSelect = document.getElementById('video-metric-select');
-    const metric = metricSelect ? metricSelect.value : 'views';
+    const metric = metricSelect ? metricSelect.value : 'likes';
     const allPosts = VIDEO_RANKING[range] || [];
+    const unread = VIDEO_UNREAD[range] || 0;
+    const unreadNote = unread
+      ? `<p class="muted">Not ranked: ${{unread.toLocaleString('en-US')}} older video${{unread === 1 ? '' : 's'}} with no likes or reposts on file. Until Dec 29, 16:38 they could not be read.</p>`
+      : '';
 
     if (allPosts.length === 0) {{
-      container.innerHTML = '<p class="empty">No video posts found on X in this time range.</p>';
+      container.innerHTML = `<p class="empty">No video posts to rank on X in this time range.</p>${{unreadNote}}`;
       return;
     }}
 
@@ -1556,12 +1561,12 @@ def main():
     const posts = allPosts.filter(p => checkedRegions.includes(p.region || ''));
 
     if (posts.length === 0) {{
-      container.innerHTML = '<p class="empty">No video posts from the selected region(s) in this time range - try checking more regions, or note that region is only known for accounts we\\'ve already looked up.</p>';
+      container.innerHTML = '<p class="empty">No video posts from the selected region(s) in this time range - try checking more regions, or note that region is only known for accounts we\\'ve already looked up.</p>' + unreadNote;
       return;
     }}
 
-    // Server ships up to 50 per range, pre-sorted by views - re-sort here
-    // so switching the metric dropdown never needs a re-fetch.
+    // Shipped in likes order, with the top posts by reposts among them, so
+    // re-sorting here is all it takes to switch. Ties keep the shipped order.
     const ranked = [...posts].sort((a, b) => (b[metric] || 0) - (a[metric] || 0)).slice(0, MAX_VIDEO_RESULTS);
     const rows = ranked.map((p, i) => `
       <tr>
@@ -1570,14 +1575,14 @@ def main():
         <td>${{escapeHtml(p.region || '—')}}</td>
         <td>${{escapeHtml(p.text.slice(0, 160))}}</td>
         <td>${{p.topic ? escapeHtml(p.topic) : '<span class="muted">—</span>'}}</td>
-        <td class="num">${{(p.views || 0).toLocaleString('en-US')}}</td>
         <td class="num">${{(p.likes || 0).toLocaleString('en-US')}}</td>
         <td class="num">${{(p.retweets || 0).toLocaleString('en-US')}}</td>
         <td>${{p.url ? `<a href="${{escapeAttr(p.url)}}" target="_blank" rel="noopener noreferrer">Open post</a>` : '—'}}</td>
       </tr>`).join('');
 
     container.innerHTML = `
-      <div class="table-wrap"><table><thead><tr><th>#</th><th>Account</th><th>Region</th><th>Post</th><th>Topics</th><th>Views</th><th>Likes</th><th>Reposts</th><th>Link</th></tr></thead><tbody>${{rows}}</tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Account</th><th>Region</th><th>Post</th><th>Topics</th><th>Likes</th><th>Reposts</th><th>Link</th></tr></thead><tbody>${{rows}}</tbody></table></div>
+      ${{unreadNote}}
     `;
   }}
 
