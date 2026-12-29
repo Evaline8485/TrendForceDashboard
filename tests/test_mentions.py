@@ -522,5 +522,22 @@ class HeatmapDrawingTests(unittest.TestCase):
         self.assertIn('class="tfm" data-range="1d"', with_ours)
 
 
+class BuiltPageTests(unittest.TestCase):
+
+    def test_every_list_on_the_page_finds_its_accounts(self):
+        """On docs/index.html as last built: a range that draws the list
+        without having its rows in MENTIONS would show an empty one."""
+        with open(os.path.join(mentions.BASE, 'docs', 'index.html'), encoding='utf-8') as f:
+            page = f.read()
+        marker = 'const MENTIONS = '
+        if marker not in page:
+            self.skipTest('built before the list existed')
+        data = json.JSONDecoder().raw_decode(page, page.index(marker) + len(marker))[0]
+        drawn = re.findall(r'class=\\"tfm\\" data-range=\\"(\w+)\\">.*?<b>([\d,]+) account', page)
+        self.assertEqual({key for key, _ in drawn}, {key for key, rows in data['ranges'].items() if rows})
+        for key, count in drawn:
+            self.assertLessEqual(len(data['ranges'][key]), int(count.replace(',', '')), key)
+
+
 if __name__ == '__main__':
     unittest.main()

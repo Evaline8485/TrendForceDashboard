@@ -680,8 +680,7 @@ def main():
         rising_html_by_range[range_key] = (render_hot_news_topic_ranking(hot_news)
                                            + render_rising_topics(fuzzy_trends))
         sentiment_html_by_range[range_key] = render_sentiment(sentiment_dashboard, mentions, range_key)
-        if range_key in FR03_RANGES:
-            mention_windows[range_key] = range_window(sentiment_dashboard)
+        mention_windows[range_key] = range_window(sentiment_dashboard)
 
         # All three scripts anchor "now" to the latest *scraped post*, not
         # wall-clock time, so the window is spelled out explicitly here -
