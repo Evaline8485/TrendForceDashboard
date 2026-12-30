@@ -3,22 +3,37 @@
     {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 6,
+      "size": 7,
       "accounts": {
         "TrendForce": 1,
+        "jukan05": 1,
         "statementdog": 1,
-        "pequityresearch": 1,
-        "NikkeiAsia": 1,
+        "pequityresearch": 2,
         "technewsinside": 1,
         "ctee.fans": 1
       },
       "engagement_by_account": {
         "TrendForce": 0,
+        "jukan05": 0,
         "statementdog": 0,
         "pequityresearch": 0,
-        "NikkeiAsia": 0,
         "technewsinside": 36,
         "ctee.fans": 8
+      }
+    },
+    {
+      "id": "B",
+      "label": "GPU / AI 加速器",
+      "size": 6,
+      "accounts": {
+        "jukan05": 1,
+        "dnystedt": 3,
+        "pequityresearch": 2
+      },
+      "engagement_by_account": {
+        "jukan05": 0,
+        "dnystedt": 0,
+        "pequityresearch": 0
       }
     },
     {
@@ -26,27 +41,12 @@
       "label": "晶圓代工 / 先進製程",
       "size": 6,
       "accounts": {
-        "dnystedt": 4,
-        "pequityresearch": 1,
+        "dnystedt": 5,
         "technewsinside": 1
       },
       "engagement_by_account": {
         "dnystedt": 0,
-        "pequityresearch": 0,
         "technewsinside": 131
-      }
-    },
-    {
-      "id": "B",
-      "label": "GPU / AI 加速器",
-      "size": 5,
-      "accounts": {
-        "dnystedt": 2,
-        "pequityresearch": 3
-      },
-      "engagement_by_account": {
-        "dnystedt": 0,
-        "pequityresearch": 0
       }
     },
     {
@@ -100,16 +100,27 @@
       }
     },
     {
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 2,
+      "accounts": {
+        "dnystedt": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 0,
+        "ctee.fans": 10
+      }
+    },
+    {
       "id": "N",
       "label": "地緣政治 / 政策",
-      "size": 3,
+      "size": 2,
       "accounts": {
-        "tphuang": 1,
         "technewsinside": 1,
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "tphuang": 0,
         "technewsinside": 36,
         "ctee.fans": 12
       }
@@ -148,17 +159,6 @@
       }
     },
     {
-      "id": "E",
-      "label": "AI 伺服器供應鏈",
-      "size": 1,
-      "accounts": {
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "ctee.fans": 10
-      }
-    },
-    {
       "id": "G",
       "label": "IC 設計",
       "size": 1,
@@ -178,6 +178,17 @@
       },
       "engagement_by_account": {
         "dnystedt": 0
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 1,
+      "accounts": {
+        "pequityresearch": 1
+      },
+      "engagement_by_account": {
+        "pequityresearch": 0
       }
     }
   ],
@@ -238,13 +249,30 @@
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 0,
-      "competitor_count": 5,
+      "competitor_count": 6,
       "competitor_engagement": 0,
       "competitors_covering": [
+        "jukan05",
         "dnystedt",
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "I’m watching today’s presentation from Moore Threads, and this is really interesting.  Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.  I’m having a hard time believing this… Doesn’t that sound too good to be true?",
+          "url": "https://x.com/jukan05/status/2137779397197521021",
+          "timestamp": "2026-12-29T13:15:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia’s plan to rent compute rather than sell GPUs to some clients to curb smuggling means the upfront cost per Rubin rack would fall to US$3 million from US$10M if Nvidia supplied the whole rack, media report, citing securities analysts, adding Gigabyte, Asustek and Pegatron could report lower rev",
+          "url": "https://x.com/dnystedt/status/2137805593436192940",
+          "timestamp": "2026-12-29T14:59:06.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "dnystedt",
           "platform": "X",
@@ -264,25 +292,17 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
+          "text": "Elon Musk claims SpaceX does not receive discounts for compute purchases from Nvidia, as previously reported by NYT.  \"As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing.\"  $NVDA $SPCX",
+          "url": "https://x.com/pequityresearch/status/2137787730733961515",
+          "timestamp": "2026-12-29T13:48:07.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
           "text": "Cantor Fitzgerald: \"We believe custom silicon grows to ~50 % of units by CY30 (which includes AVGO, MRVL, MTEK and others). Unit deployments at Frontier models are set to move meaningfully higher in CY27.\"   $NVDA $ANT $AVGO $AMD $MRVL $AMZN $GOOGL",
           "url": "https://x.com/pequityresearch/status/2137735354274971658",
           "timestamp": "2026-12-29T10:20:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "timestamp": "2026-12-29T07:20:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -294,10 +314,17 @@
       "competitor_count": 5,
       "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
-        "pequityresearch"
+        "dnystedt"
       ],
       "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan chip design houses are preparing to raise prices next year after foundry partners, including TSMC and UMC, notified them of manufacturing price hikes, CNA reports. TSMC said today it doesn't comment on pricing, that its pricing is strategy-driven rather than Show more",
+          "url": "https://x.com/dnystedt/status/2137805541028352222",
+          "timestamp": "2026-12-29T14:58:54.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "dnystedt",
           "platform": "X",
@@ -328,14 +355,6 @@
           "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
           "url": "https://x.com/dnystedt/status/2137725049339777157",
           "timestamp": "2026-12-29T09:39:03.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -436,13 +455,30 @@
       "cluster_id": "B",
       "label": "GPU / AI 加速器",
       "own_count": 0,
-      "competitor_count": 5,
+      "competitor_count": 6,
       "competitor_engagement": 0,
       "competitors_covering": [
+        "jukan05",
         "dnystedt",
         "pequityresearch"
       ],
       "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "I’m watching today’s presentation from Moore Threads, and this is really interesting.  Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.  I’m having a hard time believing this… Doesn’t that sound too good to be true?",
+          "url": "https://x.com/jukan05/status/2137779397197521021",
+          "timestamp": "2026-12-29T13:15:00.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia’s plan to rent compute rather than sell GPUs to some clients to curb smuggling means the upfront cost per Rubin rack would fall to US$3 million from US$10M if Nvidia supplied the whole rack, media report, citing securities analysts, adding Gigabyte, Asustek and Pegatron could report lower rev",
+          "url": "https://x.com/dnystedt/status/2137805593436192940",
+          "timestamp": "2026-12-29T14:59:06.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "dnystedt",
           "platform": "X",
@@ -462,25 +498,17 @@
         {
           "handle": "pequityresearch",
           "platform": "X",
+          "text": "Elon Musk claims SpaceX does not receive discounts for compute purchases from Nvidia, as previously reported by NYT.  \"As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing.\"  $NVDA $SPCX",
+          "url": "https://x.com/pequityresearch/status/2137787730733961515",
+          "timestamp": "2026-12-29T13:48:07.000+08:00",
+          "interaction": 0
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
           "text": "Cantor Fitzgerald: \"We believe custom silicon grows to ~50 % of units by CY30 (which includes AVGO, MRVL, MTEK and others). Unit deployments at Frontier models are set to move meaningfully higher in CY27.\"   $NVDA $ANT $AVGO $AMD $MRVL $AMZN $GOOGL",
           "url": "https://x.com/pequityresearch/status/2137735354274971658",
           "timestamp": "2026-12-29T10:20:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Nvidia's pretraining researcher, George Grigorev, reveals that Nvidia will release a flagship two-trillion-parameter Nemotron model next year:  \"We are stating it 6x faster, so we actually, like, focused more on the inference speed, on how we can serve this model much more Show more",
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "timestamp": "2026-12-29T07:20:00.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -492,10 +520,17 @@
       "competitor_count": 5,
       "competitor_engagement": 0,
       "competitors_covering": [
-        "dnystedt",
-        "pequityresearch"
+        "dnystedt"
       ],
       "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Taiwan chip design houses are preparing to raise prices next year after foundry partners, including TSMC and UMC, notified them of manufacturing price hikes, CNA reports. TSMC said today it doesn't comment on pricing, that its pricing is strategy-driven rather than Show more",
+          "url": "https://x.com/dnystedt/status/2137805541028352222",
+          "timestamp": "2026-12-29T14:58:54.000+08:00",
+          "interaction": 0
+        },
         {
           "handle": "dnystedt",
           "platform": "X",
@@ -526,14 +561,6 @@
           "text": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027 due to rising costs and strong demand, media report, adding it’s also planning surcharges for HPC customers (Nvidia, AMD, Broadcom) who order beyond committed volumes. TSMC said it doesn't comment on pricing. Prior reports p",
           "url": "https://x.com/dnystedt/status/2137725049339777157",
           "timestamp": "2026-12-29T09:39:03.000+08:00",
-          "interaction": 0
-        },
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "TSMC has reportedly finalized a price hike of 5-10% for their advanced-node for 2027.   Industry sources revealed that demand for AI and HPC is so strong that TSMC's 2nm family of processes, including the A16 process, is in severe shortage, even its largest customer, Nvidia, is Show more",
-          "url": "https://x.com/pequityresearch/status/2137659856588869713",
-          "timestamp": "2026-12-29T05:20:00.000+08:00",
           "interaction": 0
         }
       ]
@@ -578,9 +605,9 @@
     }
   ],
   "window": {
-    "start_utc": "2026-12-29T04:31:19+08:00",
-    "end_utc": "2026-12-29T12:31:19+08:00",
-    "start_tw": "Dec 29, 04:31",
-    "end_tw": "Dec 29, 12:31"
+    "start_utc": "2026-12-29T08:31:19+08:00",
+    "end_utc": "2026-12-29T16:31:19+08:00",
+    "start_tw": "Dec 29, 08:31",
+    "end_tw": "Dec 29, 16:31"
   }
 }
