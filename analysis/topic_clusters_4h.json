@@ -1,6 +1,29 @@
 {
   "clusters": [
     {
+      "id": "D",
+      "label": "CSP / 資料中心",
+      "size": 9,
+      "accounts": {
+        "TrendForce": 1,
+        "jukan05": 2,
+        "tengyanAI": 1,
+        "pequityresearch": 2,
+        "technewsinside": 1,
+        "ctee.fans": 1,
+        "clubhousetechjob": 1
+      },
+      "engagement_by_account": {
+        "TrendForce": 9,
+        "jukan05": 886,
+        "tengyanAI": 4,
+        "pequityresearch": 118,
+        "technewsinside": 44,
+        "ctee.fans": 13,
+        "clubhousetechjob": 17
+      }
+    },
+    {
       "id": "M",
       "label": "台股市場",
       "size": 8,
@@ -14,76 +37,82 @@
       }
     },
     {
-      "id": "A",
-      "label": "記憶體 / HBM",
-      "size": 4,
-      "accounts": {
-        "TrendForce.tw": 1,
-        "technewsinside": 2,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "TrendForce.tw": 7,
-        "technewsinside": 40,
-        "ctee.fans": 15
-      }
-    },
-    {
       "id": "B",
       "label": "GPU / AI 加速器",
-      "size": 4,
+      "size": 7,
       "accounts": {
+        "TrendForce": 1,
+        "jukan05": 1,
+        "dnystedt": 1,
         "pequityresearch": 1,
         "technewsinside": 1,
         "ctee.fans": 2
       },
       "engagement_by_account": {
-        "pequityresearch": 71,
+        "TrendForce": 9,
+        "jukan05": 320,
+        "dnystedt": 29,
+        "pequityresearch": 26,
         "technewsinside": 27,
         "ctee.fans": 13
       }
     },
     {
-      "id": "D",
-      "label": "CSP / 資料中心",
-      "size": 4,
-      "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1,
-        "clubhousetechjob": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 26,
-        "technewsinside": 44,
-        "ctee.fans": 13,
-        "clubhousetechjob": 17
-      }
-    },
-    {
       "id": "C",
       "label": "ASIC / 自研晶片",
-      "size": 2,
+      "size": 5,
       "accounts": {
+        "TrendForce": 1,
+        "jukan05": 1,
+        "tengyanAI": 1,
         "pequityresearch": 1,
         "technewsinside": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 71,
+        "TrendForce": 9,
+        "jukan05": 320,
+        "tengyanAI": 4,
+        "pequityresearch": 55,
         "technewsinside": 88
       }
     },
     {
-      "id": "F",
-      "label": "晶圓代工 / 先進製程",
-      "size": 2,
+      "id": "A",
+      "label": "記憶體 / HBM",
+      "size": 3,
       "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1
+        "technewsinside": 2,
+        "ctee.fans": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 71,
-        "technewsinside": 33
+        "technewsinside": 40,
+        "ctee.fans": 15
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 3,
+      "accounts": {
+        "jukan05": 1,
+        "pequityresearch": 2
+      },
+      "engagement_by_account": {
+        "jukan05": 320,
+        "pequityresearch": 73
+      }
+    },
+    {
+      "id": "J",
+      "label": "PCB / 載板 / 被動元件",
+      "size": 2,
+      "accounts": {
+        "outerninth": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "outerninth": 8,
+        "ctee.fans": 9
       }
     },
     {
@@ -98,38 +127,25 @@
       }
     },
     {
-      "id": "O",
-      "label": "邊緣 AI / 新終端",
-      "size": 2,
+      "id": "E",
+      "label": "AI 伺服器供應鏈",
+      "size": 1,
       "accounts": {
-        "pequityresearch": 1,
+        "dnystedt": 1
+      },
+      "engagement_by_account": {
+        "dnystedt": 15
+      }
+    },
+    {
+      "id": "F",
+      "label": "晶圓代工 / 先進製程",
+      "size": 1,
+      "accounts": {
         "technewsinside": 1
       },
       "engagement_by_account": {
-        "pequityresearch": 71,
-        "technewsinside": 11
-      }
-    },
-    {
-      "id": "G",
-      "label": "IC 設計",
-      "size": 1,
-      "accounts": {
-        "pequityresearch": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 71
-      }
-    },
-    {
-      "id": "J",
-      "label": "PCB / 載板 / 被動元件",
-      "size": 1,
-      "accounts": {
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "ctee.fans": 9
+        "technewsinside": 33
       }
     },
     {
@@ -141,6 +157,17 @@
       },
       "engagement_by_account": {
         "ctee.fans": 3
+      }
+    },
+    {
+      "id": "O",
+      "label": "邊緣 AI / 新終端",
+      "size": 1,
+      "accounts": {
+        "technewsinside": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 11
       }
     },
     {
@@ -157,6 +184,43 @@
   ],
   "gaps": [
     {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 393,
+      "competitors_covering": [
+        "jukan05",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips  Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.  Over the past few months, Oracle and Nvidia have been in separate talks to finance additional purchases Show more",
+          "url": "https://x.com/jukan05/status/2138105654510547385",
+          "timestamp": "2026-12-30T10:51:26.000+08:00",
+          "interaction": 320
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Morgan Stanley a little bit early on this but there we go - Oracle loaning nearly $16 billion from Broadcom for the purchase of OpenAI chips.   $AVGO $ORCL",
+          "url": "https://x.com/pequityresearch/status/2138106853334602072",
+          "timestamp": "2026-12-30T10:56:12.000+08:00",
+          "interaction": 55
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "The Information: The SEC asked Anthropic questions about its compute and cloud arrangements, including details about Anthropic's cloud computing deal with SpaceX, a list of total compute deals and when these would start delivering services, as well as how much Anthropic needed to pay for the capacit",
+          "url": "https://x.com/pequityresearch/status/2138081007962386667",
+          "timestamp": "2026-12-30T09:13:30.000+08:00",
+          "interaction": 18
+        }
+      ]
+    },
+    {
       "cluster_id": "M",
       "label": "台股市場",
       "own_count": 0,
@@ -230,87 +294,49 @@
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid0yp11PUcFHXFAzDr8ndSdSnkVuZeF7jehE5UxPfghYLYAt2x4mpZzEteJJQP4c99Nl?__cft__[0]=AZgltwelJsSe7NCHmloisGmVP3yLDxGWbznMF4hQvoDPjSGS-xQu5MjlrtyYuK3rurD8_cZ_jKaQ3piwnAoG2sYmPe1opwEGlagQ3WzS97oUn9hfv98WAIai5v-iwUr5MDcYvZzLqDPiOBwUVMBC6GOiveDkwlADfT_euVFkhL6S_EW48pl2HptWrSA",
           "timestamp": "2026-12-30T01:22:06.006453+00:00",
           "interaction": 4
-        }
-      ]
-    },
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 84,
-      "competitors_covering": [
-        "pequityresearch",
-        "ctee.fans"
-      ],
-      "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Morgan Stanley on $TSM:   > EUV orders are projected to double in 2027.  > Driven by broad demand from MediaTek, AMD, Apple, Qualcomm, Broadcom, Intel, AI ASICs, and crypto customers, TSMC’s 2nm capacity is guided to grow at a 70%+ CAGR from 2026 to 2028.  > Intel's outsourcing Show more",
-          "url": "https://x.com/pequityresearch/status/2138029794180866278",
-          "timestamp": "2026-12-30T05:50:00.000+08:00",
-          "interaction": 71
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "AI模型朝兆級參數邁進，輝達（NVIDIA）正開發總參數量高達2兆、啟用參數量達1,000億的旗艦AI模型Nemotron 4 Ultra，預計2027年稍晚推出。業界認為，輝達藉由開放權重模型擴大軟體生態系、鞏固硬體平台優勢，隨模型規模及運算需求攀升，台灣這四大供應鏈，將迎來新一輪規格升級及量產考驗。",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0FXuXGyYYbsMeWcnHWR1oFg1DjWgKD7MJYJ3GnH8hxXr7sz614E4BfQ5BbsLa5w3Xl?__cft__[0]=AZiDSd_l3-LVVsUu1Aq70uNjcNzJQtwZrUqlFNJHD_agqNYhlW2VgIsTDmbtDwQxSksScpglsbkpmEBviM-jnMnRiKGdZCHkfHokm2FfYzzZBoNQ4RDxPIhI1SZHn0KW_1VrieOA1sU-14CU-PtC6BbyiMc8hjze1-VDI22giWGFyyp7XRWHuPHeCb8",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 10
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "#名家評論\n 輝達執行長黃仁勳自2026年11月上旬爆發個人誹聞以來，隨著各界談論重點延伸到國家安全及晶片出口管制，對美國及台灣股市造成的衝擊也更加沉重。即使11月23日黃仁勳復職帶動股市大幅反彈，但後續的國會聽證、公司治理及財報延遲提交等問題，又讓兩地股市跌回原形。事實上，這把火也可能燒到金融業，因為美國「出口管理條例（Export …… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02Sy2eCMPvENxZUWSyy2D3mjehDbH2jzP2XQhswgr3dueYjtQjwyhHpi3avpS2bRQHl?__cft__[0]=AZh4_kcfH-LOl2gzAgiu4t5mpuEKPbxrumhAbfZGWf7nhHB4UXNHYIDxnr8BPCqlzfv845njOAESKHu2hIw4koNsY-T9GZ4CX5NpKoziooiMepkWUCJ8jXpnkJhaBMYAnaKUiUAaokIz7SG7R3LscudSmVq-rAHRYTjmHQ1i1ozs94tLIbxfEKwUhW4",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 3
-        }
-      ]
-    },
-    {
-      "cluster_id": "D",
-      "label": "CSP / 資料中心",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 56,
-      "competitors_covering": [
-        "pequityresearch",
-        "ctee.fans",
-        "clubhousetechjob"
-      ],
-      "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Needham's John Todaro says data center operators need to raise about $23 billion in debt in the next couple of months to hit delivery targets for 2027 and early 2028, and that the market has to digest that before an IPO wave can start:  \"And you're going to see some of those guys Show more",
-          "url": "https://x.com/pequityresearch/status/2138037181385974018",
-          "timestamp": "2026-12-30T06:19:21.000+08:00",
-          "interaction": 26
-        },
-        {
-          "handle": "clubhousetechjob",
-          "platform": "Facebook",
-          "text": "2027資料中心怎麼蓋？巴逆逆看好SpaceX！…… \n查看更多",
-          "url": "https://www.facebook.com/reel/29798447476461618/?__cft__[0]=AZh1K3pGtS4YRy3545lndKiNj9zHT3I3vBT1sK3Zh2qkX5pnXn6lcqQZONKDjHDXNXB7Q8tTz1jc56O2RHEwE6HpHYo-l8div5lwKu1SlL0b16Mj36XtNNgtlR__1Wt6RmeRf2mRwK_fUtuEW5pDGUQO17lkC_O8shf8WkgdIVq-i6rYzCaKE8ELw9LU3ybyEQW9cUg",
-          "timestamp": "2026-12-30T01:27:40.726283+00:00",
-          "interaction": 17
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "台股融資兩個月少三成、乖離率從正 50% 轉為負 14%，美債殖利率站上 5% 關卡，借錢追 AI 為什麼反而受傷？本集《市場觀測站》由陳碧芬主持，邀請國泰世華銀行首席經濟學家林啟超，用乖離率與 Google 趨勢看清 2027 年上半年股債節奏。\n本集重點一次看：…… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0mASH6A45Rc5pNNDALHvvL742TFkUZjC4gxdqQa2CDEV3VCBanDT65wcp4j1SukDol?__cft__[0]=AZiA7t5AsW_eg91kWKRzMQMv15LnomqN6TFH7PuhsMFOQ15sSp605w2MKXGtUeq0c5UScIXjeTyQRHKc7WsXldIo0y_lqpz6mqxO8MmCfsVa6pErSKxN3eJzTL3kw3I2PY_kuoR382BAZVitOd65ytxCHqbe9j2PIRB-G2sLX4A7SBEQ30_SV0UFdBc",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 13
         }
       ]
     }
   ],
   "suggested_entry_points": [
     {
+      "cluster_id": "K",
+      "label": "AI 模型 / 應用",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 393,
+      "competitors_covering": [
+        "jukan05",
+        "pequityresearch"
+      ],
+      "sample_posts": [
+        {
+          "handle": "jukan05",
+          "platform": "X",
+          "text": "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips  Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.  Over the past few months, Oracle and Nvidia have been in separate talks to finance additional purchases Show more",
+          "url": "https://x.com/jukan05/status/2138105654510547385",
+          "timestamp": "2026-12-30T10:51:26.000+08:00",
+          "interaction": 320
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Morgan Stanley a little bit early on this but there we go - Oracle loaning nearly $16 billion from Broadcom for the purchase of OpenAI chips.   $AVGO $ORCL",
+          "url": "https://x.com/pequityresearch/status/2138106853334602072",
+          "timestamp": "2026-12-30T10:56:12.000+08:00",
+          "interaction": 55
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "The Information: The SEC asked Anthropic questions about its compute and cloud arrangements, including details about Anthropic's cloud computing deal with SpaceX, a list of total compute deals and when these would start delivering services, as well as how much Anthropic needed to pay for the capacit",
+          "url": "https://x.com/pequityresearch/status/2138081007962386667",
+          "timestamp": "2026-12-30T09:13:30.000+08:00",
+          "interaction": 18
+        }
+      ]
+    },
+    {
       "cluster_id": "M",
       "label": "台股市場",
       "own_count": 0,
@@ -386,87 +412,12 @@
           "interaction": 4
         }
       ]
-    },
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 84,
-      "competitors_covering": [
-        "pequityresearch",
-        "ctee.fans"
-      ],
-      "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Morgan Stanley on $TSM:   > EUV orders are projected to double in 2027.  > Driven by broad demand from MediaTek, AMD, Apple, Qualcomm, Broadcom, Intel, AI ASICs, and crypto customers, TSMC’s 2nm capacity is guided to grow at a 70%+ CAGR from 2026 to 2028.  > Intel's outsourcing Show more",
-          "url": "https://x.com/pequityresearch/status/2138029794180866278",
-          "timestamp": "2026-12-30T05:50:00.000+08:00",
-          "interaction": 71
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "AI模型朝兆級參數邁進，輝達（NVIDIA）正開發總參數量高達2兆、啟用參數量達1,000億的旗艦AI模型Nemotron 4 Ultra，預計2027年稍晚推出。業界認為，輝達藉由開放權重模型擴大軟體生態系、鞏固硬體平台優勢，隨模型規模及運算需求攀升，台灣這四大供應鏈，將迎來新一輪規格升級及量產考驗。",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0FXuXGyYYbsMeWcnHWR1oFg1DjWgKD7MJYJ3GnH8hxXr7sz614E4BfQ5BbsLa5w3Xl?__cft__[0]=AZiDSd_l3-LVVsUu1Aq70uNjcNzJQtwZrUqlFNJHD_agqNYhlW2VgIsTDmbtDwQxSksScpglsbkpmEBviM-jnMnRiKGdZCHkfHokm2FfYzzZBoNQ4RDxPIhI1SZHn0KW_1VrieOA1sU-14CU-PtC6BbyiMc8hjze1-VDI22giWGFyyp7XRWHuPHeCb8",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 10
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "#名家評論\n 輝達執行長黃仁勳自2026年11月上旬爆發個人誹聞以來，隨著各界談論重點延伸到國家安全及晶片出口管制，對美國及台灣股市造成的衝擊也更加沉重。即使11月23日黃仁勳復職帶動股市大幅反彈，但後續的國會聽證、公司治理及財報延遲提交等問題，又讓兩地股市跌回原形。事實上，這把火也可能燒到金融業，因為美國「出口管理條例（Export …… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid02Sy2eCMPvENxZUWSyy2D3mjehDbH2jzP2XQhswgr3dueYjtQjwyhHpi3avpS2bRQHl?__cft__[0]=AZh4_kcfH-LOl2gzAgiu4t5mpuEKPbxrumhAbfZGWf7nhHB4UXNHYIDxnr8BPCqlzfv845njOAESKHu2hIw4koNsY-T9GZ4CX5NpKoziooiMepkWUCJ8jXpnkJhaBMYAnaKUiUAaokIz7SG7R3LscudSmVq-rAHRYTjmHQ1i1ozs94tLIbxfEKwUhW4",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 3
-        }
-      ]
-    },
-    {
-      "cluster_id": "D",
-      "label": "CSP / 資料中心",
-      "own_count": 1,
-      "competitor_count": 3,
-      "competitor_engagement": 56,
-      "competitors_covering": [
-        "pequityresearch",
-        "ctee.fans",
-        "clubhousetechjob"
-      ],
-      "sample_posts": [
-        {
-          "handle": "pequityresearch",
-          "platform": "X",
-          "text": "Needham's John Todaro says data center operators need to raise about $23 billion in debt in the next couple of months to hit delivery targets for 2027 and early 2028, and that the market has to digest that before an IPO wave can start:  \"And you're going to see some of those guys Show more",
-          "url": "https://x.com/pequityresearch/status/2138037181385974018",
-          "timestamp": "2026-12-30T06:19:21.000+08:00",
-          "interaction": 26
-        },
-        {
-          "handle": "clubhousetechjob",
-          "platform": "Facebook",
-          "text": "2027資料中心怎麼蓋？巴逆逆看好SpaceX！…… \n查看更多",
-          "url": "https://www.facebook.com/reel/29798447476461618/?__cft__[0]=AZh1K3pGtS4YRy3545lndKiNj9zHT3I3vBT1sK3Zh2qkX5pnXn6lcqQZONKDjHDXNXB7Q8tTz1jc56O2RHEwE6HpHYo-l8div5lwKu1SlL0b16Mj36XtNNgtlR__1Wt6RmeRf2mRwK_fUtuEW5pDGUQO17lkC_O8shf8WkgdIVq-i6rYzCaKE8ELw9LU3ybyEQW9cUg",
-          "timestamp": "2026-12-30T01:27:40.726283+00:00",
-          "interaction": 17
-        },
-        {
-          "handle": "ctee.fans",
-          "platform": "Facebook",
-          "text": "台股融資兩個月少三成、乖離率從正 50% 轉為負 14%，美債殖利率站上 5% 關卡，借錢追 AI 為什麼反而受傷？本集《市場觀測站》由陳碧芬主持，邀請國泰世華銀行首席經濟學家林啟超，用乖離率與 Google 趨勢看清 2027 年上半年股債節奏。\n本集重點一次看：…… \n查看更多",
-          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0mASH6A45Rc5pNNDALHvvL742TFkUZjC4gxdqQa2CDEV3VCBanDT65wcp4j1SukDol?__cft__[0]=AZiA7t5AsW_eg91kWKRzMQMv15LnomqN6TFH7PuhsMFOQ15sSp605w2MKXGtUeq0c5UScIXjeTyQRHKc7WsXldIo0y_lqpz6mqxO8MmCfsVa6pErSKxN3eJzTL3kw3I2PY_kuoR382BAZVitOd65ytxCHqbe9j2PIRB-G2sLX4A7SBEQ30_SV0UFdBc",
-          "timestamp": "2026-12-30T01:22:06.006453+00:00",
-          "interaction": 13
-        }
-      ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-29T21:27:40.726283+00:00",
-    "end_utc": "2026-12-30T01:27:40.726283+00:00",
-    "start_tw": "Dec 30, 05:27",
-    "end_tw": "Dec 30, 09:27"
+    "start_utc": "2026-12-30T08:25:44+08:00",
+    "end_utc": "2026-12-30T12:25:44+08:00",
+    "start_tw": "Dec 30, 08:25",
+    "end_tw": "Dec 30, 12:25"
   }
 }

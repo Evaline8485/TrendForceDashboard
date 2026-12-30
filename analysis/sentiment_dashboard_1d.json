@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-30T01:27:40.726283+00:00",
+  "generated_at": "2026-12-30T12:25:44+08:00",
   "time_range": "1d",
   "window": {
-    "start_utc": "2026-12-29T01:27:40.726283+00:00",
-    "end_utc": "2026-12-30T01:27:40.726283+00:00",
-    "start_tw": "Dec 29, 09:27",
-    "end_tw": "Dec 30, 09:27"
+    "start_utc": "2026-12-29T12:25:44+08:00",
+    "end_utc": "2026-12-30T12:25:44+08:00",
+    "start_tw": "Dec 29, 12:25",
+    "end_tw": "Dec 30, 12:25"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 214,
+      "total_posts": 262,
       "sentiment_counts": {
-        "positive": 59,
-        "negative": 61,
-        "neutral": 94
+        "neutral": 105,
+        "positive": 84,
+        "negative": 73
       },
       "sentiment_share": {
-        "positive": 0.276,
-        "negative": 0.285,
-        "neutral": 0.439
+        "neutral": 0.401,
+        "positive": 0.321,
+        "negative": 0.279
       },
       "top_terms": [
         "查看",
@@ -29,9 +29,9 @@
         "看更多",
         "mrf",
         "cuba",
-        "dram",
-        "prices",
-        "晶片"
+        "japan",
+        "trump",
+        "nvidia"
       ]
     },
     "temperature_bar": [
@@ -39,8 +39,8 @@
         "topic_id": "B",
         "label": "GPU / AI 加速器",
         "heat": 90.0,
-        "volume": 20,
-        "engagement": 1453,
+        "volume": 23,
+        "engagement": 2126,
         "entities": [
           "輝達",
           "美國",
@@ -51,26 +51,11 @@
         "is_catchall": false
       },
       {
-        "topic_id": "A",
-        "label": "記憶體 / HBM",
-        "heat": 84.1,
-        "volume": 18,
-        "engagement": 1035,
-        "entities": [
-          "SK海力士",
-          "美國",
-          "亞洲",
-          "美光",
-          "輝達"
-        ],
-        "is_catchall": false
-      },
-      {
         "topic_id": "D",
         "label": "CSP / 資料中心",
-        "heat": 61.0,
-        "volume": 14,
-        "engagement": 683,
+        "heat": 88.7,
+        "volume": 22,
+        "engagement": 2089,
         "entities": [
           "台積電",
           "台灣",
@@ -81,11 +66,50 @@
         "is_catchall": false
       },
       {
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
+        "heat": 63.5,
+        "volume": 16,
+        "engagement": 1081,
+        "entities": [
+          "SK海力士",
+          "美國",
+          "亞洲",
+          "美光",
+          "輝達"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "K",
+        "label": "AI 模型 / 應用",
+        "heat": 33.0,
+        "volume": 10,
+        "engagement": 905,
+        "entities": [
+          "雙雄"
+        ],
+        "is_catchall": false
+      },
+      {
+        "topic_id": "C",
+        "label": "ASIC / 自研晶片",
+        "heat": 26.8,
+        "volume": 9,
+        "engagement": 771,
+        "entities": [
+          "博通",
+          "聯發科",
+          "華爾街"
+        ],
+        "is_catchall": false
+      },
+      {
         "topic_id": "F",
         "label": "晶圓代工 / 先進製程",
-        "heat": 33.1,
-        "volume": 12,
-        "engagement": 207,
+        "heat": 20.1,
+        "volume": 10,
+        "engagement": 420,
         "entities": [
           "台積電",
           "台灣",
@@ -98,7 +122,7 @@
       {
         "topic_id": "M",
         "label": "台股市場",
-        "heat": 25.3,
+        "heat": 14.9,
         "volume": 11,
         "engagement": 193,
         "entities": [
@@ -111,44 +135,11 @@
         "is_catchall": false
       },
       {
-        "topic_id": "K",
-        "label": "AI 模型 / 應用",
-        "heat": 19.6,
-        "volume": 6,
-        "engagement": 338,
-        "entities": [
-          "雙雄"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": "C",
-        "label": "ASIC / 自研晶片",
-        "heat": 18.6,
-        "volume": 5,
-        "engagement": 274,
-        "entities": [
-          "博通",
-          "聯發科",
-          "華爾街"
-        ],
-        "is_catchall": false
-      },
-      {
-        "topic_id": "Q",
-        "label": "機器人 / Robotics",
-        "heat": 15.9,
-        "volume": 3,
-        "engagement": 247,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
         "topic_id": "G",
         "label": "IC 設計",
-        "heat": 15.1,
-        "volume": 5,
-        "engagement": 125,
+        "heat": 14.4,
+        "volume": 4,
+        "engagement": 176,
         "entities": [
           "聯發科",
           "博通",
@@ -159,11 +150,20 @@
         "is_catchall": false
       },
       {
+        "topic_id": "Q",
+        "label": "機器人 / Robotics",
+        "heat": 13.2,
+        "volume": 3,
+        "engagement": 351,
+        "entities": [],
+        "is_catchall": false
+      },
+      {
         "topic_id": "O",
         "label": "邊緣 AI / 新終端",
-        "heat": 14.2,
+        "heat": 13.2,
         "volume": 3,
-        "engagement": 98,
+        "engagement": 149,
         "entities": [
           "張力",
           "臨門"
@@ -173,9 +173,9 @@
       {
         "topic_id": "J",
         "label": "PCB / 載板 / 被動元件",
-        "heat": 13.8,
-        "volume": 3,
-        "engagement": 84,
+        "heat": 12.6,
+        "volume": 5,
+        "engagement": 106,
         "entities": [
           "長利",
           "台南",
@@ -188,7 +188,7 @@
       {
         "topic_id": "L",
         "label": "總經 / Fed",
-        "heat": 12.3,
+        "heat": 10.7,
         "volume": 3,
         "engagement": 48,
         "entities": [
@@ -201,24 +201,18 @@
         "is_catchall": false
       },
       {
-        "topic_id": "S",
-        "label": "電網 / 能源基礎設施",
-        "heat": 11.6,
+        "topic_id": "E",
+        "label": "AI 伺服器供應鏈",
+        "heat": 10.0,
         "volume": 2,
-        "engagement": 32,
-        "entities": [
-          "瞄準電力",
-          "穩懋",
-          "華城",
-          "中裕",
-          "修正"
-        ],
+        "engagement": 73,
+        "entities": [],
         "is_catchall": false
       },
       {
         "topic_id": "N",
         "label": "地緣政治 / 政策",
-        "heat": 11.4,
+        "heat": 10.0,
         "volume": 3,
         "engagement": 28,
         "entities": [
@@ -231,38 +225,26 @@
         "is_catchall": false
       },
       {
-        "topic_id": "E",
-        "label": "AI 伺服器供應鏈",
+        "topic_id": "S",
+        "label": "電網 / 能源基礎設施",
         "heat": 10.0,
-        "volume": 1,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": "I",
-        "label": "電源 / 電力設備",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 0,
-        "entities": [],
-        "is_catchall": false
-      },
-      {
-        "topic_id": "H",
-        "label": "網通 / 光通訊",
-        "heat": 10.0,
-        "volume": 1,
-        "engagement": 0,
-        "entities": [],
+        "volume": 2,
+        "engagement": 32,
+        "entities": [
+          "瞄準電力",
+          "穩懋",
+          "華城",
+          "中裕",
+          "修正"
+        ],
         "is_catchall": false
       },
       {
         "topic_id": "other",
-        "label": "其他（未歸類，136 篇）",
+        "label": "其他（未歸類，175 篇）",
         "heat": 10.0,
-        "volume": 136,
-        "engagement": 8484,
+        "volume": 175,
+        "engagement": 12102,
         "entities": [
           "台灣",
           "輝達",
@@ -337,103 +319,17 @@
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2026-12-29T01:27:40.726289+00:00",
-        "bucket_end": "2026-12-29T03:10:32.154860+00:00",
-        "positive": 6,
+        "bucket_start": "2026-12-29T12:25:44.000006+08:00",
+        "bucket_end": "2026-12-29T14:08:35.428577+08:00",
+        "positive": 3,
         "neutral": 5,
-        "negative": 2,
-        "positive_engagement": 0,
-        "neutral_engagement": 105,
-        "negative_engagement": 40,
-        "net_sentiment": 30.8,
-        "post_count": 13,
-        "engagement": 145,
-        "top_topics": [
-          {
-            "topic_id": "F",
-            "label": "晶圓代工 / 先進製程",
-            "count": 4
-          },
-          {
-            "topic_id": "B",
-            "label": "GPU / AI 加速器",
-            "count": 3
-          },
-          {
-            "topic_id": "A",
-            "label": "記憶體 / HBM",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Cantor Fitzgerald: \"We believe custom silicon grows to ~50 % of units by CY30 (which includes AVGO, MRVL, MTEK and others). Unit deployments at Frontier models are set to move meaningfully higher in C",
-            "url": "https://x.com/pequityresearch/status/2137735354274971658",
-            "interaction": 105
-          },
-          {
-            "handle": "statementdog",
-            "platform": "X",
-            "text": "The Pentagon’s decision to take CXMT off its list of Chinese military companies hasn’t changed our view. We still expect a DRAM shortage in 2027.  We expect CXMT to shift more capacity to advanced nod",
-            "url": "https://x.com/statementdog/status/2137742652254613673",
-            "interaction": 40
-          }
-        ],
-        "net_sentiment_smoothed": -6.9,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-29T03:10:32.154860+00:00",
-        "bucket_end": "2026-12-29T04:53:23.583431+00:00",
-        "positive": 0,
-        "neutral": 3,
         "negative": 5,
-        "positive_engagement": 0,
-        "neutral_engagement": 391,
-        "negative_engagement": 107,
-        "net_sentiment": -62.5,
-        "post_count": 8,
-        "engagement": 498,
-        "top_topics": [
-          {
-            "topic_id": "A",
-            "label": "記憶體 / HBM",
-            "count": 2
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "jukan05",
-            "platform": "X",
-            "text": "96GB VRAM??",
-            "url": "https://x.com/jukan05/status/2137749285315944472",
-            "interaction": 391
-          },
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Damnang says some customers have brought up consideration for 16-Hi HBM with memory makers; however, probability of it going through likely remains low for now.  $MU $DRAM $EWY $SKHY",
-            "url": "https://x.com/pequityresearch/status/2137750208872333522",
-            "interaction": 51
-          }
-        ],
-        "net_sentiment_smoothed": -5.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-29T04:53:23.583431+00:00",
-        "bucket_end": "2026-12-29T06:36:15.012002+00:00",
-        "positive": 7,
-        "neutral": 6,
-        "negative": 5,
-        "positive_engagement": 503,
+        "positive_engagement": 547,
         "neutral_engagement": 0,
-        "negative_engagement": 261,
-        "net_sentiment": 11.1,
-        "post_count": 18,
-        "engagement": 764,
+        "negative_engagement": 266,
+        "net_sentiment": -15.4,
+        "post_count": 13,
+        "engagement": 813,
         "top_topics": [
           {
             "topic_id": "B",
@@ -444,11 +340,6 @@
             "topic_id": "J",
             "label": "PCB / 載板 / 被動元件",
             "count": 1
-          },
-          {
-            "topic_id": "A",
-            "label": "記憶體 / HBM",
-            "count": 1
           }
         ],
         "top_posts": [
@@ -457,36 +348,36 @@
             "platform": "X",
             "text": "I’m watching today’s presentation from Moore Threads, and this is really interesting.  Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.",
             "url": "https://x.com/jukan05/status/2137779397197521021",
-            "interaction": 499
+            "interaction": 547
           },
           {
             "handle": "pequityresearch",
             "platform": "X",
             "text": "Elon Musk claims SpaceX does not receive discounts for compute purchases from Nvidia, as previously reported by NYT.  \"As far as I know, we’re paying the same price as everyone else. Nvidia is rigorou",
             "url": "https://x.com/pequityresearch/status/2137787730733961515",
-            "interaction": 192
+            "interaction": 193
           }
         ],
-        "net_sentiment_smoothed": -4.1,
+        "net_sentiment_smoothed": -1.2,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T06:36:15.012002+00:00",
-        "bucket_end": "2026-12-29T08:19:06.440573+00:00",
-        "positive": 2,
-        "neutral": 8,
-        "negative": 2,
-        "positive_engagement": 98,
-        "neutral_engagement": 341,
+        "bucket_start": "2026-12-29T14:08:35.428577+08:00",
+        "bucket_end": "2026-12-29T15:51:26.857148+08:00",
+        "positive": 6,
+        "neutral": 7,
+        "negative": 4,
+        "positive_engagement": 105,
+        "neutral_engagement": 533,
         "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 12,
-        "engagement": 439,
+        "net_sentiment": 11.8,
+        "post_count": 17,
+        "engagement": 638,
         "top_topics": [
           {
             "topic_id": "A",
             "label": "記憶體 / HBM",
-            "count": 2
+            "count": 3
           },
           {
             "topic_id": "B",
@@ -505,31 +396,31 @@
             "platform": "X",
             "text": "TrendForce’s 1Q27 Memory Price Outlook  Conventional DRAM prices are expected to rise 3–8% QoQ, while overall NAND Flash prices are expected to decline 3–8% QoQ. The NAND outlook has deteriorated from",
             "url": "https://x.com/jukan05/status/2137807264887300569",
-            "interaction": 325
+            "interaction": 388
           },
           {
             "handle": "pequityresearch",
             "platform": "X",
             "text": "Meritz Securities: Server DRAM  > The average price of 32GB 4800/5600 server DDR5 RDIMMs fell 2.8% WoW to $1,200 on December 28   > After declining by a few percentage points each week since October, ",
             "url": "https://x.com/pequityresearch/status/2137802798360039474",
-            "interaction": 98
+            "interaction": 101
           }
         ],
-        "net_sentiment_smoothed": -5.3,
+        "net_sentiment_smoothed": 11.6,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T08:19:06.440573+00:00",
-        "bucket_end": "2026-12-29T10:01:57.869144+00:00",
+        "bucket_start": "2026-12-29T15:51:26.857148+08:00",
+        "bucket_end": "2026-12-29T17:34:18.285719+08:00",
         "positive": 10,
-        "neutral": 27,
+        "neutral": 29,
         "negative": 10,
         "positive_engagement": 145,
-        "neutral_engagement": 624,
+        "neutral_engagement": 627,
         "negative_engagement": 144,
         "net_sentiment": 0.0,
-        "post_count": 47,
-        "engagement": 913,
+        "post_count": 49,
+        "engagement": 916,
         "top_topics": [
           {
             "topic_id": "F",
@@ -563,21 +454,21 @@
             "interaction": 92
           }
         ],
-        "net_sentiment_smoothed": 10.9,
+        "net_sentiment_smoothed": 12.6,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2026-12-29T10:01:57.869144+00:00",
-        "bucket_end": "2026-12-29T11:44:49.297715+00:00",
-        "positive": 2,
+        "bucket_start": "2026-12-29T17:34:18.285719+08:00",
+        "bucket_end": "2026-12-29T19:17:09.714290+08:00",
+        "positive": 1,
         "neutral": 1,
-        "negative": 1,
-        "positive_engagement": 58,
+        "negative": 0,
+        "positive_engagement": 47,
         "neutral_engagement": 18,
-        "negative_engagement": 50,
-        "net_sentiment": 25.0,
-        "post_count": 4,
-        "engagement": 126,
+        "negative_engagement": 0,
+        "net_sentiment": 50.0,
+        "post_count": 2,
+        "engagement": 65,
         "top_topics": [
           {
             "topic_id": "A",
@@ -587,41 +478,36 @@
         ],
         "top_posts": [
           {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Civil service numbers hit 21-year high despite Labour’s vow of cuts",
-            "url": "https://x.com/FT/status/2137874231895420962",
-            "interaction": 50
-          },
-          {
             "handle": "statementdog",
             "platform": "X",
             "text": "Just finished reading Cloudflare's 2026 Year in Review. A few things I found interesting:  Bot traffic grew 94% this year. Human traffic grew 27%. I'm a little surprised human traffic is still growing",
             "url": "https://x.com/statementdog/status/2137858436918399110",
-            "interaction": 41
+            "interaction": 47
+          },
+          {
+            "handle": "HyperTechInvest",
+            "platform": "X",
+            "text": "JUST IN: TrendForce now expects NAND contract prices to fall 3% to 8% in Q1 2027, after rising 8% to 13% in Q4  On November 19, it expected prices to be flat to down 5%  Conventional DRAM prices are s",
+            "url": "https://x.com/HyperTechInvest/status/2137860806997844016",
+            "interaction": 18
           }
         ],
-        "net_sentiment_smoothed": 15.9,
+        "net_sentiment_smoothed": 19.5,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T11:44:49.297715+00:00",
-        "bucket_end": "2026-12-29T13:27:40.726286+00:00",
-        "positive": 11,
+        "bucket_start": "2026-12-29T19:17:09.714290+08:00",
+        "bucket_end": "2026-12-29T21:00:01.142861+08:00",
+        "positive": 12,
         "neutral": 4,
-        "negative": 7,
-        "positive_engagement": 1439,
-        "neutral_engagement": 975,
-        "negative_engagement": 1489,
-        "net_sentiment": 18.2,
-        "post_count": 22,
-        "engagement": 3903,
+        "negative": 8,
+        "positive_engagement": 1895,
+        "neutral_engagement": 983,
+        "negative_engagement": 1526,
+        "net_sentiment": 16.7,
+        "post_count": 24,
+        "engagement": 4404,
         "top_topics": [
-          {
-            "topic_id": "B",
-            "label": "GPU / AI 加速器",
-            "count": 1
-          },
           {
             "topic_id": "A",
             "label": "記憶體 / HBM",
@@ -637,28 +523,28 @@
             "interaction": 787
           },
           {
-            "handle": "yutinghaosfinance",
-            "platform": "Facebook",
-            "text": "烏克蘭淪為全球詐騙重鎮，詐騙電話中心迅速發展成規模高達120億美元的地下產業，估計全國約有1,500個詐騙據點，僱用多達6萬名員工，每月營收最高可能達10億美元。\n……\n \n查看更多",
-            "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid0U7RryZXxGgb27WPn2DhLMfQ9cEtvegB68XaBt8w8rhcQW9cHD7NNcJpiHymrAi6Yl?comment_id=1767150071598970",
-            "interaction": 456
+            "handle": "aleabitoreddit",
+            "platform": "X",
+            "text": "+92.31% in 1 day for Sherritt is kinda wild.  Not sure if ppl remember… but back in January, I shared my Gold Reserve thesis following Venezuela’s regime change.  That one closed up +92.86% the next d",
+            "url": "https://x.com/aleabitoreddit/status/2137888794242396297",
+            "interaction": 566
           }
         ],
-        "net_sentiment_smoothed": 15.9,
+        "net_sentiment_smoothed": 18.5,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T13:27:40.726286+00:00",
-        "bucket_end": "2026-12-29T15:10:32.154857+00:00",
-        "positive": 5,
+        "bucket_start": "2026-12-29T21:00:01.142861+08:00",
+        "bucket_end": "2026-12-29T22:42:52.571432+08:00",
+        "positive": 7,
         "neutral": 5,
-        "negative": 1,
-        "positive_engagement": 476,
-        "neutral_engagement": 392,
-        "negative_engagement": 20,
-        "net_sentiment": 36.4,
-        "post_count": 11,
-        "engagement": 888,
+        "negative": 4,
+        "positive_engagement": 608,
+        "neutral_engagement": 399,
+        "negative_engagement": 57,
+        "net_sentiment": 18.8,
+        "post_count": 16,
+        "engagement": 1064,
         "top_topics": [
           {
             "topic_id": "B",
@@ -666,13 +552,8 @@
             "count": 2
           },
           {
-            "topic_id": "C",
-            "label": "ASIC / 自研晶片",
-            "count": 1
-          },
-          {
-            "topic_id": "D",
-            "label": "CSP / 資料中心",
+            "topic_id": "J",
+            "label": "PCB / 載板 / 被動元件",
             "count": 1
           }
         ],
@@ -685,29 +566,82 @@
             "interaction": 313
           },
           {
-            "handle": "FT",
+            "handle": "HyperTechInvest",
             "platform": "X",
-            "text": "Good morning New York, while you were sleeping this was our most read story. mrf.lu/Gc6G3",
-            "url": "https://x.com/FT/status/2137912066916663448",
-            "interaction": 182
+            "text": "Very interesting hire:   $NBIS has brought on $HUT former SVP of Energy  Hut 8 has been one of the most effective companies at securing power for AI data centers  He has focused mostly on Texas sites,",
+            "url": "https://x.com/HyperTechInvest/status/2137898166825697462",
+            "interaction": 186
           }
         ],
-        "net_sentiment_smoothed": 9.9,
+        "net_sentiment_smoothed": 20.2,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T15:10:32.154857+00:00",
-        "bucket_end": "2026-12-29T16:53:23.583428+00:00",
-        "positive": 2,
-        "neutral": 10,
+        "bucket_start": "2026-12-29T22:42:52.571432+08:00",
+        "bucket_end": "2026-12-30T00:25:44.000003+08:00",
+        "positive": 3,
+        "neutral": 9,
         "negative": 2,
-        "positive_engagement": 53,
-        "neutral_engagement": 226,
-        "negative_engagement": 46,
-        "net_sentiment": 0.0,
+        "positive_engagement": 1241,
+        "neutral_engagement": 244,
+        "negative_engagement": 57,
+        "net_sentiment": 7.1,
         "post_count": 14,
-        "engagement": 325,
+        "engagement": 1542,
         "top_topics": [
+          {
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
+            "count": 3
+          },
+          {
+            "topic_id": "K",
+            "label": "AI 模型 / 應用",
+            "count": 2
+          },
+          {
+            "topic_id": "A",
+            "label": "記憶體 / HBM",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "aleabitoreddit",
+            "platform": "X",
+            "text": "$SIVE and Ayar are my favorite public-private optical pair over a longer timeframe as well.   I think Western CW DFB laser + optical I/O companies will be a major theme for 2027.   As for a certain pu",
+            "url": "https://x.com/aleabitoreddit/status/2137934273386860871",
+            "interaction": 1083
+          },
+          {
+            "handle": "pequityresearch",
+            "platform": "X",
+            "text": "Deutsche Bank: AI data center operators by GW  $MSFT $AMZN $ORCL $META $SPCX $GOOGL",
+            "url": "https://x.com/pequityresearch/status/2137941722944696718",
+            "interaction": 118
+          }
+        ],
+        "net_sentiment_smoothed": 8.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-30T00:25:44.000003+08:00",
+        "bucket_end": "2026-12-30T02:08:35.428574+08:00",
+        "positive": 3,
+        "neutral": 7,
+        "negative": 2,
+        "positive_engagement": 180,
+        "neutral_engagement": 1032,
+        "negative_engagement": 116,
+        "net_sentiment": 8.3,
+        "post_count": 12,
+        "engagement": 1328,
+        "top_topics": [
+          {
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 2
+          },
           {
             "topic_id": "D",
             "label": "CSP / 資料中心",
@@ -716,59 +650,6 @@
           {
             "topic_id": "A",
             "label": "記憶體 / HBM",
-            "count": 1
-          },
-          {
-            "topic_id": "K",
-            "label": "AI 模型 / 應用",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Deutsche Bank: AI data center operators by GW  $MSFT $AMZN $ORCL $META $SPCX $GOOGL",
-            "url": "https://x.com/pequityresearch/status/2137941722944696718",
-            "interaction": 98
-          },
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "The payout was below the £477mn for the previous year. mrf.lu/GcvSV",
-            "url": "https://x.com/FT/status/2137949603521552537",
-            "interaction": 48
-          }
-        ],
-        "net_sentiment_smoothed": 2.7,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-29T16:53:23.583428+00:00",
-        "bucket_end": "2026-12-29T18:36:15.011999+00:00",
-        "positive": 2,
-        "neutral": 3,
-        "negative": 5,
-        "positive_engagement": 118,
-        "neutral_engagement": 723,
-        "negative_engagement": 383,
-        "net_sentiment": -30.0,
-        "post_count": 10,
-        "engagement": 1224,
-        "top_topics": [
-          {
-            "topic_id": "K",
-            "label": "AI 模型 / 應用",
-            "count": 1
-          },
-          {
-            "topic_id": "B",
-            "label": "GPU / AI 加速器",
-            "count": 1
-          },
-          {
-            "topic_id": "D",
-            "label": "CSP / 資料中心",
             "count": 1
           }
         ],
@@ -778,31 +659,31 @@
             "platform": "X",
             "text": "Ethiopia has a new emperor — Opinion",
             "url": "https://x.com/FT/status/2137961097936212220",
-            "interaction": 586
+            "interaction": 805
           },
           {
             "handle": "FT",
             "platform": "X",
-            "text": "Anthropic disables hidden Claude fraud test after spyware accusations",
-            "url": "https://x.com/FT/status/2137974804682535180",
-            "interaction": 212
+            "text": "Opinion: Having been brought low by Iran, President Donald Trump has turned to a smaller war he thinks he can win. The question is not whether the US will succeed in Cuba but whether any operation cou",
+            "url": "https://x.com/FT/status/2137972567239520375",
+            "interaction": 158
           }
         ],
-        "net_sentiment_smoothed": -7.6,
+        "net_sentiment_smoothed": -2.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T18:36:15.011999+00:00",
-        "bucket_end": "2026-12-29T20:19:06.440570+00:00",
-        "positive": 3,
-        "neutral": 2,
-        "negative": 4,
-        "positive_engagement": 185,
-        "neutral_engagement": 223,
-        "negative_engagement": 342,
-        "net_sentiment": -11.1,
-        "post_count": 9,
-        "engagement": 750,
+        "bucket_start": "2026-12-30T02:08:35.428574+08:00",
+        "bucket_end": "2026-12-30T03:51:26.857145+08:00",
+        "positive": 6,
+        "neutral": 1,
+        "negative": 7,
+        "positive_engagement": 397,
+        "neutral_engagement": 342,
+        "negative_engagement": 698,
+        "net_sentiment": -7.1,
+        "post_count": 14,
+        "engagement": 1437,
         "top_topics": [
           {
             "topic_id": "B",
@@ -815,9 +696,57 @@
             "count": 2
           },
           {
+            "topic_id": "K",
+            "label": "AI 模型 / 應用",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Anthropic disables hidden Claude fraud test after spyware accusations",
+            "url": "https://x.com/FT/status/2137974804682535180",
+            "interaction": 368
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "FBI investigates theft of Google’s state of the art AI model",
+            "url": "https://x.com/FT/status/2137997383917080877",
+            "interaction": 342
+          }
+        ],
+        "net_sentiment_smoothed": -10.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-30T03:51:26.857145+08:00",
+        "bucket_end": "2026-12-30T05:34:18.285716+08:00",
+        "positive": 2,
+        "neutral": 4,
+        "negative": 7,
+        "positive_engagement": 62,
+        "neutral_engagement": 252,
+        "negative_engagement": 1043,
+        "net_sentiment": -38.5,
+        "post_count": 13,
+        "engagement": 1357,
+        "top_topics": [
+          {
             "topic_id": "Q",
             "label": "機器人 / Robotics",
             "count": 2
+          },
+          {
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
+            "count": 1
+          },
+          {
+            "topic_id": "A",
+            "label": "記憶體 / HBM",
+            "count": 1
           }
         ],
         "top_posts": [
@@ -826,79 +755,31 @@
             "platform": "X",
             "text": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
             "url": "https://x.com/FT/status/2138003015780974644",
-            "interaction": 198
+            "interaction": 811
           },
           {
-            "handle": "FT",
+            "handle": "HyperTechInvest",
             "platform": "X",
-            "text": "FBI investigates theft of Google’s state of the art AI model",
-            "url": "https://x.com/FT/status/2137997383917080877",
-            "interaction": 165
+            "text": "This seems too simple to be true, but at the same time, I believe it is  The crash in DRAM prices that the market is pricing in is overblown. In fact, with robotics and the advancements we're seeing i",
+            "url": "https://x.com/HyperTechInvest/status/2138005740812157032",
+            "interaction": 99
           }
         ],
-        "net_sentiment_smoothed": -34.9,
+        "net_sentiment_smoothed": -3.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T20:19:06.440570+00:00",
-        "bucket_end": "2026-12-29T22:01:57.869141+00:00",
-        "positive": 1,
+        "bucket_start": "2026-12-30T05:34:18.285716+08:00",
+        "bucket_end": "2026-12-30T07:17:09.714287+08:00",
+        "positive": 3,
         "neutral": 2,
-        "negative": 3,
-        "positive_engagement": 50,
-        "neutral_engagement": 37,
-        "negative_engagement": 149,
-        "net_sentiment": -33.3,
-        "post_count": 6,
-        "engagement": 236,
-        "top_topics": [
-          {
-            "topic_id": "B",
-            "label": "GPU / AI 加速器",
-            "count": 2
-          },
-          {
-            "topic_id": "C",
-            "label": "ASIC / 自研晶片",
-            "count": 1
-          },
-          {
-            "topic_id": "F",
-            "label": "晶圓代工 / 先進製程",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Morgan Stanley on $TSM:   > EUV orders are projected to double in 2027.  > Driven by broad demand from MediaTek, AMD, Apple, Qualcomm, Broadcom, Intel, AI ASICs, and crypto customers, TSMC’s 2nm capac",
-            "url": "https://x.com/pequityresearch/status/2138029794180866278",
-            "interaction": 71
-          },
-          {
-            "handle": "pequityresearch",
-            "platform": "X",
-            "text": "Token pricing back to moving lower, down 14.37% in the past 5 days.",
-            "url": "https://x.com/pequityresearch/status/2138021639015248250",
-            "interaction": 50
-          }
-        ],
-        "net_sentiment_smoothed": -36.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2026-12-29T22:01:57.869141+00:00",
-        "bucket_end": "2026-12-29T23:44:49.297712+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 3,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 46,
-        "net_sentiment": -100.0,
-        "post_count": 3,
-        "engagement": 46,
+        "negative": 5,
+        "positive_engagement": 32,
+        "neutral_engagement": 298,
+        "negative_engagement": 184,
+        "net_sentiment": -20.0,
+        "post_count": 10,
+        "engagement": 514,
         "top_topics": [
           {
             "topic_id": "D",
@@ -906,76 +787,177 @@
             "count": 1
           },
           {
-            "topic_id": "A",
-            "label": "記憶體 / HBM",
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
             "count": 1
+          },
+          {
+            "topic_id": "C",
+            "label": "ASIC / 自研晶片",
+            "count": 1
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "NikkeiAsia",
+            "platform": "X",
+            "text": "Japan automakers set to sell more cars in India than China for 1st time",
+            "url": "https://x.com/NikkeiAsia/status/2138044899073102245",
+            "interaction": 168
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+            "url": "https://x.com/FT/status/2138050440772063428",
+            "interaction": 130
+          }
+        ],
+        "net_sentiment_smoothed": -4.3,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2026-12-30T07:17:09.714287+08:00",
+        "bucket_end": "2026-12-30T09:00:01.142858+08:00",
+        "positive": 6,
+        "neutral": 6,
+        "negative": 1,
+        "positive_engagement": 237,
+        "neutral_engagement": 117,
+        "negative_engagement": 54,
+        "net_sentiment": 38.5,
+        "post_count": 13,
+        "engagement": 408,
+        "top_topics": [
+          {
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 2
+          },
+          {
+            "topic_id": "F",
+            "label": "晶圓代工 / 先進製程",
+            "count": 2
+          },
+          {
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
+            "count": 2
           }
         ],
         "top_posts": [
           {
             "handle": "pequityresearch",
             "platform": "X",
-            "text": "Needham's John Todaro says data center operators need to raise about $23 billion in debt in the next couple of months to hit delivery targets for 2027 and early 2028, and that the market has to digest",
-            "url": "https://x.com/pequityresearch/status/2138037181385974018",
-            "interaction": 26
+            "text": "Nice work from @AurelionRsch breaking down multiple outlook reports from banks.   Starting to see a divergence in capex forecasts among the banks, but Citi remains very optimistic in their forecast co",
+            "url": "https://x.com/pequityresearch/status/2138076427417235907",
+            "interaction": 63
           },
           {
             "handle": "pequityresearch",
             "platform": "X",
             "text": "No, more like 0% they get to AGI in 2027",
             "url": "https://x.com/pequityresearch/status/2138055954738430344",
-            "interaction": 13
+            "interaction": 54
           }
         ],
-        "net_sentiment_smoothed": -37.8,
+        "net_sentiment_smoothed": -0.9,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2026-12-29T23:44:49.297712+00:00",
-        "bucket_end": "2026-12-30T01:27:40.726283+00:00",
-        "positive": 8,
-        "neutral": 12,
-        "negative": 10,
-        "positive_engagement": 102,
-        "neutral_engagement": 304,
-        "negative_engagement": 329,
-        "net_sentiment": -6.7,
-        "post_count": 30,
-        "engagement": 735,
+        "bucket_start": "2026-12-30T09:00:01.142858+08:00",
+        "bucket_end": "2026-12-30T10:42:52.571429+08:00",
+        "positive": 19,
+        "neutral": 19,
+        "negative": 16,
+        "positive_engagement": 843,
+        "neutral_engagement": 750,
+        "negative_engagement": 1332,
+        "net_sentiment": 5.6,
+        "post_count": 54,
+        "engagement": 2925,
         "top_topics": [
           {
             "topic_id": "M",
             "label": "台股市場",
-            "count": 6
+            "count": 8
           },
           {
-            "topic_id": "A",
-            "label": "記憶體 / HBM",
-            "count": 3
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
+            "count": 4
           },
           {
             "topic_id": "B",
             "label": "GPU / AI 加速器",
+            "count": 4
+          }
+        ],
+        "top_posts": [
+          {
+            "handle": "clubhousetechjob",
+            "platform": "Facebook",
+            "text": "#這一篇是幹話請不要看\n…… \n查看更多",
+            "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid0asAdy13k1kUbhza36u1fCCeMro2ZT2CuKUMtCeyeDmLXGei7sfj7L3ynsTzzJJeKl?__cft__[0]=AZgejQUoClfdEQSA83FrEbLmdb2Tl29gSLOs4FiOLQkQbWAUvztIXqc8WrvpgwlGYD7iMnd6RsEIUPci7QbWK_Z5owTsm78aQ0tQNZF1eeMzj_wOJzM4Z5ZYUstB4nWnho0E6EqQEnBIb_-CPvVtGXTkavHyWbi9mRdnKQVmDSR1kWBrsTFj4cZXwck",
+            "interaction": 794
+          },
+          {
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price wa",
+            "url": "https://x.com/jukan05/status/2138082222834151547",
+            "interaction": 566
+          }
+        ],
+        "net_sentiment_smoothed": 8.5,
+        "is_anomaly": true
+      },
+      {
+        "bucket_start": "2026-12-30T10:42:52.571429+08:00",
+        "bucket_end": "2026-12-30T12:25:44+08:00",
+        "positive": 3,
+        "neutral": 5,
+        "negative": 2,
+        "positive_engagement": 28,
+        "neutral_engagement": 391,
+        "negative_engagement": 66,
+        "net_sentiment": 10.0,
+        "post_count": 10,
+        "engagement": 485,
+        "top_topics": [
+          {
+            "topic_id": "B",
+            "label": "GPU / AI 加速器",
+            "count": 3
+          },
+          {
+            "topic_id": "C",
+            "label": "ASIC / 自研晶片",
+            "count": 3
+          },
+          {
+            "topic_id": "D",
+            "label": "CSP / 資料中心",
             "count": 3
           }
         ],
         "top_posts": [
           {
-            "handle": "yutinghaosfinance",
-            "platform": "Facebook",
-            "text": "2026/12/30(三)標普死亡交叉 美債回5%!2027年資金大考驗 全球經濟被綁架?【早晨財經速解讀】\n……\n \n查看更多",
-            "url": "https://www.facebook.com/yutinghaosfinance/videos/1722788032783217/?__cft__[0]=AZhrms8I539a06KQoHoYRhIIlDb9LoW4uL16Fg5JpQvUKiuyLks3dWs19CPAXAIU1vSbi280ui7WPhx3gHK6IXNShUVuvSDz414EDVIuEOV-DSCANHHCVv_uxY5wOQIpkTxBHqpDt5nZfX4pm0kshNyWMmZ_Q88fHw0gqb9KtePj0RFSXMMxhHo_mRTrD5SifH_XdA",
-            "interaction": 165
+            "handle": "jukan05",
+            "platform": "X",
+            "text": "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips  Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.  Over the past few month",
+            "url": "https://x.com/jukan05/status/2138105654510547385",
+            "interaction": 320
           },
           {
-            "handle": "technewsinside",
-            "platform": "Facebook",
-            "text": "博通最多機構點名！\n#華爾街2027首選股出爐\n…… \n查看更多",
-            "url": "https://www.facebook.com/technewsinside/posts/pfbid022DTmEHQSp9u3RvksQyoVUUYVLNpCEYnjHkPMujMurQBQwaCsupf5KfPavHjz7rHul?__cft__[0]=AZhBSb0CnoeYj4ITKAdesvPacnTwz4mGg6IzOc_uhCYJiULy2lPozyae2n8lD377T_-M2H5JbdAxlwVETpHNtctWCptjqwujUq7f4dvffK4mTuf22E3qmt6KwveHAX1VNN60_w9jPCz8RWp3Gu2edcPK000vvz04uL6i9oUwepVOUfm-EypsJGw-xKw",
-            "interaction": 88
+            "handle": "FT",
+            "platform": "X",
+            "text": "Flanked by El Salvador’s Nayib Bukele and Argentina’s Javier Milei, the US president said secretary of state Marco Rubio had been speaking with Cuban representatives on a ‘daily basis, an hourly basis",
+            "url": "https://x.com/FT/status/2138106484747534493",
+            "interaction": 61
           }
         ],
-        "net_sentiment_smoothed": -46.7,
+        "net_sentiment_smoothed": 18.0,
         "is_anomaly": false
       }
     ],
@@ -985,14 +967,6 @@
         "label": "GPU / AI 加速器",
         "cells": [
           {
-            "net_sentiment": 66.7,
-            "volume": 3
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 2
           },
@@ -1009,49 +983,11 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 2
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
-            "net_sentiment": -33.3,
-            "volume": 3
-          }
-        ]
-      },
-      {
-        "topic_id": "A",
-        "label": "記憶體 / HBM",
-        "cells": [
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
+            "net_sentiment": 100.0,
             "volume": 2
           },
           {
@@ -1063,43 +999,27 @@
             "volume": 2
           },
           {
-            "net_sentiment": -100.0,
-            "volume": 3
-          },
-          {
             "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 2
           },
           {
             "net_sentiment": 100.0,
             "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": -100.0,
             "volume": 1
           },
           {
-            "net_sentiment": -66.7,
+            "net_sentiment": 50.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 4
+          },
+          {
+            "net_sentiment": 33.3,
             "volume": 3
           }
         ]
@@ -1109,20 +1029,12 @@
         "label": "CSP / 資料中心",
         "cells": [
           {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
             "net_sentiment": 0.0,
             "volume": 0
           },
           {
             "net_sentiment": 100.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 50.0,
@@ -1137,15 +1049,177 @@
             "volume": 0
           },
           {
-            "net_sentiment": 100.0,
-            "volume": 1
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 2
           },
           {
             "net_sentiment": -50.0,
             "volume": 2
           },
           {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 2
+          },
+          {
             "net_sentiment": 0.0,
+            "volume": 4
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 3
+          }
+        ]
+      },
+      {
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 66.7,
+            "volume": 3
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": -66.7,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "M",
+        "label": "台股市場",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 33.3,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 25.0,
+            "volume": 8
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "K",
+        "label": "AI 模型 / 應用",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
             "volume": 1
           },
           {
@@ -1157,11 +1231,43 @@
             "volume": 0
           },
           {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 2
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
             "net_sentiment": -100.0,
             "volume": 1
           },
           {
-            "net_sentiment": -50.0,
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 100.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
             "volume": 2
           }
         ]
@@ -1170,14 +1276,6 @@
         "topic_id": "F",
         "label": "晶圓代工 / 先進製程",
         "cells": [
-          {
-            "net_sentiment": 100.0,
-            "volume": 4
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
           {
             "net_sentiment": 0.0,
             "volume": 0
@@ -1215,136 +1313,20 @@
             "volume": 0
           },
           {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
             "net_sentiment": -100.0,
             "volume": 1
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          }
-        ]
-      },
-      {
-        "topic_id": "M",
-        "label": "台股市場",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 33.3,
-            "volume": 3
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 33.3,
-            "volume": 6
-          }
-        ]
-      },
-      {
-        "topic_id": "K",
-        "label": "AI 模型 / 應用",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": -50.0,
             "volume": 2
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": -100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -1375,29 +1357,38 @@
       {
         "handle": "TrendForce",
         "platform": "X",
-        "top_topic_id": "A",
-        "top_topic_label": "記憶體 / HBM",
+        "top_topic_id": "B",
+        "top_topic_label": "GPU / AI 加速器",
         "focus_share": 0.667,
         "post_count": 3,
         "unclustered_posts": 0
       },
       {
-        "handle": "dnystedt",
+        "handle": "jukan05",
         "platform": "X",
-        "top_topic_id": "F",
-        "top_topic_label": "晶圓代工 / 先進製程",
-        "focus_share": 0.625,
-        "post_count": 8,
-        "unclustered_posts": 1
+        "top_topic_id": "B",
+        "top_topic_label": "GPU / AI 加速器",
+        "focus_share": 0.5,
+        "post_count": 4,
+        "unclustered_posts": 0
       },
       {
-        "handle": "HyperTechInvest",
+        "handle": "outerninth",
         "platform": "X",
-        "top_topic_id": "A",
-        "top_topic_label": "記憶體 / HBM",
+        "top_topic_id": "J",
+        "top_topic_label": "PCB / 載板 / 被動元件",
         "focus_share": 0.5,
         "post_count": 4,
         "unclustered_posts": 2
+      },
+      {
+        "handle": "statementdog",
+        "platform": "X",
+        "top_topic_id": "D",
+        "top_topic_label": "CSP / 資料中心",
+        "focus_share": 0.5,
+        "post_count": 2,
+        "unclustered_posts": 1
       },
       {
         "handle": "subhash-km-6b5443123",
@@ -1413,26 +1404,26 @@
         "platform": "X",
         "top_topic_id": "B",
         "top_topic_label": "GPU / AI 加速器",
-        "focus_share": 0.444,
-        "post_count": 18,
+        "focus_share": 0.4,
+        "post_count": 20,
         "unclustered_posts": 3
       },
       {
-        "handle": "jukan05",
+        "handle": "HyperTechInvest",
         "platform": "X",
         "top_topic_id": "A",
         "top_topic_label": "記憶體 / HBM",
-        "focus_share": 0.333,
-        "post_count": 3,
-        "unclustered_posts": 1
+        "focus_share": 0.4,
+        "post_count": 5,
+        "unclustered_posts": 3
       },
       {
-        "handle": "statementdog",
+        "handle": "dnystedt",
         "platform": "X",
-        "top_topic_id": "D",
-        "top_topic_label": "CSP / 資料中心",
-        "focus_share": 0.333,
-        "post_count": 3,
+        "top_topic_id": "B",
+        "top_topic_label": "GPU / AI 加速器",
+        "focus_share": 0.375,
+        "post_count": 8,
         "unclustered_posts": 1
       },
       {
@@ -1445,6 +1436,24 @@
         "unclustered_posts": 4
       },
       {
+        "handle": "tphuang",
+        "platform": "X",
+        "top_topic_id": "B",
+        "top_topic_label": "GPU / AI 加速器",
+        "focus_share": 0.25,
+        "post_count": 8,
+        "unclustered_posts": 5
+      },
+      {
+        "handle": "tengyanAI",
+        "platform": "X",
+        "top_topic_id": "C",
+        "top_topic_label": "ASIC / 自研晶片",
+        "focus_share": 0.25,
+        "post_count": 4,
+        "unclustered_posts": 3
+      },
+      {
         "handle": "ctee.fans",
         "platform": "Facebook",
         "top_topic_id": "M",
@@ -1452,15 +1461,6 @@
         "focus_share": 0.225,
         "post_count": 40,
         "unclustered_posts": 24
-      },
-      {
-        "handle": "tphuang",
-        "platform": "X",
-        "top_topic_id": "B",
-        "top_topic_label": "GPU / AI 加速器",
-        "focus_share": 0.167,
-        "post_count": 6,
-        "unclustered_posts": 5
       },
       {
         "handle": "technewsinside",
@@ -1481,16 +1481,25 @@
         "unclustered_posts": 12
       },
       {
+        "handle": "NikkeiAsia",
+        "platform": "X",
+        "top_topic_id": "D",
+        "top_topic_label": "CSP / 資料中心",
+        "focus_share": 0.026,
+        "post_count": 38,
+        "unclustered_posts": 37
+      },
+      {
         "handle": "FT",
         "platform": "X",
         "top_topic_id": "D",
         "top_topic_label": "CSP / 資料中心",
-        "focus_share": 0.022,
-        "post_count": 45,
-        "unclustered_posts": 43
+        "focus_share": 0.02,
+        "post_count": 51,
+        "unclustered_posts": 49
       },
       {
-        "handle": "NikkeiAsia",
+        "handle": "QQ_Timmy",
         "platform": "X",
         "top_topic_id": "other",
         "top_topic_label": "其他（未歸類）",
@@ -1499,84 +1508,93 @@
         "unclustered_posts": 14
       },
       {
-        "handle": "QQ_Timmy",
+        "handle": "aleabitoreddit",
         "platform": "X",
         "top_topic_id": "other",
         "top_topic_label": "其他（未歸類）",
         "focus_share": 0.0,
-        "post_count": 12,
-        "unclustered_posts": 12
+        "post_count": 2,
+        "unclustered_posts": 2
+      },
+      {
+        "handle": "SemiAnalysis_",
+        "platform": "X",
+        "top_topic_id": "other",
+        "top_topic_label": "其他（未歸類）",
+        "focus_share": 0.0,
+        "post_count": 1,
+        "unclustered_posts": 1
       }
     ],
     "top_engagement_ranking": [
       {
         "topic_id": "B",
         "label": "GPU / AI 加速器",
-        "total_engagement": 1453,
-        "post_count": 20,
-        "top_account": "pequityresearch",
-        "top_account_platform": "X",
-        "top_account_engagement": 800,
-        "is_catchall": false
-      },
-      {
-        "topic_id": "A",
-        "label": "記憶體 / HBM",
-        "total_engagement": 1035,
-        "post_count": 18,
+        "total_engagement": 2126,
+        "post_count": 23,
         "top_account": "jukan05",
         "top_account_platform": "X",
-        "top_account_engagement": 325,
+        "top_account_engagement": 867,
         "is_catchall": false
       },
       {
         "topic_id": "D",
         "label": "CSP / 資料中心",
-        "total_engagement": 683,
-        "post_count": 14,
-        "top_account": "pequityresearch",
+        "total_engagement": 2089,
+        "post_count": 22,
+        "top_account": "jukan05",
         "top_account_platform": "X",
-        "top_account_engagement": 401,
+        "top_account_engagement": 886,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "A",
+        "label": "記憶體 / HBM",
+        "total_engagement": 1081,
+        "post_count": 16,
+        "top_account": "jukan05",
+        "top_account_platform": "X",
+        "top_account_engagement": 388,
         "is_catchall": false
       },
       {
         "topic_id": "K",
         "label": "AI 模型 / 應用",
-        "total_engagement": 338,
-        "post_count": 6,
+        "total_engagement": 905,
+        "post_count": 10,
         "top_account": "FT",
         "top_account_platform": "X",
-        "top_account_engagement": 212,
+        "top_account_engagement": 368,
         "is_catchall": false
       },
       {
         "topic_id": "C",
         "label": "ASIC / 自研晶片",
-        "total_engagement": 274,
-        "post_count": 5,
-        "top_account": "pequityresearch",
+        "total_engagement": 771,
+        "post_count": 9,
+        "top_account": "jukan05",
         "top_account_platform": "X",
-        "top_account_engagement": 169,
-        "is_catchall": false
-      },
-      {
-        "topic_id": "Q",
-        "label": "機器人 / Robotics",
-        "total_engagement": 247,
-        "post_count": 3,
-        "top_account": "pequityresearch",
-        "top_account_platform": "X",
-        "top_account_engagement": 189,
+        "top_account_engagement": 320,
         "is_catchall": false
       },
       {
         "topic_id": "F",
         "label": "晶圓代工 / 先進製程",
-        "total_engagement": 207,
-        "post_count": 12,
-        "top_account": "technewsinside",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 92,
+        "total_engagement": 420,
+        "post_count": 10,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 162,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "Q",
+        "label": "機器人 / Robotics",
+        "total_engagement": 351,
+        "post_count": 3,
+        "top_account": "pequityresearch",
+        "top_account_platform": "X",
+        "top_account_engagement": 252,
         "is_catchall": false
       },
       {
@@ -1592,31 +1610,41 @@
       {
         "topic_id": "G",
         "label": "IC 設計",
-        "total_engagement": 125,
-        "post_count": 5,
+        "total_engagement": 176,
+        "post_count": 4,
         "top_account": "pequityresearch",
         "top_account_platform": "X",
-        "top_account_engagement": 71,
+        "top_account_engagement": 122,
         "is_catchall": false
       },
       {
         "topic_id": "O",
         "label": "邊緣 AI / 新終端",
-        "total_engagement": 98,
+        "total_engagement": 149,
         "post_count": 3,
         "top_account": "pequityresearch",
         "top_account_platform": "X",
-        "top_account_engagement": 71,
+        "top_account_engagement": 122,
         "is_catchall": false
       },
       {
         "topic_id": "J",
         "label": "PCB / 載板 / 被動元件",
-        "total_engagement": 84,
-        "post_count": 3,
+        "total_engagement": 106,
+        "post_count": 5,
         "top_account": "pequityresearch",
         "top_account_platform": "X",
-        "top_account_engagement": 69,
+        "top_account_engagement": 73,
+        "is_catchall": false
+      },
+      {
+        "topic_id": "E",
+        "label": "AI 伺服器供應鏈",
+        "total_engagement": 73,
+        "post_count": 2,
+        "top_account": "dnystedt",
+        "top_account_platform": "X",
+        "top_account_engagement": 73,
         "is_catchall": false
       },
       {
@@ -1650,74 +1678,44 @@
         "is_catchall": false
       },
       {
-        "topic_id": "E",
-        "label": "AI 伺服器供應鏈",
-        "total_engagement": 0,
-        "post_count": 1,
-        "top_account": "dnystedt",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": "I",
-        "label": "電源 / 電力設備",
-        "total_engagement": 0,
-        "post_count": 1,
-        "top_account": "dnystedt",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
-        "topic_id": "H",
-        "label": "網通 / 光通訊",
-        "total_engagement": 0,
-        "post_count": 1,
-        "top_account": "dnystedt",
-        "top_account_platform": "X",
-        "top_account_engagement": 0,
-        "is_catchall": false
-      },
-      {
         "topic_id": "other",
-        "label": "其他（未歸類，136 篇）",
-        "total_engagement": 8484,
-        "post_count": 136,
-        "top_account": "yutinghaosfinance",
-        "top_account_platform": "Facebook",
-        "top_account_engagement": 3001,
+        "label": "其他（未歸類，175 篇）",
+        "total_engagement": 12102,
+        "post_count": 175,
+        "top_account": "FT",
+        "top_account_platform": "X",
+        "top_account_engagement": 4134,
         "is_catchall": true
       }
     ],
     "posting_timeslot_analysis": {
       "slots": {
         "morning": {
-          "post_count": 56,
-          "likes": 2512,
-          "engagement": 2579,
-          "avg_engagement": 46.1
+          "post_count": 84,
+          "likes": 3647,
+          "engagement": 4201,
+          "avg_engagement": 50.0
         },
         "afternoon": {
-          "post_count": 82,
-          "likes": 1958,
-          "engagement": 2172,
-          "avg_engagement": 26.5
+          "post_count": 81,
+          "likes": 2117,
+          "engagement": 2372,
+          "avg_engagement": 29.3
         },
         "evening": {
-          "post_count": 44,
-          "likes": 4524,
-          "engagement": 4995,
-          "avg_engagement": 113.5
+          "post_count": 51,
+          "likes": 6103,
+          "engagement": 6837,
+          "avg_engagement": 134.1
         },
         "late_night": {
-          "post_count": 32,
-          "likes": 1651,
-          "engagement": 2457,
-          "avg_engagement": 76.8
+          "post_count": 46,
+          "likes": 3174,
+          "engagement": 4490,
+          "avg_engagement": 97.6
         }
       },
-      "peak_slot": "afternoon"
+      "peak_slot": "morning"
     },
     "competitor_mentions": null,
     "platform_share_bar": null,
