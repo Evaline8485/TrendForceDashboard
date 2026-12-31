@@ -131,7 +131,21 @@ if grep -q "^$apid daily " .run_pipeline.holder 2>/dev/null; then ok "holder fil
 else fail "holder file names the running PID and job"; fi
 wait
 
-# 9. sync_data's lock: three concurrent syncs all run, one at a time.
+# 9. A run says that it got in line, before it is its turn: if the Mac is shut
+#    down while it waits, that line is all that is left of it
+#    (catchup_missed_runs.py then starts it again). A redundant trigger does not.
+reset
+bash worker.sh core A 3 > a.out & sleep 0.5
+bash worker.sh accounts B 0 > b.out & sleep 0.5
+bash worker.sh accounts C 0 > c.out &
+sleep 0.7
+queued="$(cat b.out)"; started_too_early="$(grep -c '^start B' events.log)"
+wait
+if echo "$queued" | grep -q -E "^\[[0-9-]{10} [0-9:]{8}\] Queued 'accounts' pipeline run" && [ "$started_too_early" -eq 0 ] \
+   && [ "$(cat a.out b.out c.out | grep -c Queued)" -eq 2 ] && [ ! -s c.out ]; then ok "a run logs that it is in line"
+else fail "a run logs that it is in line"; echo "        a: $(cat a.out) b: $queued c: $(cat c.out)"; fi
+
+# 10. sync_data's lock: three concurrent syncs all run, one at a time.
 reset
 for i in 1 2 3; do bash syncworker.sh "s$i" & done; wait
 if [ "$(starts)" -eq 3 ] && [ "$(max_active)" -eq 1 ]; then ok "concurrent syncs all run, one at a time"

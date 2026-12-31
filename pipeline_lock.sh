@@ -99,11 +99,15 @@ lock_release() {
 #   0 = holding the pipeline lock (fd 9) - go ahead;
 #   75 = redundant trigger - exit quietly;
 #   1 = could not take the lock - do NOT run the job unlocked.
+#   Prints "Queued '<job>' pipeline run." first: a run that is still in line
+#   when the Mac is shut down is gone without any other trace, and that line is
+#   how catchup_missed_runs.py knows to start it again.
 pipeline_enter() {
   local job="$1" rc
   lock_try 8 ".run_pipeline.queued.$job"
   rc=$?
   [ "$rc" -ne 0 ] && return "$rc"
+  echo "[$(date '+%Y-%m-%d %H:%M:%S')] Queued '$job' pipeline run."
   lock_wait 9 ".run_pipeline.flock" \
     "run_pipeline '$job' has waited over $((PIPELINE_LOCK_WARN_AFTER / 60)) min for the pipeline lock - the run holding it ($(cat .run_pipeline.holder 2>/dev/null || echo unknown)) may be hung. Check pipeline.log and ps." \
     || return 1

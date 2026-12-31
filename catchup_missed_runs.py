@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Start the scheduled pipeline runs that launchd skipped while the Mac was off.
+"""Start the scheduled runs that a shutdown skipped or cut off.
 
 Run by launchd as com.elainekao.trendforcedash-catchup (at login, then once
 an hour) - see scheduling.md. Not part of any pipeline job.
@@ -13,17 +13,21 @@ on those days: on 2026-12-03 launchd showed runs = 0 for 'daily', which had
 only run on mornings the Mac had merely been asleep (11/30, 12/2).
 
 What it does: for each job, find its most recent scheduled slot (read from
-the job's own plist, so the times are never duplicated here) and the last
-time that job actually started (the "Starting '<job>' pipeline run" lines
-in pipeline.log - this also counts runs the scrapers trigger). A job whose
-last start is older than its latest slot gets one run, via
-`launchctl kickstart`, so it runs under its own label exactly as if launchd
-had fired it - same pipeline lock and queue, same log. Several missed
-slots of one job collapse into one run, as launchd does after sleep, and
-each slot is kicked at most once per boot (STATE_FILE).
+the job's own plist, so the times are never duplicated here) and when the job
+last started and finished (its own lines in pipeline.log - this also counts
+runs the scrapers trigger). A job gets one run, via `launchctl kickstart`, so
+it runs under its own label exactly as if launchd had fired it - same
+pipeline lock and queue, same log - when
+  - it has not started since its latest slot: the Mac was off at that time; or
+  - a restart took its last run: it was still going, or still in line for the
+    pipeline lock, when the Mac was shut down. Added 2026-12-31: the evening
+    before, 'core' was going when the Mac was shut down at 18:16. Its slot
+    counted as done, so the page stayed as it was until the next morning. From
+    11-20 to 12-30, 20 pipeline runs were cut off that way.
+Several missed slots of one job collapse into one run, as launchd does after
+sleep, and each slot is kicked at most once per boot (STATE_FILE).
 
-The Facebook deep scrape (04:45, LOG_JOBS) is checked the same way, from the
-"Starting Facebook scrape run (full)" lines in its own cron.log.
+The scrapers in LOG_JOBS are checked the same way, from their own cron.log.
 
 Quiet unless it starts something or hits a problem. Usage:
     python3 catchup_missed_runs.py              # what launchd runs
@@ -66,62 +70,120 @@ JOBS = ('core', 'scan', 'accounts', 'daily')
 # A slot younger than this is left to launchd: its run may still be waiting
 # for the pipeline lock and not have logged "Starting" yet.
 GRACE = dt.timedelta(minutes=2)
+# The sites are not to be read more often than the schedule says. So a scraper
+# is left alone when its own next run is this close, and when it has started as
+# often in the past day as it does on a full one (LEAST_A_DAY lets one that runs
+# once a day be redone once). 22 hours, so that yesterday's run of the same slot
+# does not count, even if it started late.
+NEXT_SLOT_NEAR = dt.timedelta(hours=1)
+PAST_DAY = dt.timedelta(hours=22)
+LEAST_A_DAY = 2
 # Right after boot, give the network and login a moment before starting runs.
 SETTLE_AFTER_BOOT_S = 300
 PAUSE_BETWEEN_KICKS_S = 10
 
-START_RE = re.compile(r"^\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] Starting '(\w+)' pipeline run")
+STAMP = r"^\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] "
+START_RE = re.compile(STAMP + r"Starting '(\w+)' pipeline run")
+# Both endings count: a run that finished with failures has said so (alert.sh),
+# and the same step would most likely fail again.
+END_RE = re.compile(STAMP + r"'(\w+)' pipeline run (?:complete|finished)")
+# pipeline_lock.sh writes this when a run gets in line.
+QUEUED_RE = re.compile(STAMP + r"Queued '(\w+)' pipeline run")
+
+
+@dataclass(frozen=True)
+class LastRun:
+    """When a job last started, finished and got in line, by its log (None: no such line)."""
+    start: dt.datetime | None = None
+    end: dt.datetime | None = None
+    queued: dt.datetime | None = None
+
+    def lost_to_restart(self, boot):
+        """What a restart did to this job's last run, in words - None if nothing.
+
+        Nothing survives a restart, so a run from before it without an end can't
+        come back. One that was stopped by hand looks the same from then on.
+        """
+        def open_at_boot(opened, *closed):
+            return (boot is not None and opened is not None and opened < boot
+                    and not any(t and t >= opened for t in closed))
+
+        if open_at_boot(self.queued, self.start):
+            return f'was still in line when the Mac was shut down (since {self.queued:%m-%d %H:%M})'
+        if open_at_boot(self.start, self.end):
+            return f'was cut off by a restart (its {self.start:%m-%d %H:%M} run)'
+        return None
 
 
 @dataclass(frozen=True)
 class LogJob:
-    """A scheduled job outside the pipeline, judged by its own start lines.
+    """A scraper, judged by the lines its runs write to their own log.
 
-    `logs` are read oldest first; `start_re` matches the line the job writes
-    when a run starts, with the "YYYY-mm-dd HH:MM:SS" time as group 1.
+    `start_re` and `end_re` match the lines a run starts and ends with, with
+    the "YYYY-mm-dd HH:MM:SS" time as group 1.
     """
     name: str
     label: str
     logs: tuple
     start_re: re.Pattern
+    end_re: re.Pattern
+
+    def history(self):
+        """(its last run, when each run in the log started)"""
+        lines = read_lines(self.logs)
+        starts = [when for _, when in _matches(lines, self.start_re)]
+        ends = [when for _, when in _matches(lines, self.end_re)]
+        return LastRun(max(starts, default=None), max(ends, default=None)), starts
 
 
-FACEBOOK_DIR = HERE.parent / 'TrendforceFacebookScraper'
-# The Facebook deep scrape is the only scraper job here: it runs once a day,
-# at 04:45, so a night with the Mac shut down loses that day's backfill. The
-# other scrapers (X, LinkedIn, Facebook light) run several times a day and
-# their daytime slots fire normally. It opens a Chrome window and runs for
-# hours; the user agreed to that on 2026-12-04. run_all.sh rotates cron.log
-# to cron.log.old at 5MB, so both are read.
+def _scraper(name, label, repo, start, end):
+    # The runners move cron.log to cron.log.old at 5MB, so both are read.
+    logs = tuple(HERE.parent / repo / log for log in ('cron.log.old', 'cron.log'))
+    return LogJob(name, label, logs, re.compile(STAMP + start), re.compile(STAMP + end))
+
+
+# Made up for within the limits above (X suspended the account in 2026-08 for too
+# much reading). All of them open a Chrome window; the Facebook deep scrape runs
+# for hours (the user agreed to that on 2026-12-04). X and LinkedIn were added
+# 2026-12-31: with the Mac off overnight, the first X run of the day was the
+# 12:30 one. The Facebook light run is left out - the deep scrape covers it.
 LOG_JOBS = (
-    LogJob('facebook-full', 'com.elainekao.trendforce-facebook-full',
-           (FACEBOOK_DIR / 'cron.log.old', FACEBOOK_DIR / 'cron.log'),
-           re.compile(r'^\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] Starting Facebook scrape run \(full\)')),
+    _scraper('x', 'com.elainekao.trendforce-daily', 'TrendforceTwitterScraper',
+             r'Starting daily run', r'Daily run complete'),
+    # Both LinkedIn runners wrote just "Done." until 2026-12-31.
+    _scraper('linkedin', 'com.elainekao.trendforce-linkedin', 'TrendforceLinkedinScraper',
+             r'Starting LinkedIn own-account scrape', r'(?:LinkedIn own-account scrape complete|Done)\.'),
+    _scraper('linkedin-profiles', 'com.elainekao.trendforce-linkedin-profiles', 'TrendforceLinkedinScraper',
+             r'Starting LinkedIn profile scrape', r'(?:LinkedIn profile scrape complete|Done)\.'),
+    _scraper('facebook-full', 'com.elainekao.trendforce-facebook-full', 'TrendforceFacebookScraper',
+             r'Starting Facebook scrape run \(full\)', r'Facebook scrape run \(full\) (?:complete|finished)'),
 )
 BOOTTIME_RE = re.compile(r'\bsec = (\d+)')
 
 
-def last_slot(entries, now):
-    """Most recent StartCalendarInterval time at or before `now`.
+def _slots(entries, first_day, days):
+    """Every StartCalendarInterval time in `days` days from `first_day` on.
 
-    Supports the {Hour, Minute} and {Minute} (hourly) forms the dashboard's
-    plists use; anything else raises ValueError rather than being guessed.
+    Supports the {Hour, Minute} and {Minute} (hourly) forms the plists use;
+    anything else raises ValueError rather than being guessed.
     """
-    if isinstance(entries, dict):
-        entries = [entries]
-    candidates = []
-    for entry in entries:
+    for entry in [entries] if isinstance(entries, dict) else entries:
         keys = set(entry)
         if 'Minute' not in keys or keys - {'Hour', 'Minute'}:
             raise ValueError(f'unsupported StartCalendarInterval entry {entry!r}')
-        hours = [int(entry['Hour'])] if 'Hour' in entry else range(24)
-        for days_back in (0, 1):
-            day = (now - dt.timedelta(days=days_back)).date()
-            for hour in hours:
-                slot = dt.datetime.combine(day, dt.time(hour, int(entry['Minute'])))
-                if slot <= now:
-                    candidates.append(slot)
-    return max(candidates) if candidates else None
+        for hour in [int(entry['Hour'])] if 'Hour' in entry else range(24):
+            for n in range(days):
+                yield dt.datetime.combine(first_day + dt.timedelta(days=n), dt.time(hour, int(entry['Minute'])))
+
+
+def last_slot(entries, now):
+    """Most recent StartCalendarInterval time at or before `now`."""
+    return max((s for s in _slots(entries, now.date() - dt.timedelta(days=1), 2) if s <= now), default=None)
+
+
+def next_slot(entries, now):
+    """First StartCalendarInterval time after `now`."""
+    return min((s for s in _slots(entries, now.date(), 2) if s > now), default=None)
 
 
 def _parse_stamp(text):
@@ -132,42 +194,34 @@ def _parse_stamp(text):
         return None
 
 
-def last_starts(lines):
-    """{job: datetime of its latest "Starting '<job>' pipeline run" line}."""
-    starts = {}
-    for line in lines:
-        m = START_RE.match(line)
-        when = _parse_stamp(m.group(1)) if m else None
-        if when is None:
-            continue
-        job = m.group(2)
-        if job not in starts or when > starts[job]:
-            starts[job] = when
-    return starts
-
-
-def read_last_starts(log_path):
-    try:
-        text = Path(log_path).read_bytes().decode('utf-8', 'replace')
-    except OSError:
-        return {}
-    return last_starts(text.splitlines())
-
-
-def latest_start(paths, start_re):
-    """Time of the newest line matching `start_re` in any of `paths`, or None."""
-    latest = None
+def read_lines(paths):
+    """The lines of those files that can be read, in the order given."""
+    lines = []
     for path in paths:
         try:
-            text = Path(path).read_bytes().decode('utf-8', 'replace')
+            lines += Path(path).read_bytes().decode('utf-8', 'replace').splitlines()
         except OSError:
             continue
-        for line in text.splitlines():
-            m = start_re.match(line)
-            when = _parse_stamp(m.group(1)) if m else None
-            if when is not None and (latest is None or when > latest):
-                latest = when
-    return latest
+    return lines
+
+
+def _matches(lines, pattern):
+    """(match, time) for every line that matches and has a real time."""
+    for line in lines:
+        m = pattern.match(line)
+        when = _parse_stamp(m.group(1)) if m else None
+        if when is not None:
+            yield m, when
+
+
+def last_runs(lines):
+    """{job: LastRun} from the lines run_pipeline.sh and pipeline_lock.sh write."""
+    found = {}
+    for field, pattern in (('start', START_RE), ('end', END_RE), ('queued', QUEUED_RE)):
+        for m, when in _matches(lines, pattern):
+            times = found.setdefault(m.group(2), {})
+            times[field] = max(when, times.get(field, when))
+    return {job: LastRun(**times) for job, times in found.items()}
 
 
 def read_schedule(plist_path):
@@ -182,24 +236,42 @@ def read_schedule(plist_path):
     return [cal] if isinstance(cal, dict) else list(cal)
 
 
-def due_jobs(schedules, starts, now, grace=GRACE, order=JOBS):
-    """[(job, missed slot)] for jobs that haven't started since their latest slot, in `order`."""
+def due_jobs(schedules, runs, now, boot=None, order=JOBS, end_counts=False, grace=GRACE):
+    """[(job, its latest slot, why)] for the jobs that need a run now, in `order`.
+
+    `runs` is {job: LastRun}. With `end_counts`, a run that began before the
+    slot but finished after it will do: right for a scraper, which has just
+    read the site, but not for a pipeline job, which works with the data it
+    copied when it started.
+    """
     due = []
     for job in order:
-        if not schedules.get(job):
+        slot = last_slot(schedules[job], now) if schedules.get(job) else None
+        if slot is None:
             continue
-        slot = last_slot(schedules[job], now)
-        if slot is None or now - slot < grace:
-            continue
-        started = starts.get(job)
-        if started is None or started < slot:
-            due.append((job, slot))
+        last = runs.get(job, LastRun())
+        times = (last.start, last.end) if end_counts else (last.start,)
+        if now - slot >= grace and not any(t and t >= slot for t in times):
+            why = f'has not run since its {slot:%m-%d %H:%M} slot'
+        else:
+            why = last.lost_to_restart(boot)
+        if why:
+            due.append((job, slot, why))
     return due
 
 
 def parse_boottime(sysctl_output):
     m = BOOTTIME_RE.search(sysctl_output or '')
     return dt.datetime.fromtimestamp(int(m.group(1))) if m else None
+
+
+def read_boottime():
+    """When the Mac was last switched on or restarted, or None."""
+    try:
+        out = subprocess.run(['sysctl', '-n', 'kern.boottime'], capture_output=True, text=True, timeout=10).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return parse_boottime(out)
 
 
 def settle_seconds(boot, now, settle=SETTLE_AFTER_BOOT_S):
@@ -291,53 +363,57 @@ def _checked_schedule(plist, job, now, out):
     return cal
 
 
-def _due_pipeline_jobs(now, agents_dir, log_path, out):
-    """[(job, label, missed slot)] for the pipeline jobs."""
+def _due_pipeline_jobs(now, boot, agents_dir, log_path, out):
+    """[(job, label, slot, why)] for the pipeline jobs."""
     schedules = {}
     for job in JOBS:
         cal = _checked_schedule(Path(agents_dir) / f'{LABEL_PREFIX}{job}.plist', job, now, out)
         if cal is not None:
             schedules[job] = cal
-    starts = read_last_starts(log_path)
-    if not starts:
+    runs = last_runs(read_lines([log_path]))
+    if not any(r.start for r in runs.values()):
         # Missing, unreadable, truncated or rotated log: every job would look
         # missed and all four (core and daily are heavy) would be started.
         out(f"{_stamp(now)} [WARN] no \"Starting '<job>' pipeline run\" line in {log_path} - not starting any pipeline job.")
         return []
-    return [(job, f'{LABEL_PREFIX}{job}', slot) for job, slot in due_jobs(schedules, starts, now)]
+    return [(job, f'{LABEL_PREFIX}{job}', slot, why) for job, slot, why in due_jobs(schedules, runs, now, boot)]
 
 
-def _due_log_jobs(now, agents_dir, log_jobs, out):
-    """[(job, label, missed slot)] for the LOG_JOBS entries."""
+def _due_log_jobs(now, boot, agents_dir, log_jobs, out):
+    """[(job, label, slot, why)] for the LOG_JOBS entries."""
     due = []
     for job in log_jobs:
         cal = _checked_schedule(Path(agents_dir) / f'{job.label}.plist', job.name, now, out)
-        if cal is None:
+        if cal is None or next_slot(cal, now) - now < NEXT_SLOT_NEAR:
             continue
-        started = latest_start(job.logs, job.start_re)
-        if started is None:
+        last, starts = job.history()
+        if last.start is None:
             # Same reasoning as an empty pipeline.log: lost logs are not "never ran".
             out(f"{_stamp(now)} [WARN] no start line for '{job.name}' in {', '.join(map(str, job.logs))}"
                 f" - not starting it.")
             continue
-        due += [(name, job.label, slot)
-                for name, slot in due_jobs({job.name: cal}, {job.name: started}, now, order=(job.name,))]
+        slots_a_day = len(list(_slots(cal, now.date(), 1)))
+        if sum(now - start < PAST_DAY for start in starts) >= max(LEAST_A_DAY, slots_a_day):
+            continue
+        due += [(name, job.label, slot, why) for name, slot, why in
+                due_jobs({job.name: cal}, {job.name: last}, now, boot, order=(job.name,), end_counts=True)]
     return due
 
 
 def run(now, agents_dir, log_path, kickstart, out, pause, dry_run=False, running=lambda label: False,
         state_path=None, boot=None, log_jobs=()):
-    """Kick off every missed job; returns how many were (or, dry run, would be) started."""
-    due = _due_pipeline_jobs(now, agents_dir, log_path, out) + _due_log_jobs(now, agents_dir, log_jobs, out)
+    """Kick off every job that needs it; returns how many were (or, dry run, would be) started."""
+    due = (_due_pipeline_jobs(now, boot, agents_dir, log_path, out)
+           + _due_log_jobs(now, boot, agents_dir, log_jobs, out))
 
     kicked = load_kicked(state_path) if state_path else {}
     started = 0
-    for job, label, slot in due:
+    for job, label, slot, why in due:
         if running(label):
             continue  # already started (likely queued for the lock) - nothing was missed
         if already_kicked(kicked, job, slot, boot):
             continue  # already kicked once for this slot since boot - see STATE_FILE
-        what = f"'{job}' has not run since its {slot:%m-%d %H:%M} slot"
+        what = f"'{job}' {why}"
         if dry_run:
             out(f"{_stamp(now)} dry run: {what} - would start it now.")
             started += 1
@@ -362,16 +438,12 @@ def main(argv=None):
     ap.add_argument('--now', help='pretend it is this time ("YYYY-MM-DD HH:MM"); implies no boot wait')
     args = ap.parse_args(argv)
 
-    boot = None
+    boot = read_boottime()
     if args.now:
         now = dt.datetime.strptime(args.now, '%Y-%m-%d %H:%M')
+        if boot is not None and boot > now:
+            boot = None  # the start-up before that is not known
     else:
-        try:
-            boot_out = subprocess.run(['sysctl', '-n', 'kern.boottime'],
-                                      capture_output=True, text=True, timeout=10).stdout
-        except (OSError, subprocess.TimeoutExpired):
-            boot_out = ''
-        boot = parse_boottime(boot_out)
         wait = settle_seconds(boot, dt.datetime.now())
         if wait and not args.dry_run:
             time.sleep(wait)

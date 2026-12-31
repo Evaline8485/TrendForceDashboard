@@ -21,26 +21,34 @@
 #   runs = 0 for 'daily' (Daily Summaries only refreshed on days the Mac
 #   had merely slept through 07:00).
 #   catchup_missed_runs.py runs at login (after the Mac has been up 5 min)
-#   and then hourly. For each job above it compares the job's latest slot
-#   (read from that job's plist) with the job's last "Starting '<job>'
-#   pipeline run" line in pipeline.log, and starts any job that hasn't run
-#   since with `launchctl kickstart` - one run per job however many slots
-#   were missed, under the job's own label, so the pipeline lock/queue
-#   applies as usual. Each slot is kicked at most once per boot (remembered
-#   in .catchup_kicked.json, git-ignored), so a kick that bows out because a
+#   and then hourly. It starts, with `launchctl kickstart`,
+#     - each job above that hasn't run since its latest slot (read from that
+#       job's plist): one run per job however many slots were missed;
+#     - since 2026-12-31, each job whose last run was lost to a shutdown or
+#       restart: it was going, or still in line, and never logged its end.
+#       ('core' was cut off like that on 2026-12-30 at 18:16, and the page
+#       stayed as it was until the next morning.) A run that ended with
+#       failures is not redone.
+#   It goes by these lines in pipeline.log, so keep their wording:
+#     Queued '<job>' pipeline run.            (pipeline_lock.sh)
+#     Starting '<job>' pipeline run...        (run_pipeline.sh)
+#     '<job>' pipeline run complete. / finished with failures: ...
+#   Runs start under the job's own label, so the pipeline lock/queue applies
+#   as usual. Each slot is kicked at most once per boot (remembered in
+#   .catchup_kicked.json, git-ignored), so a kick that bows out because a
 #   scraper-started run already holds the queue is not repeated hourly. If
 #   pipeline.log has no "Starting" line at all it starts no pipeline job
 #   and warns.
-#   It also catches up the Facebook deep scrape (since 2026-12-04, at the
-#   user's request): com.elainekao.trendforce-facebook-full, 04:45 daily,
-#   judged by the "Starting Facebook scrape run (full)" lines in
-#   ~/TrendforceFacebookScraper/cron.log and cron.log.old. Same rules; it is
-#   started 10 s after the pipeline jobs, opens a Chrome window and runs for
-#   hours. The other scrapers run several times a day, so they are left out
-#   (see LOG_JOBS in catchup_missed_runs.py to add one).
-#   Limit (both kinds): a run that logged "Starting" and was then cut off
-#   by a shutdown or restart counts as done - re-running a multi-hour
-#   Chrome scrape after every crash would be worse. The next slot redoes it.
+#   The scrapers in LOG_JOBS get the same treatment, judged by the first and
+#   last line of each run in their own cron.log: the Facebook deep scrape
+#   (04:45; since 2026-12-04, at the user's request), and since 2026-12-31 X
+#   (00:30/08:30/12:30/16:30) and both LinkedIn runs (09:15/21:15 and
+#   10:15/22:15). They open a Chrome window; the Facebook one runs for hours.
+#   They are started 10 s apart, after the pipeline jobs. So that no site is
+#   read more often than the schedule says, a scraper is left alone when its
+#   own next slot is less than an hour away, or when it has already started as
+#   often in the past day as on a full one (X 4 times, the others 2). The
+#   Facebook light run is left out: the deep scrape covers it.
 #   It only writes to pipeline.log ("[catchup]" lines) when it starts
 #   something or hits a problem.
 #   Check what it would do:  python3 catchup_missed_runs.py --dry-run
@@ -53,6 +61,19 @@
 #     StandardOutPath/StandardErrorPath /Users/evaline/TrendForceDash/pipeline.log
 #   (/opt/homebrew/bin/python3, not /usr/bin/python3: Apple's stub can pop
 #   up the Command Line Tools installer.)
+#
+# Runs that are due while the Mac is asleep (since 2026-12-31):
+#   with the lid closed the Mac wakes every ~15 min for a few seconds, and
+#   launchd starts whatever is due in that moment. The X and LinkedIn runs
+#   therefore call wait_until_awake.py first: they stay in their waiting loop
+#   until the Mac has been awake and online for a whole minute (in practice:
+#   until the lid is opened), then start. It opens no page, and after 3 hours
+#   awake without internet the run goes ahead anyway. X then gives accounts it
+#   could not read one more try; the two LinkedIn runs take turns
+#   (.linkedin_run.flock in their repo). The pipeline jobs need none of this:
+#   they pick up where they were when the Mac wakes.
+#   Tests: python3 -m unittest tests.test_wait_until_awake, and `npm test` in
+#   both scraper repos.
 #
 # Who names TrendForce (Sentiment tab, heatmap panel; since 2026-12-29):
 #   collected by the sibling repos, at the end of runs they already had -
