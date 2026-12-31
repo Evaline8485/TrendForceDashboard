@@ -3,30 +3,51 @@
     {
       "id": "A",
       "label": "記憶體 / HBM",
-      "size": 9,
+      "size": 11,
       "accounts": {
+        "TrendForce": 2,
         "dnystedt": 3,
-        "pequityresearch": 1,
+        "pequityresearch": 2,
         "technewsinside": 2,
-        "ctee.fans": 2,
-        "TrendForce": 1
+        "ctee.fans": 2
       },
       "engagement_by_account": {
-        "dnystedt": 59,
-        "pequityresearch": 23,
+        "TrendForce": 14,
+        "dnystedt": 102,
+        "pequityresearch": 38,
         "technewsinside": 10,
-        "ctee.fans": 12,
-        "TrendForce": 0
+        "ctee.fans": 12
+      }
+    },
+    {
+      "id": "D",
+      "label": "CSP / 資料中心",
+      "size": 6,
+      "accounts": {
+        "tengyanAI": 1,
+        "pequityresearch": 2,
+        "technewsinside": 1,
+        "ctee.fans": 1,
+        "yutinghaosfinance": 1
+      },
+      "engagement_by_account": {
+        "tengyanAI": 13,
+        "pequityresearch": 61,
+        "technewsinside": 23,
+        "ctee.fans": 16,
+        "yutinghaosfinance": 198
       }
     },
     {
       "id": "F",
       "label": "晶圓代工 / 先進製程",
-      "size": 4,
+      "size": 5,
       "accounts": {
+        "pequityresearch": 1,
         "ctee.fans": 4
       },
       "engagement_by_account": {
+        "pequityresearch": 5,
         "ctee.fans": 102
       }
     },
@@ -40,7 +61,7 @@
         "ctee.fans": 1
       },
       "engagement_by_account": {
-        "outerninth": 2,
+        "outerninth": 6,
         "TrendForce.tw": 7,
         "ctee.fans": 20
       }
@@ -55,24 +76,9 @@
         "outerninth": 1
       },
       "engagement_by_account": {
-        "QQ_Timmy": 1,
-        "dnystedt": 5,
-        "outerninth": 2
-      }
-    },
-    {
-      "id": "D",
-      "label": "CSP / 資料中心",
-      "size": 3,
-      "accounts": {
-        "technewsinside": 1,
-        "ctee.fans": 1,
-        "yutinghaosfinance": 1
-      },
-      "engagement_by_account": {
-        "technewsinside": 23,
-        "ctee.fans": 16,
-        "yutinghaosfinance": 198
+        "QQ_Timmy": 5,
+        "dnystedt": 32,
+        "outerninth": 6
       }
     },
     {
@@ -85,39 +91,9 @@
         "technewsinside": 1
       },
       "engagement_by_account": {
-        "QQ_Timmy": 1,
-        "outerninth": 2,
+        "QQ_Timmy": 5,
+        "outerninth": 6,
         "technewsinside": 20
-      }
-    },
-    {
-      "id": "H",
-      "label": "網通 / 光通訊",
-      "size": 3,
-      "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 25,
-        "technewsinside": 2,
-        "ctee.fans": 5
-      }
-    },
-    {
-      "id": "K",
-      "label": "AI 模型 / 應用",
-      "size": 3,
-      "accounts": {
-        "pequityresearch": 1,
-        "technewsinside": 1,
-        "ctee.fans": 1
-      },
-      "engagement_by_account": {
-        "pequityresearch": 30,
-        "technewsinside": 3,
-        "ctee.fans": 16
       }
     },
     {
@@ -160,6 +136,32 @@
       }
     },
     {
+      "id": "H",
+      "label": "網通 / 光通訊",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 2,
+        "ctee.fans": 5
+      }
+    },
+    {
+      "id": "K",
+      "label": "AI 模型 / 應用",
+      "size": 2,
+      "accounts": {
+        "technewsinside": 1,
+        "ctee.fans": 1
+      },
+      "engagement_by_account": {
+        "technewsinside": 3,
+        "ctee.fans": 16
+      }
+    },
+    {
       "id": "L",
       "label": "總經 / Fed",
       "size": 2,
@@ -189,18 +191,74 @@
         "dnystedt": 1
       },
       "engagement_by_account": {
-        "dnystedt": 8
+        "dnystedt": 13
       }
     }
   ],
   "gaps": [
     {
+      "cluster_id": "D",
+      "label": "CSP / 資料中心",
+      "own_count": 1,
+      "competitor_count": 5,
+      "competitor_engagement": 288,
+      "competitors_covering": [
+        "tengyanAI",
+        "pequityresearch",
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "根據國際能源總署估算，一座100兆瓦的大型資料中心，每天平均消耗約200萬公升水，相當於6,500戶家庭的用水量，其中逾60%來自發電等間接用水。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02F5NJeyXMFr87cDArsY9V7jM2vThZWWvxV4pZ4dU6fJzctPyzF37dgYPMpuGJYPBcl?__cft__[0]=AZhu01QDZundWbkuPculnpPkMHSTqg4sYrP6DF5rEluIR0-CW5X349qFpEwmgFje_CHOKGxwjPzqgoIZZsYZIgvNbmzREGaXVKqh45yTQBd-sV_WHpdMDvsde2GYhtcvafH002_clzbzH8IplKGXexE1IOhLYDUz_ZT9dd9y1Dveg-tXwMZti8UEiAk",
+          "timestamp": "2026-12-31T02:00:44.909065+00:00",
+          "interaction": 198
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Takeaways from a conversation with an Asian HF:  1. Bearish on semis, with concern of peaking capex in 2028 and expect semis EPS to be revised down later.  2. In addition, a new concern is “compute deflation”: Model vendors are reducing inference costs by distilling and Show more",
+          "url": "https://x.com/pequityresearch/status/2138463905357955274",
+          "timestamp": "2026-12-31T10:35:00.000+08:00",
+          "interaction": 56
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "AI客製化晶片（ASIC）部署全面加速！甲骨文傳出擬向博通融資最高157億美元採購OpenAI自研晶片「Jalapeno」，凸顯AI巨頭大舉推進專屬硬體的趨勢。隨自研晶片邁向放量，握有先進製程與封裝產能的台積電將率先受惠；供應鏈指出，另一AI大廠Anthropic亦投入自研晶片，台廠兩大業者聯發科、世芯-KY也有機會取得後段設計服務商機。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0WdmiocA9y2PJCbz78CYNQz2ufZdS146qbSySvs7NeEmNCfAT6biJDuLgvwFmJaN7l?__cft__[0]=AZjwEq7qqB_BSHWNSElxUSXYjGEtkgMh2r3UWp_Zcg-QlmlRE-G7rwuNe_yotoQH_YduaXnozfzCpj6BlJToG1uk-bPWRmDLMw47opTWmSeBHKdlqyBdKomyKNVhUYolwvIo5rtvpo_EMP35ZkaaH3AbiGecwUNgW42XMsbLUInKls0f5qz4Oraj4Bo",
+          "timestamp": "2026-12-31T03:59:54.521711+00:00",
+          "interaction": 16
+        },
+        {
+          "handle": "tengyanAI",
+          "platform": "X",
+          "text": "Microsoft AI CEO writing like the folks from AI 2027 (so far mostly wrong on their hypothetical). but always a great exercise to consider future scenarios  3-4 gigawatts on training by the frontier labs is probably on the low end. in our own research we expect ~68GW of AI computing to be in service ",
+          "url": "https://x.com/tengyanAI/status/2138470407456149564",
+          "timestamp": "2026-12-31T11:00:50.000+08:00",
+          "interaction": 13
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Wedbush expects TSMC's capex spending to hit roughly $80 billion in 2027.   “In our view, TSMC vets industry expectations perhaps more rigorously than any other participant in the semi/hardware supply-chain, given its near-monopoly position in advanced semis and broad customer Show more",
+          "url": "https://x.com/pequityresearch/status/2138493852331745464",
+          "timestamp": "2026-12-31T12:34:00.000+08:00",
+          "interaction": 5
+        }
+      ]
+    },
+    {
       "cluster_id": "F",
       "label": "晶圓代工 / 先進製程",
       "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 102,
+      "competitor_count": 5,
+      "competitor_engagement": 107,
       "competitors_covering": [
+        "pequityresearch",
         "ctee.fans"
       ],
       "sample_posts": [
@@ -235,6 +293,14 @@
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid02p6UbWxZD9KVZA9nDagbdnipuZGhoo46xKKmpGFCUMeCs364LRmKk7jipJD3Sy7WJl?__cft__[0]=AZhesQ2s3BWjnHPf7JnfCJtO2yoUPaqjKngY2mDvcc9EbNQhOYomgI9e635NDaIA6jUnO2BOXcVgFMlUgpJfiPJufJcfrO6XQjlY3IEUkDOLtfo5gIiIpZAurHy0hQDwUKyTZgBzBf5OOHmWk-Lo4j8bq0cZkOhgMaqfatUSj7JuhY43dJzZzBNflPs",
           "timestamp": "2026-12-31T03:59:54.521711+00:00",
           "interaction": 12
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Wedbush expects TSMC's capex spending to hit roughly $80 billion in 2027.   “In our view, TSMC vets industry expectations perhaps more rigorously than any other participant in the semi/hardware supply-chain, given its near-monopoly position in advanced semis and broad customer Show more",
+          "url": "https://x.com/pequityresearch/status/2138493852331745464",
+          "timestamp": "2026-12-31T12:34:00.000+08:00",
+          "interaction": 5
         }
       ]
     },
@@ -275,11 +341,49 @@
       ]
     },
     {
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 43,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "dnystedt",
+        "outerninth"
+      ],
+      "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia added an NT$1.5 billion (US$45M) injection into the unit building its new Taiwan headquarters, Nvidia Constellation, raising this year’s total to NT$4.8B, as Taiwan approved a raft of new investments ahead of year-end, media report.  It also approved key outbound Show more",
+          "url": "https://x.com/dnystedt/status/2138456215839727783",
+          "timestamp": "2026-12-31T10:04:27.000+08:00",
+          "interaction": 32
+        },
+        {
+          "handle": "outerninth",
+          "platform": "X",
+          "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
+          "url": "https://x.com/outerninth/status/2138439999120961567",
+          "timestamp": "2026-12-31T09:00:00.000+08:00",
+          "interaction": 6
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "〈經部：核准輝達增資台灣 15 億開發商辦，鴻海布局美國、越南〉｜2026/12/30  1、會議概況 1）經濟部投審會 12/30 召開第 38 次會議，核准重大投資案 11 件。  2、僑外投資與陸資 1）NVIDIA（ $NVDA）以新台幣 15 億元增資台灣輝達經典，用於取得商辦大樓土地地上權並開發。 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2138460129070928239",
+          "timestamp": "2026-12-31T10:20:00.000+08:00",
+          "interaction": 5
+        }
+      ]
+    },
+    {
       "cluster_id": "J",
       "label": "PCB / 載板 / 被動元件",
       "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 22,
+      "competitor_engagement": 26,
       "competitors_covering": [
         "outerninth",
         "ctee.fans"
@@ -299,7 +403,7 @@
           "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
           "url": "https://x.com/outerninth/status/2138439999120961567",
           "timestamp": "2026-12-31T09:00:00.000+08:00",
-          "interaction": 2
+          "interaction": 6
         },
         {
           "handle": "outerninth",
@@ -308,56 +412,74 @@
           "url": "https://x.com/outerninth/status/2138455098418491486",
           "timestamp": "2026-12-31T10:00:00.000+08:00",
           "interaction": 0
-        }
-      ]
-    },
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
-      "competitor_count": 3,
-      "competitor_engagement": 8,
-      "competitors_covering": [
-        "QQ_Timmy",
-        "dnystedt",
-        "outerninth"
-      ],
-      "sample_posts": [
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "Nvidia added an NT$1.5 billion (US$45M) injection into the unit building its new Taiwan headquarters, Nvidia Constellation, raising this year’s total to NT$4.8B, as Taiwan approved a raft of new investments ahead of year-end, media report.  It also approved key outbound Show more",
-          "url": "https://x.com/dnystedt/status/2138456215839727783",
-          "timestamp": "2026-12-31T10:04:27.000+08:00",
-          "interaction": 5
-        },
-        {
-          "handle": "outerninth",
-          "platform": "X",
-          "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
-          "url": "https://x.com/outerninth/status/2138439999120961567",
-          "timestamp": "2026-12-31T09:00:00.000+08:00",
-          "interaction": 2
-        },
-        {
-          "handle": "QQ_Timmy",
-          "platform": "X",
-          "text": "〈經部：核准輝達增資台灣 15 億開發商辦，鴻海布局美國、越南〉｜2026/12/30  1、會議概況 1）經濟部投審會 12/30 召開第 38 次會議，核准重大投資案 11 件。  2、僑外投資與陸資 1）NVIDIA（ $NVDA）以新台幣 15 億元增資台灣輝達經典，用於取得商辦大樓土地地上權並開發。 Show more",
-          "url": "https://x.com/QQ_Timmy/status/2138460129070928239",
-          "timestamp": "2026-12-31T10:20:00.000+08:00",
-          "interaction": 1
         }
       ]
     }
   ],
   "suggested_entry_points": [
     {
+      "cluster_id": "D",
+      "label": "CSP / 資料中心",
+      "own_count": 1,
+      "competitor_count": 5,
+      "competitor_engagement": 288,
+      "competitors_covering": [
+        "tengyanAI",
+        "pequityresearch",
+        "ctee.fans",
+        "yutinghaosfinance"
+      ],
+      "sample_posts": [
+        {
+          "handle": "yutinghaosfinance",
+          "platform": "Facebook",
+          "text": "根據國際能源總署估算，一座100兆瓦的大型資料中心，每天平均消耗約200萬公升水，相當於6,500戶家庭的用水量，其中逾60%來自發電等間接用水。…… \n查看更多",
+          "url": "https://www.facebook.com/yutinghaosfinance/posts/pfbid02F5NJeyXMFr87cDArsY9V7jM2vThZWWvxV4pZ4dU6fJzctPyzF37dgYPMpuGJYPBcl?__cft__[0]=AZhu01QDZundWbkuPculnpPkMHSTqg4sYrP6DF5rEluIR0-CW5X349qFpEwmgFje_CHOKGxwjPzqgoIZZsYZIgvNbmzREGaXVKqh45yTQBd-sV_WHpdMDvsde2GYhtcvafH002_clzbzH8IplKGXexE1IOhLYDUz_ZT9dd9y1Dveg-tXwMZti8UEiAk",
+          "timestamp": "2026-12-31T02:00:44.909065+00:00",
+          "interaction": 198
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Takeaways from a conversation with an Asian HF:  1. Bearish on semis, with concern of peaking capex in 2028 and expect semis EPS to be revised down later.  2. In addition, a new concern is “compute deflation”: Model vendors are reducing inference costs by distilling and Show more",
+          "url": "https://x.com/pequityresearch/status/2138463905357955274",
+          "timestamp": "2026-12-31T10:35:00.000+08:00",
+          "interaction": 56
+        },
+        {
+          "handle": "ctee.fans",
+          "platform": "Facebook",
+          "text": "AI客製化晶片（ASIC）部署全面加速！甲骨文傳出擬向博通融資最高157億美元採購OpenAI自研晶片「Jalapeno」，凸顯AI巨頭大舉推進專屬硬體的趨勢。隨自研晶片邁向放量，握有先進製程與封裝產能的台積電將率先受惠；供應鏈指出，另一AI大廠Anthropic亦投入自研晶片，台廠兩大業者聯發科、世芯-KY也有機會取得後段設計服務商機。",
+          "url": "https://www.facebook.com/ctee.fans/posts/pfbid0WdmiocA9y2PJCbz78CYNQz2ufZdS146qbSySvs7NeEmNCfAT6biJDuLgvwFmJaN7l?__cft__[0]=AZjwEq7qqB_BSHWNSElxUSXYjGEtkgMh2r3UWp_Zcg-QlmlRE-G7rwuNe_yotoQH_YduaXnozfzCpj6BlJToG1uk-bPWRmDLMw47opTWmSeBHKdlqyBdKomyKNVhUYolwvIo5rtvpo_EMP35ZkaaH3AbiGecwUNgW42XMsbLUInKls0f5qz4Oraj4Bo",
+          "timestamp": "2026-12-31T03:59:54.521711+00:00",
+          "interaction": 16
+        },
+        {
+          "handle": "tengyanAI",
+          "platform": "X",
+          "text": "Microsoft AI CEO writing like the folks from AI 2027 (so far mostly wrong on their hypothetical). but always a great exercise to consider future scenarios  3-4 gigawatts on training by the frontier labs is probably on the low end. in our own research we expect ~68GW of AI computing to be in service ",
+          "url": "https://x.com/tengyanAI/status/2138470407456149564",
+          "timestamp": "2026-12-31T11:00:50.000+08:00",
+          "interaction": 13
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Wedbush expects TSMC's capex spending to hit roughly $80 billion in 2027.   “In our view, TSMC vets industry expectations perhaps more rigorously than any other participant in the semi/hardware supply-chain, given its near-monopoly position in advanced semis and broad customer Show more",
+          "url": "https://x.com/pequityresearch/status/2138493852331745464",
+          "timestamp": "2026-12-31T12:34:00.000+08:00",
+          "interaction": 5
+        }
+      ]
+    },
+    {
       "cluster_id": "F",
       "label": "晶圓代工 / 先進製程",
       "own_count": 0,
-      "competitor_count": 4,
-      "competitor_engagement": 102,
+      "competitor_count": 5,
+      "competitor_engagement": 107,
       "competitors_covering": [
+        "pequityresearch",
         "ctee.fans"
       ],
       "sample_posts": [
@@ -392,6 +514,14 @@
           "url": "https://www.facebook.com/ctee.fans/posts/pfbid02p6UbWxZD9KVZA9nDagbdnipuZGhoo46xKKmpGFCUMeCs364LRmKk7jipJD3Sy7WJl?__cft__[0]=AZhesQ2s3BWjnHPf7JnfCJtO2yoUPaqjKngY2mDvcc9EbNQhOYomgI9e635NDaIA6jUnO2BOXcVgFMlUgpJfiPJufJcfrO6XQjlY3IEUkDOLtfo5gIiIpZAurHy0hQDwUKyTZgBzBf5OOHmWk-Lo4j8bq0cZkOhgMaqfatUSj7JuhY43dJzZzBNflPs",
           "timestamp": "2026-12-31T03:59:54.521711+00:00",
           "interaction": 12
+        },
+        {
+          "handle": "pequityresearch",
+          "platform": "X",
+          "text": "Wedbush expects TSMC's capex spending to hit roughly $80 billion in 2027.   “In our view, TSMC vets industry expectations perhaps more rigorously than any other participant in the semi/hardware supply-chain, given its near-monopoly position in advanced semis and broad customer Show more",
+          "url": "https://x.com/pequityresearch/status/2138493852331745464",
+          "timestamp": "2026-12-31T12:34:00.000+08:00",
+          "interaction": 5
         }
       ]
     },
@@ -432,11 +562,49 @@
       ]
     },
     {
+      "cluster_id": "B",
+      "label": "GPU / AI 加速器",
+      "own_count": 0,
+      "competitor_count": 3,
+      "competitor_engagement": 43,
+      "competitors_covering": [
+        "QQ_Timmy",
+        "dnystedt",
+        "outerninth"
+      ],
+      "sample_posts": [
+        {
+          "handle": "dnystedt",
+          "platform": "X",
+          "text": "Nvidia added an NT$1.5 billion (US$45M) injection into the unit building its new Taiwan headquarters, Nvidia Constellation, raising this year’s total to NT$4.8B, as Taiwan approved a raft of new investments ahead of year-end, media report.  It also approved key outbound Show more",
+          "url": "https://x.com/dnystedt/status/2138456215839727783",
+          "timestamp": "2026-12-31T10:04:27.000+08:00",
+          "interaction": 32
+        },
+        {
+          "handle": "outerninth",
+          "platform": "X",
+          "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
+          "url": "https://x.com/outerninth/status/2138439999120961567",
+          "timestamp": "2026-12-31T09:00:00.000+08:00",
+          "interaction": 6
+        },
+        {
+          "handle": "QQ_Timmy",
+          "platform": "X",
+          "text": "〈經部：核准輝達增資台灣 15 億開發商辦，鴻海布局美國、越南〉｜2026/12/30  1、會議概況 1）經濟部投審會 12/30 召開第 38 次會議，核准重大投資案 11 件。  2、僑外投資與陸資 1）NVIDIA（ $NVDA）以新台幣 15 億元增資台灣輝達經典，用於取得商辦大樓土地地上權並開發。 Show more",
+          "url": "https://x.com/QQ_Timmy/status/2138460129070928239",
+          "timestamp": "2026-12-31T10:20:00.000+08:00",
+          "interaction": 5
+        }
+      ]
+    },
+    {
       "cluster_id": "J",
       "label": "PCB / 載板 / 被動元件",
       "own_count": 1,
       "competitor_count": 3,
-      "competitor_engagement": 22,
+      "competitor_engagement": 26,
       "competitors_covering": [
         "outerninth",
         "ctee.fans"
@@ -456,7 +624,7 @@
           "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
           "url": "https://x.com/outerninth/status/2138439999120961567",
           "timestamp": "2026-12-31T09:00:00.000+08:00",
-          "interaction": 2
+          "interaction": 6
         },
         {
           "handle": "outerninth",
@@ -467,50 +635,12 @@
           "interaction": 0
         }
       ]
-    },
-    {
-      "cluster_id": "B",
-      "label": "GPU / AI 加速器",
-      "own_count": 0,
-      "competitor_count": 3,
-      "competitor_engagement": 8,
-      "competitors_covering": [
-        "QQ_Timmy",
-        "dnystedt",
-        "outerninth"
-      ],
-      "sample_posts": [
-        {
-          "handle": "dnystedt",
-          "platform": "X",
-          "text": "Nvidia added an NT$1.5 billion (US$45M) injection into the unit building its new Taiwan headquarters, Nvidia Constellation, raising this year’s total to NT$4.8B, as Taiwan approved a raft of new investments ahead of year-end, media report.  It also approved key outbound Show more",
-          "url": "https://x.com/dnystedt/status/2138456215839727783",
-          "timestamp": "2026-12-31T10:04:27.000+08:00",
-          "interaction": 5
-        },
-        {
-          "handle": "outerninth",
-          "platform": "X",
-          "text": "The MLCC Universe — Who Makes What ?  The Next MLCC Cycle • Industry Guide  One way to benefit from a shortage of AI server capacitors is to supply the company building your next laptop.  With so much attention on the tiny capacitors beside a GPU, it’s easy to overlook what Show more",
-          "url": "https://x.com/outerninth/status/2138439999120961567",
-          "timestamp": "2026-12-31T09:00:00.000+08:00",
-          "interaction": 2
-        },
-        {
-          "handle": "QQ_Timmy",
-          "platform": "X",
-          "text": "〈經部：核准輝達增資台灣 15 億開發商辦，鴻海布局美國、越南〉｜2026/12/30  1、會議概況 1）經濟部投審會 12/30 召開第 38 次會議，核准重大投資案 11 件。  2、僑外投資與陸資 1）NVIDIA（ $NVDA）以新台幣 15 億元增資台灣輝達經典，用於取得商辦大樓土地地上權並開發。 Show more",
-          "url": "https://x.com/QQ_Timmy/status/2138460129070928239",
-          "timestamp": "2026-12-31T10:20:00.000+08:00",
-          "interaction": 1
-        }
-      ]
     }
   ],
   "window": {
-    "start_utc": "2026-12-30T23:59:54.521711+00:00",
-    "end_utc": "2026-12-31T03:59:54.521711+00:00",
-    "start_tw": "Dec 31, 07:59",
-    "end_tw": "Dec 31, 11:59"
+    "start_utc": "2026-12-31T00:40:04.348717+00:00",
+    "end_utc": "2026-12-31T04:40:04.348717+00:00",
+    "start_tw": "Dec 31, 08:40",
+    "end_tw": "Dec 31, 12:40"
   }
 }
