@@ -1088,7 +1088,7 @@ def main():
         <label><input type="checkbox" class="video-region-cb" value="" checked> Unknown</label>
       </span>
     </div>
-    <p class="muted">Likes and reposts are from the last time each post was collected. Views are not ranked: X no longer shows them in its lists.</p>
+    <p class="muted">Only videos about semiconductors or chip companies are listed. Likes and reposts are from the last time each post was collected. Views are not ranked: X no longer shows them in its lists.</p>
     <div id="video-ranking-content"></div>
   </section>
   <section id="accounts"><h2>FR-05 &middot; Account Status</h2>{render_accounts(account_status)}</section>

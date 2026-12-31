@@ -8,7 +8,9 @@ competitors from accounts_config.json) plus platform-wide results from
 scrape_video_discovery.js's keyword search (csv/video_discovery.csv, any
 account) - this is intentionally NOT limited to accounts we track, since
 the point is "what's the best video on X right now," not "how are our
-tracked accounts doing on video." Metric selection happens client-side in
+tracked accounts doing on video." Only videos about semiconductors are
+ranked (video_relevance.py), because the searched words have other meanings:
+PCB is also a cricket board. Metric selection happens client-side in
 generate_dashboard.py: this script embeds both metrics per post so no
 per-metric file split is needed.
 
@@ -27,6 +29,7 @@ import re
 
 from cluster_topics import PLATFORM_ACCOUNTS, parse_count, x_counts_read
 from time_ranges import RANGE_HOURS, parse_ts, taiwan_str
+from video_relevance import about_chips
 
 BASE = os.path.dirname(__file__)
 OUT_FILE = os.path.join(BASE, 'analysis', 'video_ranking.json')
@@ -394,12 +397,20 @@ def main():
         print('No video posts with a matching topic found, skipping.')
         return
 
+    # Every range counts back from the newest video collected, also when that
+    # one is left out below.
     now = max(p['_ts'] for p in posts)
+
+    # A matching topic only means one of the searched words is there. It can
+    # be the Pakistan Cricket Board's PCB or somebody's "any intel?".
+    about = [p for p in posts if about_chips(p['text'])]
+    print(f"Excluded {len(posts) - len(about)} of {len(posts)} post(s) that are not about semiconductors.")
+
     result, unread = {}, {}
     for range_key in RANGES:
         hours = RANGE_HOURS[range_key]
         cutoff = now.timestamp() - hours * 3600
-        in_window = [p for p in posts if p['_ts'].timestamp() >= cutoff]
+        in_window = [p for p in about if p['_ts'].timestamp() >= cutoff]
         # A post with nothing on file from the time its counts could not be
         # read can't be ranked. The page says how many were left out.
         ranked = [p for p in in_window if p['counts_read']]
