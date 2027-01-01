@@ -7,7 +7,8 @@ fuzzy decision layer that fuses volume/engagement into heat & focus scores.
 
 NER (named entity recognition), per FR-03's Processing row: each post's
 entities (people/orgs/products/places) are extracted alongside sentiment
-scoring. Chinese-majority text is tagged with jieba's POS tagger
+scoring (both live in text_analysis.py, which does each text only once).
+Chinese-majority text is tagged with jieba's POS tagger
 (proper-noun tags nr/ns/nt/nz - jieba has no dedicated Chinese NER model,
 so this is a lightweight proxy, not true NER); English/translated text uses
 spaCy's en_core_web_sm NER model (PERSON/ORG/GPE/PRODUCT/NORP/FAC/LOC),
@@ -65,37 +66,11 @@ import re
 from collections import defaultdict, Counter
 from datetime import datetime, timedelta, timezone
 
-from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
-from cnsenti import Sentiment as ChineseSentiment
-from opencc import OpenCC
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
-import jieba
-import jieba.posseg as pseg
-
 from cluster_topics import (load_posts, OWN_HANDLES, load_topic_taxonomy, build_topic_matchers, classify_post_topics,
                              EN_NOISE_WORDS, LINK_NOISE, is_chinese_noise_token, is_common_english_word)
+from text_analysis import analyse_texts, score_sentiment  # noqa: F401 - mentions.py and self_service_analysis.py get score_sentiment from here
 from time_ranges import RANGE_HOURS, RANGE_ORDER, MIN_WINDOW_POSTS, window_dict, TAIWAN_TZ
-
-try:
-    import spacy
-    _NLP_EN = spacy.load('en_core_web_sm', disable=['parser', 'lemmatizer'])
-except Exception:
-    # Missing/unavailable model - degrade to Chinese-only entity extraction
-    # rather than failing the whole pipeline over an optional enrichment.
-    _NLP_EN = None
-
-# Proper-noun POS tags jieba can assign: nr=person, ns=place, nt=organization,
-# nz=other proper noun.
-CHINESE_ENTITY_POS_TAGS = {'nr', 'ns', 'nt', 'nz'}
-EN_ENTITY_LABELS = {'PERSON', 'ORG', 'GPE', 'PRODUCT', 'NORP', 'FAC', 'LOC'}
-
-# jieba's default dictionary either splits known company names apart
-# (e.g. "台積電" -> "台積" + "電") or tags them with a non-proper-noun POS
-# (e.g. "輝達" comes back as an adjective) - either way extract_entities
-# silently drops them, since it only keeps CHINESE_ENTITY_POS_TAGS. Loading
-# this covers TrendForce's actual semiconductor/tech beat; see the file
-# itself for the reasoning on the forced pos=nz.
-jieba.load_userdict(os.path.join(os.path.dirname(__file__), 'jieba_userdict.txt'))
 
 BASE = os.path.dirname(__file__)
 OUT_FILE = os.path.join(BASE, 'analysis', 'sentiment_dashboard.json')
@@ -117,29 +92,6 @@ TIME_SLOTS = [
     ('late_night', 0, 6),
 ]
 
-_analyzer = SentimentIntensityAnalyzer()
-_zh_analyzer = ChineseSentiment()
-_tw2sp = OpenCC('tw2sp')  # Traditional (Taiwan) -> Simplified, for cnsenti's dictionary
-CJK_RE = re.compile(r'[一-鿿]')
-LATIN_RE = re.compile(r'[A-Za-z]')
-
-
-def extract_entities(text):
-    """Named-entity-like terms for one post's text, routed by script: mostly
-    Chinese text goes through jieba's POS tagger (proper-noun tags), mostly
-    English/translated text through spaCy's NER model. Same CJK-vs-Latin
-    routing signal as score_sentiment, reused here rather than duplicated."""
-    text = text or ''
-    if not text:
-        return []
-    if len(CJK_RE.findall(text)) > len(LATIN_RE.findall(text)):
-        return [w for w, flag in pseg.cut(text) if flag in CHINESE_ENTITY_POS_TAGS and len(w) > 1]
-    if _NLP_EN is not None:
-        doc = _NLP_EN(text[:2000])  # cap input length - entity extraction, not full-doc NLP
-        return [ent.text for ent in doc.ents if ent.label_ in EN_ENTITY_LABELS]
-    return []
-
-
 def parse_ts(ts):
     if not ts:
         return None
@@ -149,63 +101,16 @@ def parse_ts(ts):
         return None
 
 
-def score_sentiment(text):
-    """NFR-07 requires supporting both Traditional Chinese and English -
-    VADER's lexicon is English-only and silently scores all-Chinese text as
-    neutral (compound 0.0), which was happening for every Facebook post.
-    Route by actual character composition (not platform - self-service
-    uploads and mixed-language text have no reliable platform signal)."""
-    text = text or ''
-    if len(CJK_RE.findall(text)) > len(LATIN_RE.findall(text)):
-        return _score_sentiment_zh(text)
-    return _score_sentiment_en(text)
-
-
-def _score_sentiment_en(text):
-    compound = _analyzer.polarity_scores(text)['compound']
-    if compound >= 0.05:
-        label = 'positive'
-    elif compound <= -0.05:
-        label = 'negative'
-    else:
-        label = 'neutral'
-    return label, compound
-
-
-def _score_sentiment_zh(text):
-    """cnsenti's bundled dictionary is simplified-Chinese only; our data is
-    Traditional Chinese (Taiwan Facebook pages), so convert first or every
-    lookup silently misses. Compound-style score: (pos - neg) / (pos + neg),
-    same [-1, 1] range and thresholds as the English VADER path.
-
-    cnsenti's bundled pos.pkl contains a literal whitespace character as a
-    "positive word" - jieba tokenizes each run of spaces (common here since
-    clean_text() replaces stripped digits/punctuation with spaces) into
-    individual space tokens, and every one matched, making nearly all
-    Chinese text score as strongly positive regardless of content. Collapse
-    whitespace before scoring; Chinese segmentation doesn't need it anyway."""
-    simplified = re.sub(r'\s+', '', _tw2sp.convert(text))
-    counts = _zh_analyzer.sentiment_count(simplified)
-    pos, neg = counts['pos'], counts['neg']
-    compound = (pos - neg) / (pos + neg) if (pos + neg) else 0.0
-    if compound >= 0.05:
-        label = 'positive'
-    elif compound <= -0.05:
-        label = 'negative'
-    else:
-        label = 'neutral'
-    return label, compound
-
-
 def load_dashboard_posts():
     """Like cluster_topics.load_posts, but keeps keywords/timestamp/sentiment
     separately since the dashboard widgets need them raw (not merged into a
     single TF-IDF document)."""
     posts = load_posts()
+    answers = analyse_texts(p['text'] for p in posts)
     for p in posts:
         p['ts'] = parse_ts(p['timestamp'])
-        p['sentiment'], p['sentiment_score'] = score_sentiment(p['text'])
-        p['entities'] = extract_entities(p['text'])
+        p['sentiment'], p['sentiment_score'], entities = answers[p['text']]
+        p['entities'] = list(entities)  # posts with the same text share one answer
     return posts
 
 

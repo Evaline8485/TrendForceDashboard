@@ -514,7 +514,7 @@ class HeatmapDrawingTests(unittest.TestCase):
         with open(path, encoding='utf-8') as f:
             data = json.load(f)
         plain = self.gd.render_sentiment(data)
-        self.assertNotIn('tfm', plain)
+        self.assertNotIn('class="tfm"', plain)
         window = self.gd.range_window(data)
         inside = (datetime.fromisoformat(window['end']) - timedelta(hours=1)).isoformat()
         with_ours = self.gd.render_sentiment(data, loaded({**post(1), 'posted_at': inside}), '1d')

@@ -3,14 +3,15 @@
 
     python3 wait_until_awake.py x.com
 
-The X and LinkedIn scrapers run this before their first step, and X again
-before it retries accounts it could not read.
+The X, LinkedIn and Facebook scrapers run this before their first step, and X
+again before it retries accounts it could not read.
 
 Why: with the lid closed the Mac still wakes every 15 minutes or so, for 2 to
 20 seconds, and launchd starts whatever was due in that moment. The scraper
 then ran in those few seconds at a time, every page timed out, and by morning
 the run was over with next to nothing read: in December 2026 that happened to
-nearly every 00:30 X run and to a quarter of the LinkedIn runs. Runs started
+nearly every 00:30 X run and to a quarter of the LinkedIn runs, and on 2027-01-01
+to all four Facebook runs. Runs started
 right after waking failed too, because Wi-Fi was not connected yet.
 
 It only opens a connection to the site and closes it again - no page is loaded.

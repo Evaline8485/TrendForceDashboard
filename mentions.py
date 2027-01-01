@@ -45,7 +45,7 @@ NAME_RE = re.compile(r'trendforce|集邦|트렌드\s?포스|トレンド・?フ�
 # for accounts_config.json's own accounts, should one be added there.
 OWN = {h.lower() for h in OWN_HANDLES}
 
-# The tone word lists only know English and Chinese (nlp_sentiment.py). These
+# The tone word lists only know English and Chinese (text_analysis.py). These
 # little words are at least 2% of the words in all but 4 of 169 posts that X
 # had labelled English. Left out on purpose: an, in, on, as, was... - French,
 # German and Portuguese have those too.
@@ -54,7 +54,7 @@ MIN_ENGLISH_SHARE = 0.02
 SAME_POST = timedelta(minutes=5)
 
 # What a tone and a Topic depend on: change one of these and every post is read again.
-RULE_FILES = ('mentions.py', 'nlp_sentiment.py', 'cluster_topics.py', 'topic_taxonomy.json', 'jieba_userdict.txt')
+RULE_FILES = ('mentions.py', 'text_analysis.py', 'nlp_sentiment.py', 'cluster_topics.py', 'topic_taxonomy.json', 'jieba_userdict.txt')
 
 _LATIN = re.compile(r'[A-Za-z]')
 _HAN = re.compile(r'[\u4e00-\u9fff]')

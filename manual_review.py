@@ -15,7 +15,8 @@ Three record types are queued for review:
   - 'summary'   one per generate_summaries.py daily executive summary
                 (FR-06), correctable to a rewritten summary text.
 
-Review state persists in analysis/review_queue.json, keyed by a content
+Review state persists in analysis/review_queue.json (kept on this Mac only
+since 2027-01-01, see .gitignore), keyed by a content
 hash so re-running `build` after a data refresh adds newly-seen records
 without clobbering existing review status/corrections. Every correction is
 also appended to analysis/correction_log.jsonl (append-only, one line per
@@ -65,8 +66,12 @@ def load_queue():
 
 def save_queue(queue):
     os.makedirs(os.path.dirname(QUEUE_FILE), exist_ok=True)
-    with open(QUEUE_FILE, 'w', encoding='utf-8') as f:
+    # Saved next to it first: this is the only copy, and the Mac is often shut
+    # down in the middle of a run.
+    tmp = f'{QUEUE_FILE}.{os.getpid()}.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(queue, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, QUEUE_FILE)
 
 
 def append_correction_log(entry):

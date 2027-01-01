@@ -10,6 +10,13 @@ __pycache__/
 # only the names, links and short excerpts on the page are published
 mentions_data/
 
+# text_analysis.py - mood and names already worked out, by hash of the text
+.text_answers.json*
+
+# manual_review.py - 86 MB on 2027-01-01 and growing by half a megabyte a day.
+# GitHub refuses files over 100 MiB, and with it every later push.
+analysis/review_queue.json*
+
 # pipeline run logs
 pipeline.log
 auto_approve.log

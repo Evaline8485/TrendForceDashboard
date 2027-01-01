@@ -64,16 +64,17 @@
 #
 # Runs that are due while the Mac is asleep (since 2026-12-31):
 #   with the lid closed the Mac wakes every ~15 min for a few seconds, and
-#   launchd starts whatever is due in that moment. The X and LinkedIn runs
-#   therefore call wait_until_awake.py first: they stay in their waiting loop
-#   until the Mac has been awake and online for a whole minute (in practice:
-#   until the lid is opened), then start. It opens no page, and after 3 hours
-#   awake without internet the run goes ahead anyway. X then gives accounts it
-#   could not read one more try; the two LinkedIn runs take turns
-#   (.linkedin_run.flock in their repo). The pipeline jobs need none of this:
-#   they pick up where they were when the Mac wakes.
+#   launchd starts whatever is due in that moment. The X, LinkedIn and (since
+#   2027-01-01) Facebook runs therefore call wait_until_awake.py first: they
+#   stay in its loop until the Mac has been awake and online for a whole
+#   minute (in practice: until the lid is opened), then start. It opens no
+#   page, and after 3 hours awake without internet the run goes ahead anyway.
+#   X then gives accounts it could not read one more try; the two LinkedIn
+#   runs take turns (.linkedin_run.flock in their repo), and so do the two
+#   Facebook ones (.run_all.flock), the light one first. The pipeline jobs
+#   need none of this: they pick up where they were when the Mac wakes.
 #   Tests: python3 -m unittest tests.test_wait_until_awake, and `npm test` in
-#   both scraper repos.
+#   the three scraper repos.
 #
 # Who names TrendForce (Sentiment tab, heatmap panel; since 2026-12-29):
 #   collected by the sibling repos, at the end of runs they already had -
