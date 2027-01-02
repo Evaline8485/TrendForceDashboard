@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-02T08:03:04.770048+00:00",
+  "generated_at": "2027-01-02T16:29:53+08:00",
   "time_range": "4h",
   "window": {
-    "start_utc": "2027-01-02T04:03:04.770048+00:00",
-    "end_utc": "2027-01-02T08:03:04.770048+00:00",
-    "start_tw": "Jan 02, 12:03",
-    "end_tw": "Jan 02, 16:03"
+    "start_utc": "2027-01-02T12:29:53+08:00",
+    "end_utc": "2027-01-02T16:29:53+08:00",
+    "start_tw": "Jan 02, 12:29",
+    "end_tw": "Jan 02, 16:29"
   },
   "keyword": null,
   "widgets": {
     "sentiment_overview": {
-      "total_posts": 75,
+      "total_posts": 90,
       "sentiment_counts": {
-        "neutral": 32,
-        "negative": 20,
-        "positive": 23
+        "neutral": 34,
+        "negative": 28,
+        "positive": 28
       },
       "sentiment_share": {
-        "neutral": 0.427,
-        "negative": 0.267,
-        "positive": 0.307
+        "neutral": 0.378,
+        "negative": 0.311,
+        "positive": 0.311
       },
       "top_terms": [
         "查看",
@@ -28,10 +28,10 @@
         "查看更",
         "看更多",
         "台股",
+        "etf",
         "記憶",
         "憶體",
-        "記憶體",
-        "etf"
+        "記憶體"
       ]
     },
     "temperature_bar": [
@@ -110,11 +110,10 @@
       {
         "topic_id": "F",
         "label": "晶圓代工 / 先進製程",
-        "heat": 13.0,
-        "volume": 3,
-        "engagement": 33,
+        "heat": 12.9,
+        "volume": 2,
+        "engagement": 32,
         "entities": [
-          "英特爾",
           "台積電",
           "世界先進",
           "新加坡"
@@ -174,16 +173,16 @@
       },
       {
         "topic_id": "other",
-        "label": "其他（未歸類，50 篇）",
+        "label": "其他（未歸類，66 篇）",
         "heat": 10.0,
-        "volume": 50,
-        "engagement": 3030,
+        "volume": 66,
+        "engagement": 3540,
         "entities": [
           "伊朗",
           "台灣",
           "中國",
           "美國",
-          "川普"
+          "波克夏"
         ],
         "is_catchall": true
       }
@@ -214,7 +213,15 @@
         "count": 3
       },
       {
-        "entity": "英特爾",
+        "entity": "波克夏",
+        "count": 2
+      },
+      {
+        "entity": "海瑟威",
+        "count": 2
+      },
+      {
+        "entity": "雲集團",
         "count": 2
       },
       {
@@ -240,107 +247,37 @@
       {
         "entity": "以色列",
         "count": 2
-      },
-      {
-        "entity": "美光",
-        "count": 1
-      },
-      {
-        "entity": "南亞科",
-        "count": 1
       }
     ],
     "sentiment_trend_curve": [
       {
-        "bucket_start": "2027-01-02T04:03:04.770042+00:00",
-        "bucket_end": "2027-01-02T04:20:13.341471+00:00",
-        "positive": 1,
-        "neutral": 2,
-        "negative": 0,
-        "positive_engagement": 7,
-        "neutral_engagement": 48,
-        "negative_engagement": 0,
-        "net_sentiment": 33.3,
-        "post_count": 3,
-        "engagement": 55,
-        "top_topics": [
-          {
-            "topic_id": "F",
-            "label": "晶圓代工 / 先進製程",
-            "count": 1
-          }
-        ],
-        "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "Congress vs Trump",
-            "url": "https://x.com/FT/status/2139212085074501789",
-            "interaction": 47
-          },
-          {
-            "handle": "NikkeiAsia",
-            "platform": "X",
-            "text": "Nepal offers insurance to help farmers coexist with wildlife",
-            "url": "https://x.com/NikkeiAsia/status/2139213705204146249",
-            "interaction": 7
-          }
-        ],
-        "net_sentiment_smoothed": -22.2,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2027-01-02T04:20:13.341471+00:00",
-        "bucket_end": "2027-01-02T04:37:21.912900+00:00",
+        "bucket_start": "2027-01-02T12:29:52.999994+08:00",
+        "bucket_end": "2027-01-02T12:47:01.571423+08:00",
         "positive": 0,
         "neutral": 0,
-        "negative": 2,
+        "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 147,
+        "negative_engagement": 224,
         "net_sentiment": -100.0,
-        "post_count": 2,
-        "engagement": 147,
+        "post_count": 1,
+        "engagement": 224,
         "top_topics": [],
         "top_posts": [
-          {
-            "handle": "FT",
-            "platform": "X",
-            "text": "The US and Israel have launched sweeping new strikes against Iran, triggering retaliation by Tehran and plunging the Middle East into renewed conflict.  Follow live updates: mrf.lu/GZTpW",
-            "url": "https://x.com/FT/status/2139215985596907825",
-            "interaction": 80
-          },
           {
             "handle": "FT",
             "platform": "X",
             "text": "Trump doubles down on the war that cost him Congress",
             "url": "https://x.com/FT/status/2139217885717279091",
-            "interaction": 67
+            "interaction": 224
           }
         ],
-        "net_sentiment_smoothed": -16.7,
+        "net_sentiment_smoothed": -33.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T04:37:21.912900+00:00",
-        "bucket_end": "2027-01-02T04:54:30.484329+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": -13.3,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2027-01-02T04:54:30.484329+00:00",
-        "bucket_end": "2027-01-02T05:11:39.055758+00:00",
+        "bucket_start": "2027-01-02T12:47:01.571423+08:00",
+        "bucket_end": "2027-01-02T13:04:10.142852+08:00",
         "positive": 0,
         "neutral": 1,
         "negative": 0,
@@ -366,12 +303,12 @@
             "interaction": 0
           }
         ],
-        "net_sentiment_smoothed": -40.0,
+        "net_sentiment_smoothed": -50.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T05:11:39.055758+00:00",
-        "bucket_end": "2027-01-02T05:28:47.627187+00:00",
+        "bucket_start": "2027-01-02T13:04:10.142852+08:00",
+        "bucket_end": "2027-01-02T13:21:18.714281+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -383,21 +320,21 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": -18.3,
+        "net_sentiment_smoothed": -33.3,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T05:28:47.627187+00:00",
-        "bucket_end": "2027-01-02T05:45:56.198616+00:00",
+        "bucket_start": "2027-01-02T13:21:18.714281+08:00",
+        "bucket_end": "2027-01-02T13:38:27.285710+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 1,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 7,
+        "negative_engagement": 23,
         "net_sentiment": -100.0,
         "post_count": 1,
-        "engagement": 7,
+        "engagement": 23,
         "top_topics": [],
         "top_posts": [
           {
@@ -405,24 +342,56 @@
             "platform": "X",
             "text": "Science is showing us a way out of the darkness of dementia — Opinion",
             "url": "https://x.com/FT/status/2139234734559375549",
-            "interaction": 7
+            "interaction": 23
           }
         ],
-        "net_sentiment_smoothed": -18.3,
+        "net_sentiment_smoothed": -11.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T05:45:56.198616+00:00",
-        "bucket_end": "2027-01-02T06:03:04.770045+00:00",
-        "positive": 11,
+        "bucket_start": "2027-01-02T13:38:27.285710+08:00",
+        "bucket_end": "2027-01-02T13:55:35.857139+08:00",
+        "positive": 2,
+        "neutral": 0,
+        "negative": 1,
+        "positive_engagement": 99,
+        "neutral_engagement": 0,
+        "negative_engagement": 63,
+        "net_sentiment": 33.3,
+        "post_count": 3,
+        "engagement": 162,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Australia is losing its love for the British backpacker — Lex",
+            "url": "https://x.com/FT/status/2139235493506134363",
+            "interaction": 86
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+            "url": "https://x.com/FT/status/2139237001480089731",
+            "interaction": 63
+          }
+        ],
+        "net_sentiment_smoothed": -31.8,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2027-01-02T13:55:35.857139+08:00",
+        "bucket_end": "2027-01-02T14:12:44.428568+08:00",
+        "positive": 13,
         "neutral": 16,
-        "negative": 8,
-        "positive_engagement": 547,
+        "negative": 10,
+        "positive_engagement": 571,
         "neutral_engagement": 767,
-        "negative_engagement": 320,
-        "net_sentiment": 8.6,
-        "post_count": 35,
-        "engagement": 1634,
+        "negative_engagement": 410,
+        "net_sentiment": 7.7,
+        "post_count": 39,
+        "engagement": 1748,
         "top_topics": [
           {
             "topic_id": "O",
@@ -456,55 +425,53 @@
             "interaction": 257
           }
         ],
-        "net_sentiment_smoothed": -18.3,
+        "net_sentiment_smoothed": -30.6,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2027-01-02T06:03:04.770045+00:00",
-        "bucket_end": "2027-01-02T06:20:13.341474+00:00",
+        "bucket_start": "2027-01-02T14:12:44.428568+08:00",
+        "bucket_end": "2027-01-02T14:29:52.999997+08:00",
         "positive": 0,
         "neutral": 0,
-        "negative": 0,
+        "negative": 3,
         "positive_engagement": 0,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
+        "negative_engagement": 57,
+        "net_sentiment": -100.0,
+        "post_count": 3,
+        "engagement": 57,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": -16.9,
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "I’m accidentally sober — it’s worse/better than you think — Opinion",
+            "url": "https://x.com/FT/status/2139246816990208365",
+            "interaction": 27
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "The art of insulting robots — Opinion",
+            "url": "https://x.com/FT/status/2139245559961497962",
+            "interaction": 16
+          }
+        ],
+        "net_sentiment_smoothed": -10.6,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T06:20:13.341474+00:00",
-        "bucket_end": "2027-01-02T06:37:21.912903+00:00",
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
-        "neutral_engagement": 0,
-        "negative_engagement": 0,
-        "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
-        "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 3.1,
-        "is_anomaly": false
-      },
-      {
-        "bucket_start": "2027-01-02T06:37:21.912903+00:00",
-        "bucket_end": "2027-01-02T06:54:30.484332+00:00",
-        "positive": 11,
-        "neutral": 10,
-        "negative": 9,
-        "positive_engagement": 153,
-        "neutral_engagement": 260,
-        "negative_engagement": 159,
-        "net_sentiment": 6.7,
-        "post_count": 30,
-        "engagement": 572,
+        "bucket_start": "2027-01-02T14:29:52.999997+08:00",
+        "bucket_end": "2027-01-02T14:47:01.571426+08:00",
+        "positive": 12,
+        "neutral": 12,
+        "negative": 10,
+        "positive_engagement": 169,
+        "neutral_engagement": 311,
+        "negative_engagement": 184,
+        "net_sentiment": 5.9,
+        "post_count": 34,
+        "engagement": 664,
         "top_topics": [
           {
             "topic_id": "M",
@@ -538,29 +505,44 @@
             "interaction": 62
           }
         ],
-        "net_sentiment_smoothed": 1.3,
+        "net_sentiment_smoothed": -17.3,
         "is_anomaly": true
       },
       {
-        "bucket_start": "2027-01-02T06:54:30.484332+00:00",
-        "bucket_end": "2027-01-02T07:11:39.055761+00:00",
-        "positive": 0,
+        "bucket_start": "2027-01-02T14:47:01.571426+08:00",
+        "bucket_end": "2027-01-02T15:04:10.142855+08:00",
+        "positive": 1,
         "neutral": 0,
-        "negative": 0,
-        "positive_engagement": 0,
+        "negative": 1,
+        "positive_engagement": 27,
         "neutral_engagement": 0,
-        "negative_engagement": 0,
+        "negative_engagement": 18,
         "net_sentiment": 0.0,
-        "post_count": 0,
-        "engagement": 0,
+        "post_count": 2,
+        "engagement": 45,
         "top_topics": [],
-        "top_posts": [],
-        "net_sentiment_smoothed": 1.3,
+        "top_posts": [
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "Why not make 2027 the year to open your garden — and your heart? — Opinion",
+            "url": "https://x.com/FT/status/2139253608759615514",
+            "interaction": 27
+          },
+          {
+            "handle": "FT",
+            "platform": "X",
+            "text": "High earners could pay employers’ legal costs if they reject settlement offer",
+            "url": "https://x.com/FT/status/2139254616319508508",
+            "interaction": 18
+          }
+        ],
+        "net_sentiment_smoothed": -18.8,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T07:11:39.055761+00:00",
-        "bucket_end": "2027-01-02T07:28:47.627190+00:00",
+        "bucket_start": "2027-01-02T15:04:10.142855+08:00",
+        "bucket_end": "2027-01-02T15:21:18.714284+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -572,12 +554,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 1.3,
+        "net_sentiment_smoothed": 1.2,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T07:28:47.627190+00:00",
-        "bucket_end": "2027-01-02T07:45:56.198619+00:00",
+        "bucket_start": "2027-01-02T15:21:18.714284+08:00",
+        "bucket_end": "2027-01-02T15:38:27.285713+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -589,12 +571,12 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": -4.0,
         "is_anomaly": false
       },
       {
-        "bucket_start": "2027-01-02T07:45:56.198619+00:00",
-        "bucket_end": "2027-01-02T08:03:04.770048+00:00",
+        "bucket_start": "2027-01-02T15:38:27.285713+08:00",
+        "bucket_end": "2027-01-02T15:55:35.857142+08:00",
         "positive": 0,
         "neutral": 0,
         "negative": 0,
@@ -606,7 +588,56 @@
         "engagement": 0,
         "top_topics": [],
         "top_posts": [],
-        "net_sentiment_smoothed": 0.0,
+        "net_sentiment_smoothed": -4.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2027-01-02T15:55:35.857142+08:00",
+        "bucket_end": "2027-01-02T16:12:44.428571+08:00",
+        "positive": 0,
+        "neutral": 4,
+        "negative": 1,
+        "positive_engagement": 0,
+        "neutral_engagement": 1430,
+        "negative_engagement": 0,
+        "net_sentiment": -20.0,
+        "post_count": 5,
+        "engagement": 1430,
+        "top_topics": [],
+        "top_posts": [
+          {
+            "handle": "clubhousetechjob",
+            "platform": "Facebook",
+            "text": "#2026年報\n…… \n查看更多",
+            "url": "https://www.facebook.com/clubhousetechjob/posts/pfbid022Fkt1Up7fkTbNoUHBM4sUAufwNcqxwt8Jy21pkYggKjS7nymqf2AdfXJYRaVohx8l?__cft__[0]=AZjmbGkb3_1kqftY7wtdDSW4a6G5b2O_ZliTexPj0vIF-vUiEn8eEHRAJiyMYWmfeRmfGiAfkBwK_CSsDG0GcoFxKgIcSrkzzZbhzNPJh-CD4cRDE4TrxXqkHv-NvN87a6tDklJBqIGLsacm-v5RLffZL_um7esqWd5IjXXp6h9osvhSzzaazVXo3_4",
+            "interaction": 1429
+          },
+          {
+            "handle": "NikkeiAsia",
+            "platform": "X",
+            "text": "Anand Kumar seeks Japanese collaboration on his global learning platform",
+            "url": "https://x.com/NikkeiAsia/status/2139270580658454844",
+            "interaction": 1
+          }
+        ],
+        "net_sentiment_smoothed": -5.0,
+        "is_anomaly": false
+      },
+      {
+        "bucket_start": "2027-01-02T16:12:44.428571+08:00",
+        "bucket_end": "2027-01-02T16:29:53+08:00",
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "positive_engagement": 0,
+        "neutral_engagement": 0,
+        "negative_engagement": 0,
+        "net_sentiment": 0.0,
+        "post_count": 0,
+        "engagement": 0,
+        "top_topics": [],
+        "top_posts": [],
+        "net_sentiment_smoothed": -6.7,
         "is_anomaly": false
       }
     ],
@@ -637,15 +668,7 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -654,6 +677,14 @@
           {
             "net_sentiment": -25.0,
             "volume": 8
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -683,15 +714,11 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -720,64 +747,6 @@
           {
             "net_sentiment": 0.0,
             "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          }
-        ]
-      },
-      {
-        "topic_id": "F",
-        "label": "晶圓代工 / 先進製程",
-        "cells": [
-          {
-            "net_sentiment": 0.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 100.0,
-            "volume": 1
           },
           {
             "net_sentiment": 0.0,
@@ -823,11 +792,11 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
+            "volume": 3
           },
           {
             "net_sentiment": 0.0,
-            "volume": 3
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -885,15 +854,7 @@
           },
           {
             "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
-            "net_sentiment": 0.0,
             "volume": 2
-          },
-          {
-            "net_sentiment": 0.0,
-            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -902,6 +863,14 @@
           {
             "net_sentiment": -100.0,
             "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -946,10 +915,6 @@
             "volume": 0
           },
           {
-            "net_sentiment": 0.0,
-            "volume": 0
-          },
-          {
             "net_sentiment": 50.0,
             "volume": 2
           },
@@ -959,11 +924,77 @@
           },
           {
             "net_sentiment": 0.0,
+            "volume": 1
+          },
+          {
+            "net_sentiment": 0.0,
             "volume": 0
           },
           {
             "net_sentiment": 0.0,
-            "volume": 1
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          }
+        ]
+      },
+      {
+        "topic_id": "L",
+        "label": "總經 / Fed",
+        "cells": [
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": -100.0,
+            "volume": 3
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
+          },
+          {
+            "net_sentiment": 0.0,
+            "volume": 0
           },
           {
             "net_sentiment": 0.0,
@@ -990,9 +1021,9 @@
         "platform": "X",
         "top_topic_id": "O",
         "top_topic_label": "邊緣 AI / 新終端",
-        "focus_share": 0.5,
-        "post_count": 2,
-        "unclustered_posts": 0
+        "focus_share": 0.333,
+        "post_count": 3,
+        "unclustered_posts": 2
       },
       {
         "handle": "ctee.fans",
@@ -1018,8 +1049,8 @@
         "top_topic_id": "other",
         "top_topic_label": "其他（未歸類）",
         "focus_share": 0.0,
-        "post_count": 4,
-        "unclustered_posts": 4
+        "post_count": 18,
+        "unclustered_posts": 18
       },
       {
         "handle": "clubhousetechjob",
@@ -1104,8 +1135,8 @@
       {
         "topic_id": "F",
         "label": "晶圓代工 / 先進製程",
-        "total_engagement": 33,
-        "post_count": 3,
+        "total_engagement": 32,
+        "post_count": 2,
         "top_account": "technewsinside",
         "top_account_platform": "Facebook",
         "top_account_engagement": 22,
@@ -1143,9 +1174,9 @@
       },
       {
         "topic_id": "other",
-        "label": "其他（未歸類，50 篇）",
-        "total_engagement": 3030,
-        "post_count": 50,
+        "label": "其他（未歸類，66 篇）",
+        "total_engagement": 3540,
+        "post_count": 66,
         "top_account": "clubhousetechjob",
         "top_account_platform": "Facebook",
         "top_account_engagement": 1429,
