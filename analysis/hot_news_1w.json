@@ -1362,12 +1362,12 @@
    "topic": "半導體設備"
   }
  ],
- "generated_utc": "2027-01-02T08:05:15+00:00",
+ "generated_utc": "2027-01-02T08:09:15+00:00",
  "label": "Last week",
  "last_fetch_utc": "2027-01-02T08:00:08+00:00",
  "range": "1w",
  "rising_by_source": {
-  "rising_generated_at": "2027-01-02T13:38:00+08:00",
+  "rising_generated_at": "2027-01-02T08:03:04.770048+00:00",
   "rising_label": "Last week",
   "rising_range": "1w",
   "sources": [
@@ -1629,9 +1629,9 @@
         "label": "GPU / AI 加速器"
        },
        {
-        "code": "C",
-        "keyword": "Broadcom",
-        "label": "ASIC / 自研晶片"
+        "code": "D",
+        "keyword": "Oracle",
+        "label": "CSP / 資料中心"
        }
       ],
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
@@ -2007,9 +2007,9 @@
         "label": "GPU / AI 加速器"
        },
        {
-        "code": "C",
-        "keyword": "TPU",
-        "label": "ASIC / 自研晶片"
+        "code": "D",
+        "keyword": "Google",
+        "label": "CSP / 資料中心"
        }
       ],
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
@@ -2251,22 +2251,6 @@
       "broker": "",
       "broker_zh": "",
       "precision": "exact",
-      "published_utc": "2027-01-02T05:00:30+00:00",
-      "title": "The wall of worries ahead for markets in 2027",
-      "title_zh": "2027 年市場面臨的擔憂之牆",
-      "topics": [
-       {
-        "code": "Q",
-        "keyword": "機器人",
-        "label": "機器人 / Robotics"
-       }
-      ],
-      "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf"
-     },
-     {
-      "broker": "",
-      "broker_zh": "",
-      "precision": "exact",
       "published_utc": "2026-12-30T05:00:24+00:00",
       "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
       "title_zh": "比特幣將迎來自 FTX 因加密擔憂而崩潰以來最糟糕的一年",
@@ -2278,6 +2262,22 @@
        }
       ],
       "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7"
+     },
+     {
+      "broker": "",
+      "broker_zh": "",
+      "precision": "exact",
+      "published_utc": "2027-01-02T05:00:30+00:00",
+      "title": "The wall of worries ahead for markets in 2027",
+      "title_zh": "2027 年市場面臨的擔憂之牆",
+      "topics": [
+       {
+        "code": "Q",
+        "keyword": "機器人",
+        "label": "機器人 / Robotics"
+       }
+      ],
+      "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf"
      }
     ],
     "key": "ft_markets",
@@ -2411,11 +2411,6 @@
     "score": 90.0
    },
    {
-    "code": "C",
-    "label": "ASIC / 自研晶片",
-    "score": 90.0
-   },
-   {
     "code": "D",
     "label": "CSP / 資料中心",
     "score": 90.0
@@ -2436,9 +2431,14 @@
     "score": 90.0
    },
    {
+    "code": "C",
+    "label": "ASIC / 自研晶片",
+    "score": 84.3
+   },
+   {
     "code": "O",
     "label": "邊緣 AI / 新終端",
-    "score": 81.1
+    "score": 83.7
    },
    {
     "code": "Q",
@@ -2448,7 +2448,7 @@
    {
     "code": "J",
     "label": "PCB / 載板 / 被動元件",
-    "score": 75.5
+    "score": 75.7
    },
    {
     "code": "M",
@@ -2458,7 +2458,12 @@
    {
     "code": "I",
     "label": "電源 / 電力設備",
-    "score": 72.9
+    "score": 70.0
+   },
+   {
+    "code": "L",
+    "label": "總經 / Fed",
+    "score": 53.3
    },
    {
     "code": "N",
@@ -2468,12 +2473,7 @@
    {
     "code": "G",
     "label": "IC 設計",
-    "score": 48.8
-   },
-   {
-    "code": "L",
-    "label": "總經 / Fed",
-    "score": 42.3
+    "score": 40.3
    }
   ]
  },

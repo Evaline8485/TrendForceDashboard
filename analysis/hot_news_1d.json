@@ -617,12 +617,12 @@
    "topic": "機器人"
   }
  ],
- "generated_utc": "2027-01-02T08:05:15+00:00",
+ "generated_utc": "2027-01-02T08:09:15+00:00",
  "label": "Last day",
  "last_fetch_utc": "2027-01-02T08:00:08+00:00",
  "range": "1d",
  "rising_by_source": {
-  "rising_generated_at": "2027-01-02T13:38:00+08:00",
+  "rising_generated_at": "2027-01-02T08:03:04.770048+00:00",
   "rising_label": "Last day",
   "rising_range": "1d",
   "sources": [
@@ -727,6 +727,22 @@
       "broker": "",
       "broker_zh": "",
       "precision": "exact",
+      "published_utc": "2027-01-01T13:40:00+00:00",
+      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag",
+      "title_zh": "由於 NAND 快閃記憶體面臨供應過剩，消費級 SSD 將於 2027 年初變得更便宜——由於 PC 出貨量滯後，獨立 SSD 製造商大幅降價以清理庫存",
+      "topics": [
+       {
+        "code": "A",
+        "keyword": "NAND flash",
+        "label": "記憶體 / HBM"
+       }
+      ],
+      "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens"
+     },
+     {
+      "broker": "",
+      "broker_zh": "",
+      "precision": "exact",
       "published_utc": "2027-01-01T14:00:00+00:00",
       "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
       "title_zh": "Startup 的免費 DLSS 競爭對手為輝達、超微和英特爾 GPU 帶來了 AI 升級和光線重建——聲稱速度比輝達領先高達 30%，但僅限於原生 4K",
@@ -764,22 +780,6 @@
        }
       ],
       "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
-     },
-     {
-      "broker": "",
-      "broker_zh": "",
-      "precision": "exact",
-      "published_utc": "2027-01-01T13:40:00+00:00",
-      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag",
-      "title_zh": "由於 NAND 快閃記憶體面臨供應過剩，消費級 SSD 將於 2027 年初變得更便宜——由於 PC 出貨量滯後，獨立 SSD 製造商大幅降價以清理庫存",
-      "topics": [
-       {
-        "code": "A",
-        "keyword": "NAND flash",
-        "label": "記憶體 / HBM"
-       }
-      ],
-      "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens"
      },
      {
       "broker": "",
@@ -835,14 +835,14 @@
       "title_zh": "報告稱，Google 的 TPU 成為輝達在 AI 競賽中的主要競爭對手，到 2026 年中期將佔據超過 25% 的計算量 - 綠色團隊略有下滑，但仍提供超過 62% 的 AI 計算量",
       "topics": [
        {
+        "code": "C",
+        "keyword": "TPU",
+        "label": "ASIC / 自研晶片"
+       },
+       {
         "code": "D",
         "keyword": "Google",
         "label": "CSP / 資料中心"
-       },
-       {
-        "code": "B",
-        "keyword": "Nvidia",
-        "label": "GPU / AI 加速器"
        }
       ],
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
@@ -976,39 +976,44 @@
   ],
   "topics": [
    {
-    "code": "F",
-    "label": "晶圓代工 / 先進製程",
+    "code": "A",
+    "label": "記憶體 / HBM",
     "score": 90.0
    },
    {
     "code": "M",
     "label": "台股市場",
-    "score": 85.7
+    "score": 90.0
    },
    {
     "code": "Q",
     "label": "機器人 / Robotics",
-    "score": 74.0
+    "score": 90.0
    },
    {
-    "code": "I",
-    "label": "電源 / 電力設備",
-    "score": 63.3
-   },
-   {
-    "code": "A",
-    "label": "記憶體 / HBM",
-    "score": 55.5
+    "code": "F",
+    "label": "晶圓代工 / 先進製程",
+    "score": 82.7
    },
    {
     "code": "L",
     "label": "總經 / Fed",
-    "score": 54.8
+    "score": 64.8
+   },
+   {
+    "code": "C",
+    "label": "ASIC / 自研晶片",
+    "score": 63.3
+   },
+   {
+    "code": "H",
+    "label": "網通 / 光通訊",
+    "score": 56.9
    },
    {
     "code": "O",
     "label": "邊緣 AI / 新終端",
-    "score": 40.0
+    "score": 49.1
    },
    {
     "code": "D",
@@ -1018,12 +1023,7 @@
    {
     "code": "N",
     "label": "地緣政治 / 政策",
-    "score": 26.9
-   },
-   {
-    "code": "B",
-    "label": "GPU / AI 加速器",
-    "score": 26.3
+    "score": 27.5
    },
    {
     "code": "K",
@@ -1031,23 +1031,28 @@
     "score": 23.4
    },
    {
-    "code": "C",
-    "label": "ASIC / 自研晶片",
-    "score": 18.0
-   },
-   {
     "code": "E",
     "label": "AI 伺服器供應鏈",
-    "score": 14.7
+    "score": 20.0
+   },
+   {
+    "code": "S",
+    "label": "電網 / 能源基礎設施",
+    "score": 17.7
+   },
+   {
+    "code": "B",
+    "label": "GPU / AI 加速器",
+    "score": 10.5
+   },
+   {
+    "code": "I",
+    "label": "電源 / 電力設備",
+    "score": 10.0
    },
    {
     "code": "J",
     "label": "PCB / 載板 / 被動元件",
-    "score": 14.2
-   },
-   {
-    "code": "H",
-    "label": "網通 / 光通訊",
     "score": 10.0
    }
   ]
