@@ -18,7 +18,8 @@ Three record types are queued for review:
 Review state persists in analysis/review_queue.json (kept on this Mac only
 since 2027-01-01, see .gitignore), keyed by a content
 hash so re-running `build` after a data refresh adds newly-seen records
-without clobbering existing review status/corrections. Every correction is
+without clobbering existing review status/corrections. Every `build` also
+removes the records older than KEEP_DAYS, reviewed or not. Every correction is
 also appended to analysis/correction_log.jsonl (append-only, one line per
 correction) - the "corrections fed back for model improvement" trail the
 SRS calls for.
@@ -33,13 +34,14 @@ CLI:
         [--is-rising true|false] [--notes "..."]
 """
 import argparse
+import glob
 import hashlib
 import json
 import os
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
-from cluster_topics import N_CLUSTERS, cluster_posts, label_cluster
+from cluster_topics import N_CLUSTERS, cluster_posts, label_cluster, parse_ts
 from nlp_sentiment import load_dashboard_posts
 
 BASE = os.path.dirname(__file__)
@@ -47,6 +49,9 @@ QUEUE_FILE = os.path.join(BASE, 'analysis', 'review_queue.json')
 CORRECTION_LOG_FILE = os.path.join(BASE, 'analysis', 'correction_log.jsonl')
 FUZZY_TRENDS_FILE = os.path.join(BASE, 'analysis', 'fuzzy_trends.json')
 DAILY_SUMMARIES_FILE = os.path.join(BASE, 'analysis', 'daily_summaries.json')
+
+KEEP_DAYS = 90  # by the date of the post, or the day the call or summary was made
+UNREVIEWED = {'status': 'pending', 'reviewer': None, 'reviewed_at': None, 'correction': None, 'notes': None}
 
 
 def record_id(*parts):
@@ -67,7 +72,9 @@ def load_queue():
 def save_queue(queue):
     os.makedirs(os.path.dirname(QUEUE_FILE), exist_ok=True)
     # Saved next to it first: this is the only copy, and the Mac is often shut
-    # down in the middle of a run.
+    # down in the middle of a run. What such a save left behind is removed here.
+    for leftover in glob.glob(f'{glob.escape(QUEUE_FILE)}.*.tmp'):
+        os.remove(leftover)
     tmp = f'{QUEUE_FILE}.{os.getpid()}.tmp'
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(queue, f, ensure_ascii=False, indent=2)
@@ -156,6 +163,25 @@ def build_summary_records():
     return records
 
 
+def is_recent(rec, now):
+    """A record without a readable date counts as old, as such a post does on the page."""
+    when = parse_ts(rec.get('timestamp') or rec.get('generated_at'))
+    return when is not None and when >= now - timedelta(days=KEEP_DAYS)
+
+
+def update_queue(queue, new_records, now):
+    """The queue with this run's records in it and nothing older than KEEP_DAYS,
+    and how many records were added, refreshed and removed."""
+    kept = {rid: rec for rid, rec in queue.items() if is_recent(rec, now)}
+    # The data goes back further than the queue, so old posts must not come back.
+    found = {rid: rec for rid, rec in new_records.items() if is_recent(rec, now)}
+    # Keep reviewer status/corrections; only refresh the automated fields
+    # in case a re-run produced a slightly different label/score.
+    refreshed = {rid: {**kept[rid], 'automated': rec['automated']} for rid, rec in found.items() if rid in kept}
+    added = {rid: {**rec, **UNREVIEWED} for rid, rec in found.items() if rid not in kept}
+    return {**kept, **refreshed, **added}, len(added), len(refreshed), len(queue) - len(kept)
+
+
 def build():
     posts = load_dashboard_posts()
     if not posts:
@@ -183,25 +209,10 @@ def build():
     new_records.update(build_kol_rising_records())
     new_records.update(build_summary_records())
 
-    queue = load_queue()
-    added, refreshed = 0, 0
-    for rid, rec in new_records.items():
-        if rid in queue:
-            # Keep reviewer status/corrections; only refresh the automated fields
-            # in case a re-run produced a slightly different label/score.
-            queue[rid]['automated'] = rec['automated']
-            refreshed += 1
-        else:
-            rec['status'] = 'pending'
-            rec['reviewer'] = None
-            rec['reviewed_at'] = None
-            rec['correction'] = None
-            rec['notes'] = None
-            queue[rid] = rec
-            added += 1
-
+    queue, added, refreshed, removed = update_queue(load_queue(), new_records, datetime.now(timezone.utc))
     save_queue(queue)
-    print(f"Review queue: {added} new, {refreshed} refreshed, {len(queue)} total.")
+    print(f"Review queue: {added} new, {refreshed} refreshed, {removed} older than {KEEP_DAYS} days removed, "
+          f"{len(queue)} total.")
 
 
 def list_records(status=None, type_=None, limit=20):

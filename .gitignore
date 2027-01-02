@@ -13,8 +13,9 @@ mentions_data/
 # text_analysis.py - mood and names already worked out, by hash of the text
 .text_answers.json*
 
-# manual_review.py - 86 MB on 2027-01-01 and growing by half a megabyte a day.
-# GitHub refuses files over 100 MiB, and with it every later push.
+# manual_review.py - tens of megabytes that the page does not use, and every
+# publish would add them to the history again. It was 86 MB before records older
+# than 90 days were removed; GitHub refuses files over 100 MiB, and every later push.
 analysis/review_queue.json*
 
 # pipeline run logs

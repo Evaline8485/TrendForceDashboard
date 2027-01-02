@@ -6,7 +6,7 @@ import unittest
 REPO = os.path.join(os.path.dirname(__file__), '..')
 STAYS_HERE = [
     'mentions_data/x.csv',                # other people's posts
-    'analysis/review_queue.json', 'analysis/review_queue.json.123.tmp',  # 86 MB and growing; GitHub refuses files over 100 MiB
+    'analysis/review_queue.json', 'analysis/review_queue.json.123.tmp',  # tens of MB the page does not use
     '.text_answers.json', '.text_answers.json.123.tmp',
     '.catchup_kicked.json', '.run_pipeline.holder', 'pipeline.log',
 ]
